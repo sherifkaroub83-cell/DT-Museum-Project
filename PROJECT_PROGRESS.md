@@ -2,7 +2,7 @@
 
 DTB902, Project 7. Team: Sherif Karoub (lead), Omar Hassan, Ahmed Zaian, Abdallah Mahmoud
 
-**Last updated:** 30 December 2026, 14:11 (Riyadh)
+**Last updated:** 30 December 2026, 14:23 (Riyadh)
 
 ## 1. Where we are
 
@@ -358,9 +358,11 @@ Phase 4 also needs at least three team rehearsals and a final quality check.
 
 ## 7. Links and files
 
-- **Documents:** [deliverables](../deliverables/README.md), with one folder for each phase
-- **Prototype:** [prototype](../prototype/README.md)
-- **Roles, instructions and assembly method:** [ROLES](ROLES.md), [INSTRUCTIONS](INSTRUCTIONS.md) and [ASSEMBLY](ASSEMBLY.md)
+- **Documents:** [deliverables](deliverables/README.md), with one folder for each phase
+- **Prototype:** [prototype](prototype/README.md)
+- **Roles, instructions and assembly method:** [ROLES](project/ROLES.md), [INSTRUCTIONS](project/INSTRUCTIONS.md) and [ASSEMBLY](project/ASSEMBLY.md)
+- **Project charter, action plan and course notes:** [documentation](documentation/README.md)
+- **Rules for Claude:** [CLAUDE.md](CLAUDE.md)
 - **Not in this public repository:** survey form and answers, speaker guide, and the lecturer's files. Ask Sherif.
 
 ## 8. Activity log
@@ -369,6 +371,7 @@ Newest first.
 
 | Date | Action |
 |---|---|
+| 30 Dec 2026 | Improved the GitHub front page with 11 app pictures and 10 figures; added the documentation folder and CLAUDE.md; moved this report to the top level |
 | 30 Dec 2026 | Organized the project and put it on GitHub, without private or course files |
 | 30 Dec 2026 | Wrote 2.2a Requirements Baseline, tested all options against it, and updated 2.2, 2.3, 3.1, 4.1, 4.2 and the speaker guide |
 | 30 Dec 2026 | Closed seven missing points: ROI and evening economics, project charter, power–interest grid, Five Whys evidence, maturity heatmap, risk scales and draft labels |

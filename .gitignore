@@ -5,3 +5,6 @@ Thumbs.db
 node_modules/
 dist/
 firebase-applet-config.json
+
+# Course files that belong to the lecturer
+documentation/lectures/originals/

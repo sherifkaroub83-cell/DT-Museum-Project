@@ -33,4 +33,4 @@ These are roles in the case, not team members. The names are still open.
 | Finance lead | Checks spending and payments |
 | Steering committee | Meets monthly, passes gates and releases money |
 
-The full version is in the [Project Charter](../deliverables/phase-0-project-setup/0.4-Project-Charter.pdf).
+The full version is in the [Project Charter](../documentation/project-charter/0.4-Project-Charter.pdf).

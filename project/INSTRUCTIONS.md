@@ -10,7 +10,7 @@ GitHub shows PDF files in the browser, but not Word or PowerPoint files. Use the
 2. Download the Word, PowerPoint or Excel file from [deliverables](../deliverables/README.md) and edit it.
 3. Look in the [assembly method](ASSEMBLY.md) for other files that use the same number or decision. Change them too.
 4. Save a new PDF next to the file, with the same name.
-5. Update [PROGRESS.md](PROGRESS.md): the date, the tracker and one line in the activity log.
+5. Update [PROJECT_PROGRESS.md](../PROJECT_PROGRESS.md): the date, the tracker and one line in the activity log.
 6. Upload both files. Write a short message, such as "Update 3.3: new risk owner".
 
 With no Git on your computer, open the folder on GitHub and choose **Add file → Upload files**.

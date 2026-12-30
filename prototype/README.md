@@ -17,15 +17,48 @@ In the full app, the bar at the top opens the staff pages and starts the demo ag
 
 ## What it looks like
 
-![Home page of the app](screenshots/0-app-home.png)
+![Home page of the app](screenshots/app-home.png)
 
-| Booking | Ticket and gate |
-|---|---|
-| ![Booking page](screenshots/1-booking.png) | ![Ticket and gate check](screenshots/2-ticket-and-gate.png) |
+### Visitor pages
 
-| Results | The app before and after the redesign |
+| Booking | Ticket with QR code |
 |---|---|
-| ![Results page](screenshots/3-results.png) | ![App before and after](screenshots/4-app-before-and-after.png) |
+| ![Booking](screenshots/app-booking.png) | ![Ticket with QR code](screenshots/app-ticket.png) |
+
+| Virtual tour | Art hunt |
+|---|---|
+| ![Virtual tour](screenshots/app-virtual-tour.png) | ![Art hunt](screenshots/app-art-hunt.png) |
+
+| Events | Artists |
+|---|---|
+| ![Events](screenshots/app-events.png) | ![Artists](screenshots/app-artists.png) |
+
+| Shop | The design before and after our changes |
+|---|---|
+| ![Shop](screenshots/app-shop.png) | ![The design before and after our changes](screenshots/design-before-and-after.png) |
+
+### On a phone
+
+<p>
+<img src="screenshots/app-phone-english.png" width="300" alt="Home page on a phone, in English">
+<img src="screenshots/app-phone-arabic.png" width="300" alt="Home page on a phone, in Arabic">
+</p>
+
+### Staff pages
+
+| Results | Ticket desk |
+|---|---|
+| ![Results](screenshots/app-staff-results.png) | ![Ticket desk](screenshots/app-staff-desk.png) |
+
+![Gate ticket check](screenshots/app-staff-gate.png)
+
+### The short ticket demo
+
+The middle column shows what the system does by itself.
+
+| Before booking | After booking and the gate check |
+|---|---|
+| ![Before booking](screenshots/ticket-demo-1-booking.png) | ![After booking and the gate check](screenshots/ticket-demo-2-gate.png) |
 
 ## Folders
 

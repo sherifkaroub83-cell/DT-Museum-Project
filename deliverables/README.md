@@ -1,6 +1,6 @@
 # Project documents
 
-The number shows the phase and the order. Read the PDF online. Edit the Word, PowerPoint or Excel file.
+The number shows the phase and the order. Files 0.3 and 0.4 are in [documentation](../documentation/README.md). Read the PDF online. Edit the Word, PowerPoint or Excel file.
 
 All files are complete at version 1.0 or later. The team has not approved them yet.
 
@@ -10,8 +10,8 @@ All files are complete at version 1.0 or later. The team has not approved them y
 |---|---|---|---|---|
 | 0.1 | Team Charter | Sherif | [PDF](phase-0-project-setup/0.1-Team-Charter.pdf) | [Word](phase-0-project-setup/0.1-Team-Charter.docx) |
 | 0.2 | Project Selection Rationale | Omar | [PDF](phase-0-project-setup/0.2-Project-Selection-Rationale.pdf) | [Word](phase-0-project-setup/0.2-Project-Selection-Rationale.docx) |
-| 0.3 | Master Project Plan | Sherif | [PDF](phase-0-project-setup/0.3-Master-Project-Plan.pdf) | [PowerPoint](phase-0-project-setup/0.3-Master-Project-Plan.pptx) |
-| 0.4 | Project Charter | Sherif | [PDF](phase-0-project-setup/0.4-Project-Charter.pdf) | [Word](phase-0-project-setup/0.4-Project-Charter.docx) |
+| 0.3 | Master Project Plan | Sherif | [PDF](../documentation/action-plan/0.3-Master-Project-Plan.pdf) | [PowerPoint](../documentation/action-plan/0.3-Master-Project-Plan.pptx) |
+| 0.4 | Project Charter | Sherif | [PDF](../documentation/project-charter/0.4-Project-Charter.pdf) | [Word](../documentation/project-charter/0.4-Project-Charter.docx) |
 
 ## [Phase 1: Discovery and analysis](phase-1-discovery-and-analysis/)
 
