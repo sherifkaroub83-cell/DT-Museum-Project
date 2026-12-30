@@ -1,0 +1,144 @@
+Add a small souvenir shop. Visitors order online and collect at the museum. There is no delivery.
+
+RULES FOR EVERY CHANGE
+- Keep everything that works now. All existing tests must still pass. "Load sample day" must still give 262 tickets, 32% online, 22% under 30, 91% with an age group and EGP 4,390 ticket income.
+- All rules, prices, limits and answers stay on the server. The browser must not read or write Firestore directly, and the Firestore rules must stay closed. If you get PERMISSION_DENIED, stop and tell me.
+- Do not use the Gemini API or any other AI model inside the app. Do not turn on billing. Do not publish.
+- Visitor pages work in English and Arabic (right to left), at 360 pixels wide, with a keyboard and with a screen reader. Use the same colours, font and button sizes as now. Turn off movement for people who ask for reduced motion.
+- Collect no new personal data. Count actions as totals only, never by person.
+- Use the content at the end of this message exactly. It is invented sample content. If you need more visitor text, show it to me in both languages for approval.
+- Keep the free daily database limit in mind. Read fixed content once and keep it in memory. Do not read it again on every page.
+- "Start empty" and "Load sample day" must also reset the data of this upgrade.
+
+BUILD THIS
+1. Page "/shop" with the ten items below, and one page for each item. Draw each product as a simple shape with its artwork printed on it. Link each item to its artwork, and each artwork page to its items. Write "Sample prices".
+2. A basket kept on the phone. Up to 5 of one item and 10 items in total. The server works out the total again.
+3. Checkout: choose a collection day (today to 14 days from now), enter an email, tick the consent box, then use the same test payment page as the tickets. Show "Collect at the museum. No delivery in this demo."
+4. Holding stock works like holding places: check and hold in one transaction for 10 minutes, release it if payment is refused or the time ends, and never sell the last item twice.
+5. After payment, create an order page at /order/{secretToken} with a QR picture and an order code: "S-" and six characters made in the same way as a ticket code. As with tickets, the code reaches the browser only after payment is approved.
+6. Ticket desk: a new tab "Shop orders". Staff enter or scan the code, see the items, and press "Handed over". An order can be handed over only once.
+7. If someone scans a shop code at the gate, say: "This is a shop order. Please go to the ticket desk." If someone scans a ticket at the shop tab, say that it is a ticket.
+8. Keep emails in the same protected collection and delete them 30 days after the collection day.
+9. Results: a separate "Shop" section with orders, shop income, best three items, orders not collected, and stock below 5. Never mix shop income with ticket income.
+10. Manager page "/shop-admin": change stock, and hide or show an item. Do not allow price changes in this version.
+11. After booking a ticket, show at most two matching items under the ticket. No pop-ups, no countdowns and no "only 1 left" pressure messages. Show stock only when an item is sold out.
+
+EXTRA TEXT (English | Arabic)
+- Shop | المتجر
+- Add to basket | أضف إلى السلة
+- Basket | السلة
+- Collect at the museum. No delivery in this demo. | الاستلام من المتحف. لا يوجد توصيل في هذا النموذج.
+- Collection day | يوم الاستلام
+- Sold out | نفدت الكمية
+- Your order | طلبك
+- Show this code at the ticket desk. | أظهر هذا الرمز عند شباك التذاكر.
+
+WHEN YOU FINISH
+1. Add automatic tests for: two people buying the last phone case at the same moment (stock is 1), refused payment, ended hold, a changed price or total in the request, handing over twice, a shop code at the gate, a ticket at the shop tab, and ticket results unchanged after a shop sale
+2. Run all tests, old and new, and show me the real results. Do not say something works if you did not test it.
+3. List anything unfinished or different from this message.
+
+
+===== CONTENT: shop items =====
+[
+ {
+  "id": "postcards",
+  "artwork": "river-1",
+  "priceEgp": 40,
+  "stock": 50,
+  "name": {
+   "en": "Postcard set (3)",
+   "ar": "مجموعة بطاقات بريدية (3)"
+  }
+ },
+ {
+  "id": "stickers",
+  "artwork": "city-1",
+  "priceEgp": 30,
+  "stock": 50,
+  "name": {
+   "en": "Sticker sheet",
+   "ar": "ورقة ملصقات"
+  }
+ },
+ {
+  "id": "bookmark",
+  "artwork": "river-2",
+  "priceEgp": 20,
+  "stock": 40,
+  "name": {
+   "en": "Bookmark",
+   "ar": "فاصل كتاب"
+  }
+ },
+ {
+  "id": "notebook",
+  "artwork": "city-2",
+  "priceEgp": 90,
+  "stock": 20,
+  "name": {
+   "en": "Notebook",
+   "ar": "دفتر"
+  }
+ },
+ {
+  "id": "tote",
+  "artwork": "sound-3",
+  "priceEgp": 180,
+  "stock": 15,
+  "name": {
+   "en": "Canvas bag",
+   "ar": "حقيبة قماش"
+  }
+ },
+ {
+  "id": "mug",
+  "artwork": "sound-2",
+  "priceEgp": 150,
+  "stock": 15,
+  "name": {
+   "en": "Mug",
+   "ar": "كوب"
+  }
+ },
+ {
+  "id": "magnet",
+  "artwork": "city-3",
+  "priceEgp": 35,
+  "stock": 40,
+  "name": {
+   "en": "Fridge magnet",
+   "ar": "مغناطيس ثلاجة"
+  }
+ },
+ {
+  "id": "poster",
+  "artwork": "sound-1",
+  "priceEgp": 120,
+  "stock": 20,
+  "name": {
+   "en": "Poster A3",
+   "ar": "ملصق جداري A3"
+  }
+ },
+ {
+  "id": "puzzle",
+  "artwork": "river-3",
+  "priceEgp": 200,
+  "stock": 8,
+  "name": {
+   "en": "Puzzle, 200 pieces",
+   "ar": "أحجية من 200 قطعة"
+  }
+ },
+ {
+  "id": "phone-case",
+  "artwork": "sound-3",
+  "priceEgp": 160,
+  "stock": 1,
+  "name": {
+   "en": "Phone case",
+   "ar": "غطاء هاتف"
+  }
+ }
+]

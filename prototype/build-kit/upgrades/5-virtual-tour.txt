@@ -1,0 +1,38 @@
+Add a short virtual tour of the three galleries. It is a preview that makes people want to visit. It must not replace the visit.
+
+RULES FOR EVERY CHANGE
+- Keep everything that works now. All existing tests must still pass. "Load sample day" must still give 262 tickets, 32% online, 22% under 30, 91% with an age group and EGP 4,390 ticket income.
+- All rules, prices, limits and answers stay on the server. The browser must not read or write Firestore directly, and the Firestore rules must stay closed. If you get PERMISSION_DENIED, stop and tell me.
+- Do not use the Gemini API or any other AI model inside the app. Do not turn on billing. Do not publish.
+- Visitor pages work in English and Arabic (right to left), at 360 pixels wide, with a keyboard and with a screen reader. Use the same colours, font and button sizes as now. Turn off movement for people who ask for reduced motion.
+- Collect no new personal data. Count actions as totals only, never by person.
+- Use the content at the end of this message exactly. It is invented sample content. If you need more visitor text, show it to me in both languages for approval.
+- Keep the free daily database limit in mind. Read fixed content once and keep it in memory. Do not read it again on every page.
+- "Start empty" and "Load sample day" must also reset the data of this upgrade.
+
+BUILD THIS
+1. Page "/tour". No sign-in. It should take about three minutes.
+2. Three rooms, one for each gallery. Each room is a drawn gallery wall with a floor, soft light and its three artworks in frames. Each room has its own wall colour.
+3. The visitor moves along the wall by swiping, with arrow buttons or with the arrow keys. A small map shows the three rooms and where the visitor is.
+4. Pressing an artwork moves closer. Show the picture large, with zoom, then its story in short lines. Add "Listen", which uses the phone's own reading voice in the chosen language. Hide "Listen" if the phone has no voice for that language.
+5. At the end of each room, ask one light question: "Which one would you hang in your room?" Then show the percentage for each artwork. Save only totals, and count one vote for each room on each phone.
+6. The last screen says: "The real ones are bigger. Come and see." with "Book a visit", "Play the art hunt" and "Invite friends". Show only the buttons whose feature is already in the app.
+7. Do not use a 3D engine, a headset or heavy pictures. The first room should be ready to use in under 3 seconds on a normal 4G phone.
+8. Prepare for later: each artwork can have an optional video link and an optional 360-degree photo link. If empty, show nothing. Do not show "coming soon".
+9. Add an "all artworks as a list" view for screen reader users.
+10. Do not give away the answers to the art hunt questions.
+11. Results: tours started, tours finished, favourite artwork in each room, and bookings that started from the tour. Bookings from the tour are the most important number, so show it first.
+
+EXTRA TEXT (English | Arabic)
+- Virtual tour | جولة افتراضية
+- Look closer | اقترب أكثر
+- Listen | استمع
+- Next room | القاعة التالية
+- Which one would you hang in your room? | أي لوحة تعلّقها في غرفتك؟
+- The real ones are bigger. Come and see. | الأعمال الحقيقية أكبر. تعال وشاهدها.
+- Show as a list | عرض كقائمة
+
+WHEN YOU FINISH
+1. Add automatic tests for: moving with the keyboard only, one vote for each room on each phone, percentages when there are no votes yet, the booking source "tour", reduced motion, and the list view
+2. Run all tests, old and new, and show me the real results. Do not say something works if you did not test it.
+3. List anything unfinished or different from this message.

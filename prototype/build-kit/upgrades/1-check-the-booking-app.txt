@@ -1,0 +1,15 @@
+Before we add anything new, check that the booking app is ready. Do not add features in this step.
+
+1. Run all automatic tests and show me the results.
+2. Make a table with three columns: check, result, and how you tested it. Include these checks:
+   - "Load sample day" gives 262 tickets, 32% online, 22% under 30, 91% with an age group and EGP 4,390 income.
+   - Today's 14:00 entry is full and cannot be booked.
+   - 1 adult and 1 student at 11:00 costs EGP 30 and leaves 14 places.
+   - A refused payment gives no ticket and releases the places.
+   - The gate accepts a ticket once and refuses it the second time.
+   - Staff pages refuse people who are not signed in or not on the staff list.
+   - The browser cannot read or write Firestore directly. Show me the full rules.
+   - Two bookings at the same moment cannot take the last place twice.
+   - The ticket code and secret token never reach the browser before payment is approved.
+3. Fix everything that fails, then run the tests again.
+4. Tell me clearly: is the app ready for new features, yes or no?

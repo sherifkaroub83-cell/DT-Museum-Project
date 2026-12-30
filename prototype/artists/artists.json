@@ -1,0 +1,3735 @@
+{
+  "updated": "2026-12-29",
+  "note": "Draft for team review. Texts are original, written from the listed sources. Copyright status covers Egypt only and is not legal advice.",
+  "artists": [
+    {
+      "id": "georges-sabbagh",
+      "name": "Georges Hanna Sabbagh",
+      "nameAr": "جورج حنا صباغ",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": false,
+      "born": "August 1887",
+      "bornPlace": "Alexandria",
+      "died": "9 December 1951",
+      "diedPlace": "Paris",
+      "style": "School of Paris",
+      "summary": "Alexandria-born painter who built his career in Paris and became a link between Egyptian and French art.",
+      "summaryAr": "رسام وُلد في الإسكندرية وعاش معظم حياته الفنية في باريس، وكان حلقة وصل بين الفن المصري والفن الفرنسي.",
+      "life": "He was sent to Paris in 1906 to study law, but chose art. He was a pupil of Maurice Denis and is described as the first Egyptian at the École du Louvre. He served in the British army in the First World War, taught at the Académie Ranson and at the School of Fine Arts in Cairo, and took French citizenship in 1930.",
+      "art": "He painted landscapes, seascapes and people. He also organised shows of French painting in Cairo and Alexandria in the late 1930s.",
+      "works": [
+        {
+          "title": "Maternités arabes",
+          "year": "",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [],
+      "whereToSee": [],
+      "checkNote": "Sources give 10 or 18 August 1887 as his birthday. He held both Egyptian and French citizenship.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Georges_Hanna_Sabbagh",
+        "https://dafbeirut.org/en/georges-hanna-sabbagh",
+        "https://www.onefineart.com/artists/painters/Georges-Sabbagh"
+      ],
+      "bornYear": 1887,
+      "diedYear": 1951,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2001,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "mohamed-naghi",
+      "name": "Mohamed Naghi",
+      "nameAr": "محمد ناجي",
+      "alsoKnownAs": [
+        "Mohamed Nagy",
+        "Mohamed Nagi",
+        "Muhammad Naji"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "17 January 1888",
+      "bornPlace": "Alexandria",
+      "died": "5 April 1956",
+      "diedPlace": "Giza",
+      "style": "Impressionism, mural painting",
+      "summary": "Painter and diplomat who made large murals about Egypt’s history and was the first Egyptian to lead the School of Fine Arts in Cairo.",
+      "summaryAr": "رسام ودبلوماسي رسم جداريات كبيرة عن تاريخ مصر، وكان أول مصري يدير مدرسة الفنون الجميلة في القاهرة.",
+      "life": "He studied law in Lyon (1906–1910) and art in Florence (1910–1914), and worked with Claude Monet in Giverny. He joined the diplomatic service in 1924. He led the School of Fine Arts in Cairo from 1937, the Museum of Modern Art from 1939 to 1947, and the Egyptian Academy in Rome from 1947 to 1950. He founded artists’ studios, called ateliers, in Alexandria, Luxor and Cairo. The painter Effat Naghi was his sister.",
+      "art": "He mixed the light of Impressionism with ideas from ancient Egyptian wall art. His most famous mural, The School of Alexandria, is about 7 by 3 metres.",
+      "works": [
+        {
+          "title": "The Renaissance of Egypt (Procession of Isis)",
+          "year": "about 1919–1922",
+          "medium": "Mural",
+          "place": "Made for the Egyptian parliament, Cairo"
+        },
+        {
+          "title": "The School of Alexandria",
+          "year": "1939–1952",
+          "medium": "Mural, about 7 × 3 m",
+          "place": "Shown at the Venice Biennale, 1952"
+        },
+        {
+          "title": "The Stick Players",
+          "year": "1930s",
+          "medium": "Painting",
+          "place": "Museum of Fine Arts, Alexandria"
+        },
+        {
+          "title": "Landscape with a Village",
+          "year": "1920",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Jeune fille portant des fèves en fleur",
+          "year": "1942",
+          "medium": "Oil on wood",
+          "place": "Mathaf, Doha"
+        }
+      ],
+      "awards": [
+        "Gold prize, Paris Salon, for The Renaissance of Egypt"
+      ],
+      "whereToSee": [
+        "Mohamed Naghi Museum, Giza (opened 1968)",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "Wikipedia says he died in Alexandria. Mathaf gives Giza and an exact date, so Giza is used here.",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/mohamed-naghi/",
+        "https://en.wikipedia.org/wiki/Mohamed_Nagy_(artist)",
+        "https://dafbeirut.org/en/mohamed-naghi",
+        "https://books.openedition.org/inha/7194"
+      ],
+      "bornYear": 1888,
+      "diedYear": 1956,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2006,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "ahmed-sabri",
+      "name": "Ahmed Sabri",
+      "nameAr": "أحمد صبري",
+      "alsoKnownAs": [
+        "Ahmad Sabry"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "20 April 1889",
+      "bornPlace": "Cairo",
+      "died": "8 March 1955",
+      "diedPlace": "",
+      "style": "Impressionism, portraits",
+      "summary": "One of the first great portrait painters of modern Egypt and the teacher of many later artists.",
+      "summaryAr": "من أوائل كبار رسامي الوجوه في مصر الحديثة، وأستاذ لعدد من أهم الفنانين بعده.",
+      "life": "He was orphaned young and grew up in the Darb al-Ahmar area of Cairo. He graduated from the School of Fine Arts in 1914 and studied in Paris from 1919, at the Académie de la Grande Chaumière and the Académie Julian. He taught at the School of Fine Arts from 1929 and led its painting department until 1951. He lost his sight a few years before he died.",
+      "art": "He is known for calm, clear portraits with warm Egyptian light. Hussein Bicar, Salah Taher and Hamed Owais were his students.",
+      "works": [
+        {
+          "title": "The Nun (Meditations)",
+          "year": "shown 1929",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "After Reading",
+          "year": "shown 1925",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "A Woman Plays the Oud",
+          "year": "",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Prize of honour, French Society of Artists, 1929",
+        "Gold medal, Paris Salon, 1929"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo (about 40 paintings)"
+      ],
+      "checkNote": "Sources differ on which painting won each 1929 prize.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ahmed_Sabri",
+        "https://www.fineart.gov.eg/Eng/CV/print_my_cv.asp?IDS=1803"
+      ],
+      "bornYear": 1889,
+      "diedYear": 1955,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2005,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "mahmoud-mokhtar",
+      "name": "Mahmoud Mokhtar",
+      "nameAr": "محمود مختار",
+      "alsoKnownAs": [
+        "Mahmoud Mukhtar",
+        "Mahmoud Moukhtar"
+      ],
+      "role": "Sculptor",
+      "woman": false,
+      "born": "10 May 1891",
+      "bornPlace": "Tunbarah, Nile Delta",
+      "died": "28 March 1934",
+      "diedPlace": "Cairo",
+      "style": "Neo-pharaonic, neoclassical",
+      "summary": "The father of modern Egyptian sculpture. He made Egypt’s Awakening, the famous statue at Cairo University.",
+      "summaryAr": "رائد النحت المصري الحديث وصاحب تمثال «نهضة مصر» الشهير أمام جامعة القاهرة.",
+      "life": "He was the son of a village mayor and moved to Cairo as a child. He joined the School of Fine Arts when it opened in 1908 and finished first in his class. Prince Youssef Kamal paid for him to study at the École des Beaux-Arts in Paris from 1912. He stayed in Paris during the First World War and worked at the Musée Grévin wax museum. He held a solo show at the Galerie Bernheim-Jeune in 1930.",
+      "art": "He joined the strong, simple forms of ancient Egypt with European technique. Peasant women are the heroes of many works. Egypt’s Awakening began as a small model in 1920, after the 1919 revolution. The large statue was unveiled in Cairo on 20 May 1928 and moved to Cairo University in 1955.",
+      "works": [
+        {
+          "title": "Egypt’s Awakening (Nahdat Misr)",
+          "year": "1920–1928",
+          "medium": "Granite",
+          "place": "Cairo University, Giza"
+        },
+        {
+          "title": "Al-Khamaseen",
+          "year": "1929",
+          "medium": "Sculpture",
+          "place": ""
+        },
+        {
+          "title": "Bride of the Nile (Arous al-Nil)",
+          "year": "",
+          "medium": "Stone",
+          "place": "Centre Pompidou, Paris"
+        },
+        {
+          "title": "On the Banks of the Nile",
+          "year": "1930",
+          "medium": "Bronze, 220 cm high",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Saad Zaghloul Pasha",
+          "year": "1930–1933",
+          "medium": "Bronze",
+          "place": "Mathaf, Doha"
+        }
+      ],
+      "awards": [
+        "Honourable mention, Salon of French Artists, 1920",
+        "Prize, Paris Salon, 1925",
+        "Gold medal, Grand Palais, Paris, 1929"
+      ],
+      "whereToSee": [
+        "Mahmoud Mokhtar Museum, Gezirah Island, Cairo",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/mahmoud-mokhtar/",
+        "https://en.wikipedia.org/wiki/Mahmoud_Mokhtar",
+        "https://commons.wikimedia.org/wiki/File:Mahmoud_Mukhtar,_Nahdat_Misr_(Egypt%27s_Reawakening),_1920-1928.jpg"
+      ],
+      "bornYear": 1891,
+      "diedYear": 1934,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 1984,
+      "pictures": "free photos available"
+    },
+    {
+      "id": "youssef-kamel",
+      "name": "Youssef Kamel",
+      "nameAr": "يوسف كامل",
+      "alsoKnownAs": [
+        "Yusuf Kamil"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "26 May 1891",
+      "bornPlace": "Cairo",
+      "died": "12 December 1971",
+      "diedPlace": "Cairo",
+      "style": "Impressionism",
+      "summary": "Painter of sunlit villages, animals and old Cairo streets, and a leading Egyptian Impressionist.",
+      "summaryAr": "رسام القرى المشمسة والحيوانات وشوارع القاهرة القديمة، وأحد أهم الانطباعيين المصريين.",
+      "life": "He entered the School of Fine Arts in 1908 and graduated in 1911. He and Ragheb Ayad helped each other: in 1921 and 1922 each did the other’s teaching job, so both could spend a year in Italy. He then studied in Rome from 1925 to 1929. He led the painting section in Cairo from 1937, the Museum of Modern Art in 1948–1949 and the School of Fine Arts from 1950 to 1953.",
+      "art": "He painted outdoors with quick, soft strokes and bright light.",
+      "works": [
+        {
+          "title": "Egyptian Village",
+          "year": "1930",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Al-Shahad",
+          "year": "1928",
+          "medium": "Oil on wood",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Roma",
+          "year": "1926",
+          "medium": "Oil on board",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Winter Sun (Soleil d’hiver)",
+          "year": "1938",
+          "medium": "Painting",
+          "place": "Dalloul Art Foundation, Beirut"
+        }
+      ],
+      "awards": [
+        "State Merit Award, Egypt, 1960"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Agricultural Museum, Cairo",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/youssef-kamel/",
+        "https://dafbeirut.org/en/youssef-kamel",
+        "https://english.ahram.org.eg/News/373300.aspx"
+      ],
+      "bornYear": 1891,
+      "diedYear": 1971,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2021,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "habib-gorgi",
+      "name": "Habib Gorgi",
+      "nameAr": "حبيب جورجي",
+      "alsoKnownAs": [
+        "Habib Georgy"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "1892",
+      "bornPlace": "",
+      "died": "1965",
+      "diedPlace": "",
+      "style": "Watercolour, art education",
+      "summary": "Painter and teacher who believed that every child has a natural gift for art.",
+      "summaryAr": "رسام ومعلم آمن بأن كل طفل يملك موهبة فنية فطرية.",
+      "life": "He first studied mathematics, then changed to art in 1915. A scholarship took him to England in 1920 to learn watercolour and teaching methods. He founded an art society in 1928 and a folk art school that ran from about 1938 to 1951. His son-in-law, Ramses Wissa Wassef, continued his ideas at the famous art centre in Harraniya, Giza.",
+      "art": "He painted Egyptian landscapes and desert monasteries in watercolour. In his school, children made sculpture and textiles freely, without copying.",
+      "works": [
+        {
+          "title": "Landscapes and desert monasteries",
+          "year": "",
+          "medium": "Watercolour",
+          "place": ""
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Ramses Wissa Wassef Art Centre, Harraniya, Giza (his students’ sculptures)"
+      ],
+      "checkNote": "His exact birth and death dates and places were not found. One source dates his art society to 1933.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Habib_Gorgi",
+        "https://dafbeirut.org/en/ramses-younan"
+      ],
+      "bornYear": 1892,
+      "diedYear": 1965,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2015,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "mohamed-hassan",
+      "name": "Mohamed Hassan",
+      "nameAr": "محمد حسن",
+      "alsoKnownAs": [
+        "Mohamed Bey Hassan"
+      ],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "4 May 1892",
+      "bornPlace": "Dakahlia",
+      "died": "13 December 1961",
+      "diedPlace": "",
+      "style": "Pioneers, decorative arts",
+      "summary": "Pioneer artist who worked in many forms and helped to build Egypt’s schools of applied and fine arts.",
+      "summaryAr": "فنان من جيل الرواد عمل في أكثر من مجال، وساهم في بناء مدارس الفنون التطبيقية والجميلة في مصر.",
+      "life": "He entered the School of Fine Arts in 1908 and later studied in Rome, like Ragheb Ayad and Youssef Kamel. He became dean of the School of Applied Arts in 1937, led the School of Fine Arts from 1939 to 1941, directed the Egyptian Academy in Rome from 1952 and the Museum of Fine Arts in Alexandria from 1958.",
+      "art": "He made drawings, paintings and small bronzes.",
+      "works": [
+        {
+          "title": "The Workshop (L’atelier)",
+          "year": "1926",
+          "medium": "Ink and watercolour",
+          "place": "Museum of Modern Egyptian Art, Cairo"
+        },
+        {
+          "title": "Three Horsemen (Les trois cavaliers)",
+          "year": "1940",
+          "medium": "Bronze",
+          "place": "Museum of Modern Egyptian Art, Cairo"
+        }
+      ],
+      "awards": [
+        "State Merit Prize, Egypt (nominated 1961, given after his death)"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://www.fineart.gov.eg/Eng/CV/cv.asp?IDS=323",
+        "https://rawi-publishing.com/articles/creating-a-new-world",
+        "https://www.peterlang.com/view/9783034327039/fm_preface.xhtml"
+      ],
+      "bornYear": 1892,
+      "diedYear": 1961,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2011,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "ragheb-ayad",
+      "name": "Ragheb Ayad",
+      "nameAr": "راغب عياد",
+      "alsoKnownAs": [
+        "Ragheb Ayyad"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "1892",
+      "bornPlace": "Egypt",
+      "died": "16 December 1982",
+      "diedPlace": "Cairo",
+      "style": "Expressionism, folk life",
+      "summary": "He painted cafés, markets, farms and folk dances with fast, lively lines inspired by ancient tomb walls.",
+      "summaryAr": "رسم المقاهي والأسواق والحقول والرقص الشعبي بخطوط سريعة حية مستوحاة من جدران المقابر القديمة.",
+      "life": "He joined the School of Fine Arts in its first year, 1908, and graduated in 1911. He studied in Rome from 1925 and finished in 1928. He helped to reorganise the Coptic Museum in 1941 and directed the Museum of Modern Art from 1950 to 1955, where he made a section for the sculptor Mahmoud Mokhtar.",
+      "art": "He moved away from academic painting and arranged figures in rows, as in ancient Egyptian tombs. He also made church icons and wall decorations.",
+      "works": [
+        {
+          "title": "Women Washing",
+          "year": "1922",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Man near a Palm",
+          "year": "1923",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Café in Aswan",
+          "year": "1933",
+          "medium": "Painting, 60.5 × 69 cm",
+          "place": "Museum of Modern Egyptian Art, Cairo"
+        },
+        {
+          "title": "Al-Saka (The Water Carrier)",
+          "year": "1948",
+          "medium": "Acrylic on paper",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Aswan",
+          "year": "1960s",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "State Merit Award, Egypt, 1965"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "Sources give 10 March or 2 October 1892, and Cairo or a Delta village as his birthplace.",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/ragheb-ayad/",
+        "https://barjeelartfoundation.org/artist/egypt/ragheb-ayad",
+        "https://dubaicollection.ae/en/artist/ragheb-ayad"
+      ],
+      "bornYear": 1892,
+      "diedYear": 1982,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2032,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "mahmoud-said",
+      "name": "Mahmoud Said",
+      "nameAr": "محمود سعيد",
+      "alsoKnownAs": [
+        "Mahmoud Saïd",
+        "Mahmoud Sa'id"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "8 April 1897",
+      "bornPlace": "Alexandria",
+      "died": "8 April 1964",
+      "diedPlace": "Alexandria",
+      "style": "Egyptian modernism",
+      "summary": "A judge who became one of the most admired painters in the Arab world, known for glowing light and the people of Alexandria.",
+      "summaryAr": "قاضٍ أصبح من أشهر رسامي العالم العربي، وعُرف بالضوء الدافئ وبتصوير أهل الإسكندرية.",
+      "life": "His father was Prime Minister of Egypt and his niece became Queen Farida. He studied law to please his family and graduated in 1918, but he also took art lessons with Amelia Casonato Daforno and Arturo Zanieri, and at the Académie Julian in Paris. He worked as a judge for many years and left the law in the late 1940s to paint full time. He died on his 67th birthday.",
+      "art": "He painted portraits, women of Alexandria, festivals, prayer and boats, with deep colours and solid, rounded forms. In later years he painted landscapes.",
+      "works": [
+        {
+          "title": "La Ville (The City)",
+          "year": "1937",
+          "medium": "Oil painting",
+          "place": "Museum of Modern Egyptian Art, Cairo"
+        },
+        {
+          "title": "The Whirling Dervishes",
+          "year": "1929",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "Les Chadoufs",
+          "year": "1934",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "El-Norag",
+          "year": "1936",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "The Inauguration of the Suez Canal",
+          "year": "1947",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Medal for Honorary Merit, France, 1951",
+        "State Merit Award for Arts, Egypt, 1960"
+      ],
+      "whereToSee": [
+        "Mahmoud Said Museum, Gianaclis, Alexandria (his family villa)",
+        "Museum of Modern Egyptian Art, Cairo"
+      ],
+      "checkNote": "Sources say he left the law in 1947 or 1949.",
+      "sources": [
+        "https://english.ahram.org.eg/News/532416.aspx",
+        "https://prabook.com/web/mahmoud.said/3719919",
+        "https://artsandculture.google.com/entity/m0jwymvk"
+      ],
+      "bornYear": 1897,
+      "diedYear": 1964,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2014,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "amy-nimr",
+      "name": "Amy Nimr",
+      "nameAr": "إيمي نمر",
+      "alsoKnownAs": [
+        "Amy Smart"
+      ],
+      "role": "Painter",
+      "woman": true,
+      "born": "9 August 1898",
+      "bornPlace": "Cairo",
+      "died": "24 January 1974",
+      "diedPlace": "Paris",
+      "style": "Surrealism",
+      "summary": "Painter and writer who brought Egypt’s Surrealists together and later painted dark pictures about loss and war.",
+      "summaryAr": "رسامة وكاتبة ساندت السرياليين في مصر، ثم رسمت أعمالًا داكنة عن الفقد والحرب.",
+      "life": "She studied at the Slade School in London from 1916 to 1920. She held her first solo show at the Bernheim-Jeune gallery in Paris in 1926. In the 1930s she joined the Art and Liberty group with her husband, Walter Smart. She left Egypt in the 1950s and settled in Paris.",
+      "art": "She first painted Nubians, Bedouins and still lifes. In the 1940s her pictures became dark and surreal, and in the 1950s abstract.",
+      "works": [],
+      "awards": [
+        "First prize for Painting from Life, Slade School, 1919"
+      ],
+      "whereToSee": [],
+      "checkNote": "Sources differ on her birth year: an official record says 1907, but most writers accept 1898.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amy_Nimr"
+      ],
+      "bornYear": 1898,
+      "diedYear": 1974,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2024,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "effat-naghi",
+      "name": "Effat Naghi",
+      "nameAr": "عفت ناجي",
+      "alsoKnownAs": [
+        "Effat Nagy"
+      ],
+      "role": "Painter",
+      "woman": true,
+      "born": "5 April 1905",
+      "bornPlace": "Alexandria",
+      "died": "4 October 1994",
+      "diedPlace": "",
+      "style": "Folk art, mixed media",
+      "summary": "Painter who used folk magic, old manuscripts and archaeology in her art.",
+      "summaryAr": "رسامة استلهمت في فنها السحر الشعبي والمخطوطات القديمة والآثار.",
+      "life": "Her first art teachers were a private tutor and her brother, Mohamed Naghi. She studied at the Arts Academy in Rome in 1947 and worked in Egypt with the French painter André Lhote. She married the artist and researcher Saad al-Khadem in 1945. In 1963 she was one of 64 artists asked to record the Nubian sites before the High Dam flooded them.",
+      "art": "Egyptian archaeology and popular traditions are her main subjects. In 1956 her brother said that her work was better than his.",
+      "works": [
+        {
+          "title": "Works on the Nubian sites",
+          "year": "1963–1964",
+          "medium": "Shown at the High Dam Exhibition",
+          "place": ""
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Museum of Saad al-Khadem and Effat Naghi, Cairo (24 of her paintings)"
+      ],
+      "checkNote": "One source gives 1997 as the year of her death.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Effat_Nagy"
+      ],
+      "bornYear": 1905,
+      "diedYear": 1994,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2044,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "mayo",
+      "name": "Mayo (Antoine Malliarakis)",
+      "nameAr": "مايو (أنطوان مالياراكيس)",
+      "alsoKnownAs": [
+        "Antoine Mayo"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "15 February 1905",
+      "bornPlace": "Port Said",
+      "died": "1 October 1990",
+      "diedPlace": "Seine-Port, France",
+      "style": "Surrealism, stage and film design",
+      "summary": "Painter from Port Said who worked in Paris among the Surrealists and also designed for stage and film.",
+      "summaryAr": "رسام من بورسعيد عمل في باريس بين السرياليين وصمم أيضًا للمسرح والسينما.",
+      "life": "His father was Greek and his mother was French. He went to Paris in 1924. He exhibited with Giorgio de Chirico in 1929. He was made a Commander of the Order of Arts and Letters in France.",
+      "art": "He painted crowds of strange, moving figures and scenes of Egypt.",
+      "works": [
+        {
+          "title": "Coups de bâtons",
+          "year": "1937",
+          "medium": "Oil on canvas, 167 × 243 cm",
+          "place": "Kunstsammlung Nordrhein-Westfalen, Düsseldorf"
+        },
+        {
+          "title": "Ismailia, the Arab Market",
+          "year": "1934",
+          "medium": "Oil on canvas",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Commander of the Order of Arts and Letters, France"
+      ],
+      "whereToSee": [
+        "Kunstsammlung Nordrhein-Westfalen, Düsseldorf"
+      ],
+      "checkNote": "Some sources give 1906 as his birth year. Some museums call him Greek or French.",
+      "sources": [
+        "https://www.annexgalleries.com/artists/biography/4291",
+        "https://kunstsammlung.de/en/collection/work/coups-de-batons-1937_EN",
+        "https://www.sothebys.com/en/auctions/ecatalogue/2017/boundless-dubai-db1701/lot.55.html"
+      ],
+      "bornYear": 1905,
+      "diedYear": 1990,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2040,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "hassan-mohamed-hassan",
+      "name": "Hassan Mohamed Hassan",
+      "nameAr": "حسن محمد حسن",
+      "alsoKnownAs": [
+        "Hassan Mohamed Hassan el-Feky"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "1906",
+      "bornPlace": "Cairo",
+      "died": "30 March 1990",
+      "diedPlace": "Cairo",
+      "style": "Classical painting, big ideas",
+      "summary": "He painted huge scenes about struggle, freedom and war, and critics called him the painter of epics.",
+      "summaryAr": "رسم مشاهد ضخمة عن الكفاح والحرية والحرب، ولقبه النقاد برسام الملاحم.",
+      "life": "He graduated from the School of Arts and Decoration in 1926 and was sent to Europe in 1929, where he also took evening classes in Venice. He taught applied arts in Cairo from 1931 and stopped in 1966. He wrote four books about art.",
+      "art": "He kept to classical drawing and brown colours, and mixed in ancient Egyptian, Islamic and folk signs.",
+      "works": [
+        {
+          "title": "Struggle of Life",
+          "year": "",
+          "medium": "Large painting",
+          "place": "Artist’s family, Cairo"
+        },
+        {
+          "title": "Nuclear Beast",
+          "year": "",
+          "medium": "Large painting",
+          "place": ""
+        },
+        {
+          "title": "Egypt Breaking Chains and Seeking Its Idol",
+          "year": "",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [],
+      "whereToSee": [],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hassan_Mohamed_Hassan"
+      ],
+      "bornYear": 1906,
+      "diedYear": 1990,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2040,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "seif-wanly",
+      "name": "Seif Wanly",
+      "nameAr": "سيف وانلي",
+      "alsoKnownAs": [
+        "Seif Wanli"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "31 March 1906",
+      "bornPlace": "Alexandria",
+      "died": "15 February 1979",
+      "diedPlace": "Stockholm",
+      "style": "Modernism, theatre and circus",
+      "summary": "Alexandria painter who, with his brother Adham, brought modern art, theatre and music onto the canvas.",
+      "summaryAr": "رسام سكندري نقل مع أخيه أدهم الفن الحديث والمسرح والموسيقى إلى اللوحة.",
+      "life": "He trained in the studio of the Italian painter Otorino Becchi. In 1942 he opened a studio with his brother Adham. They took part in more than 17 exhibitions, including Venice and São Paulo. In the late 1950s he travelled to Nubia and painted its people before they had to move for the High Dam.",
+      "art": "He tried many modern styles and is remembered for movement, colour and stage life.",
+      "works": [
+        {
+          "title": "Paintings of Nubia",
+          "year": "late 1950s",
+          "medium": "Paintings and drawings",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "State Merit Award, Egypt, 1973"
+      ],
+      "whereToSee": [
+        "Mahmoud Said Museum, Alexandria (a floor for the Wanly brothers)",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Seif_Wanly"
+      ],
+      "bornYear": 1906,
+      "diedYear": 1979,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2029,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "ahmad-osman",
+      "name": "Ahmad Osman",
+      "nameAr": "أحمد عثمان",
+      "alsoKnownAs": [
+        "Ahmed Osman"
+      ],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "8 July 1907",
+      "bornPlace": "Eneiba, Nubia",
+      "died": "13 November 1970",
+      "diedPlace": "Alexandria",
+      "style": "Public sculpture",
+      "summary": "Nubian-born sculptor who made the eagle on the Cairo Tower and founded the Faculty of Fine Arts in Alexandria.",
+      "summaryAr": "نحات من النوبة صنع نسر برج القاهرة وأسس كلية الفنون الجميلة في الإسكندرية.",
+      "life": "He graduated from the School of Decorative Arts in Cairo in 1927 and studied sculpture in Rome, where he finished in 1932, and then in Florence. He led the sculpture section in Cairo from 1937 and founded the Alexandria faculty in 1957. In 1959 he joined the UNESCO campaign for Nubia and helped to plan how to cut and rebuild the temples of Abu Simbel.",
+      "art": "He is best known for public works and for bronze heads of peasant women.",
+      "works": [
+        {
+          "title": "Reliefs on the Giza Zoo gate (with Mansour Farag)",
+          "year": "1936",
+          "medium": "Relief",
+          "place": "Giza"
+        },
+        {
+          "title": "Reliefs on the Ibrahim Pasha monument",
+          "year": "1947",
+          "medium": "Bronze",
+          "place": "Opera Square, Cairo"
+        },
+        {
+          "title": "Eagle of the Cairo Tower",
+          "year": "1961",
+          "medium": "Bronze",
+          "place": "Cairo Tower, Zamalek"
+        }
+      ],
+      "awards": [
+        "State Merit Award, Egypt, 1968"
+      ],
+      "whereToSee": [
+        "Cairo Tower and Giza Zoo gate (outdoors)",
+        "Museum of Modern Egyptian Art, Cairo",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/ahmad-osman/",
+        "https://english.ahram.org.eg/News/366333.aspx"
+      ],
+      "bornYear": 1907,
+      "diedYear": 1970,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2020,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "daria-gamsaragan",
+      "name": "Daria Gamsaragan",
+      "nameAr": "داريا جامساراجان",
+      "alsoKnownAs": [
+        "Daria Kamsaragan"
+      ],
+      "role": "Sculptor",
+      "woman": true,
+      "born": "24 April 1907",
+      "bornPlace": "Alexandria",
+      "died": "1 March 1986",
+      "diedPlace": "Paris",
+      "style": "Sculpture and medals",
+      "summary": "Sculptor from Alexandria who also made medals for the Paris Mint and jewellery for famous fashion houses.",
+      "summaryAr": "نحاتة من الإسكندرية صممت أيضًا ميداليات لدار السك في باريس وحليًا لبيوت أزياء شهيرة.",
+      "life": "She finished school in Alexandria in 1924 and studied art in Paris, where Antoine Bourdelle was one of her teachers. She made about fifteen medals for the Paris Mint from 1967 to 1982. She also wrote novels under the name Anne Sarag.",
+      "art": "She worked in sculpture, medals and jewellery. In 1966 she made a monument to Armenian writers and thinkers near Paris.",
+      "works": [
+        {
+          "title": "Crucified",
+          "year": "",
+          "medium": "Sculpture",
+          "place": ""
+        },
+        {
+          "title": "Monument to Armenian intellectuals",
+          "year": "1966",
+          "medium": "Monument",
+          "place": "Bagneux cemetery, near Paris"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Museum of Fine Arts, Alexandria",
+        "Museum of Modern Egyptian Art, Cairo",
+        "Musée d’Art Moderne de Paris"
+      ],
+      "checkNote": "One source gives 1902 as her birth year.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Daria_Gamsaragan"
+      ],
+      "bornYear": 1907,
+      "diedYear": 1986,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2036,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "margo-veillon",
+      "name": "Margo Veillon",
+      "nameAr": "مارجو فيون",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": true,
+      "born": "19 February 1907",
+      "bornPlace": "Cairo",
+      "died": "9 June 2003",
+      "diedPlace": "Cairo",
+      "style": "Egyptian life and landscape",
+      "summary": "Swiss painter born in Cairo who drew Egypt and its people for more than seventy years.",
+      "summaryAr": "رسامة سويسرية وُلدت في القاهرة ورسمت مصر وأهلها أكثر من سبعين عامًا.",
+      "life": "Her father was Swiss and her mother Austrian. She studied art in Paris from 1929 to 1932, then came back to Egypt and lived there for the rest of her life. Before she died, she gave her studio to the American University in Cairo.",
+      "art": "She worked in oil, watercolour, drawing and print. She loved movement: markets, farmers, dancers and the Nile.",
+      "works": [],
+      "awards": [],
+      "whereToSee": [
+        "American University in Cairo"
+      ],
+      "checkNote": "She had Swiss nationality. No confirmed list of single works was found.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Margo_Veillon"
+      ],
+      "bornYear": 1907,
+      "diedYear": 2003,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2053,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "adham-wanly",
+      "name": "Adham Wanly",
+      "nameAr": "أدهم وانلي",
+      "alsoKnownAs": [
+        "Adham Wanli",
+        "Ibrahim Adham Wanly"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "25 February 1908",
+      "bornPlace": "Alexandria",
+      "died": "20 December 1959",
+      "diedPlace": "",
+      "style": "Theatre, circus and ballet",
+      "summary": "He painted dancers, clowns and opera singers under stage lights, and drew funny caricatures.",
+      "summaryAr": "رسم الراقصين والمهرجين ومغني الأوبرا تحت أضواء المسرح، وعُرف أيضًا برسومه الساخرة.",
+      "life": "He trained with the Italian painter Otorino Becchi from 1932, then opened a studio with his brother Seif. He showed his work in Venice, São Paulo and at the Alexandria Biennale.",
+      "art": "Ballet, circus, theatre and opera were his favourite subjects. He liked fast movement and strong stage light. He also drew caricatures of himself and his friends.",
+      "works": [
+        {
+          "title": "Scenes of ballet, circus and opera",
+          "year": "",
+          "medium": "Paintings",
+          "place": ""
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Mahmoud Said Museum, Alexandria (a floor for the Wanly brothers)"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adham_Wanly",
+        "https://en.wikipedia.org/wiki/Seif_Wanly"
+      ],
+      "bornYear": 1908,
+      "diedYear": 1959,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2009,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "marguerite-nakhla",
+      "name": "Marguerite Nakhla",
+      "nameAr": "مارجريت نخلة",
+      "alsoKnownAs": [
+        "Margaret Nakhla"
+      ],
+      "role": "Painter",
+      "woman": true,
+      "born": "10 December 1908",
+      "bornPlace": "Alexandria",
+      "died": "1977",
+      "diedPlace": "Alexandria",
+      "style": "City life, Coptic art",
+      "summary": "A pioneer woman painter who showed crowds, markets and the stock exchange with sharp humour.",
+      "summaryAr": "رسامة رائدة صورت الزحام والأسواق والبورصة بروح ساخرة ودقيقة.",
+      "life": "She studied at the École des Beaux-Arts in Paris from 1934 to 1939 and learned fresco there in 1951. She was one of the first teachers at the institute of fine arts for women teachers in Cairo.",
+      "art": "She painted street life, public baths, weddings and trading halls. She also made church panels and Bible scenes in a Coptic style.",
+      "works": [
+        {
+          "title": "Hammam (Le Bain turc)",
+          "year": "1947",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "The Cairo Stock Exchange",
+          "year": "1948",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "The Paris Stock Exchange (La Bourse de Paris)",
+          "year": "1949",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "Women in the Life of Christ",
+          "year": "1959",
+          "medium": "Painted panels",
+          "place": "St Mary’s Coptic Church, Zamalek, Cairo"
+        }
+      ],
+      "awards": [
+        "Silver medal, Agricultural and Industrial Exhibition, Cairo, 1931",
+        "Bronze medal, International Exposition, Paris, 1937",
+        "Honourable mention, Salon of French Artists, 1939"
+      ],
+      "whereToSee": [
+        "St. Mark’s Coptic Museum, Toronto",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/marguerite-nakhla/",
+        "https://en.wikipedia.org/wiki/Marguerite_Nakhla",
+        "https://www.fineart.gov.eg/Eng/CV/CV.asp?IDS=322"
+      ],
+      "bornYear": 1908,
+      "diedYear": 1977,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2027,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "salah-taher",
+      "name": "Salah Taher",
+      "nameAr": "صلاح طاهر",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": false,
+      "born": "1911",
+      "bornPlace": "Cairo",
+      "died": "6 February 2007",
+      "diedPlace": "",
+      "style": "Abstract art",
+      "summary": "A very productive painter who moved from portraits to free, colourful abstract art.",
+      "summaryAr": "رسام غزير الإنتاج انتقل من رسم الوجوه إلى التجريد الحر المليء بالألوان.",
+      "life": "He graduated from the School of Fine Arts in Cairo in 1934, where Ahmed Sabri was his teacher, and later taught there until 1954. He directed the Museum of Modern Art and, from 1962, the Cairo Opera House. In 1966 he joined Al-Ahram newspaper and later became its art adviser.",
+      "art": "He was called a philosopher of art. Wikipedia reports about 15,000 paintings and more than 80 solo shows.",
+      "works": [
+        {
+          "title": "Metaphysic",
+          "year": "",
+          "medium": "Painting",
+          "place": "Barjeel Art Foundation, Sharjah"
+        },
+        {
+          "title": "More than 35 paintings for Al-Ahram",
+          "year": "",
+          "medium": "Paintings",
+          "place": "Al-Ahram building, Cairo"
+        }
+      ],
+      "awards": [
+        "Guggenheim award, 1961"
+      ],
+      "whereToSee": [
+        "Al-Ahram building, Cairo",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "Sources differ on the year he began to direct the Museum of Modern Art (1954 or 1961). One source wrongly gives 2003 as the year of his death.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Salah_Taher",
+        "https://findingaids.library.nyu.edu/arabartarchive/ad_mc_107/",
+        "https://english.ahram.org.eg/NewsContentP/50/418357/AlAhram-Weekly/Salah-Taher-%E2%80%93-a-philosopher-of-art.aspx"
+      ],
+      "bornYear": 1911,
+      "diedYear": 2007,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2057,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "clea-badaro",
+      "name": "Clea Badaro",
+      "nameAr": "كليا بدارو",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": true,
+      "born": "1913",
+      "bornPlace": "Cairo",
+      "died": "1968",
+      "diedPlace": "",
+      "style": "Portraits, circus and women",
+      "summary": "Alexandria painter of sailors, circus horses and golden women. A character in Lawrence Durrell’s novels is based on her.",
+      "summaryAr": "رسامة سكندرية صورت البحارة وخيول السيرك والنساء بخلفيات ذهبية، واستوحى منها لورانس داريل إحدى شخصيات رواياته.",
+      "life": "She grew up with her grandmother in Switzerland and studied art in Lausanne. She came back to Egypt and settled in Alexandria. In the 1940s she worked in hospitals and canteens for soldiers and painted what she saw. She had a studio at the Atelier of Alexandria.",
+      "art": "In 1963, after a trip to Ravenna in Italy, she painted groups of Egyptian women on gold, scratching the surface to look like mosaic.",
+      "works": [
+        {
+          "title": "La Chatte (The Cat)",
+          "year": "1958",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "Egyptian women on gold",
+          "year": "from 1963",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Prize, Cairo Salon, for La Chatte, 1958"
+      ],
+      "whereToSee": [],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clea_Badaro"
+      ],
+      "bornYear": 1913,
+      "diedYear": 1968,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2018,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "hussein-bicar",
+      "name": "Hussein Bicar",
+      "nameAr": "حسين بيكار",
+      "alsoKnownAs": [
+        "Hussein Bikar"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "2 January 1913",
+      "bornPlace": "Alexandria",
+      "died": "16 November 2002",
+      "diedPlace": "",
+      "style": "Illustration, portraits",
+      "summary": "Painter, poet and musician who made beautiful pictures for children’s magazines and newspapers.",
+      "summaryAr": "رسام وشاعر وموسيقي قدّم رسومًا جميلة لمجلات الأطفال والصحف.",
+      "life": "He taught lute from about the age of nine. He studied in Cairo with Ahmed Sabri, taught in Morocco from 1939, and later led the painting department in Cairo. He illustrated the children’s magazine Sinbad from 1952 and worked for the newspaper Akhbar El Yom.",
+      "art": "His lines are simple and clear, like ancient Egyptian drawing. He painted peasants, Nubia and Alexandria. His paintings for the film The Eighth Wonder tell the story of Abu Simbel.",
+      "works": [
+        {
+          "title": "Paintings for the film The Eighth Wonder",
+          "year": "about 1970–1972",
+          "medium": "Paintings (54 on show)",
+          "place": "Near Hurghada"
+        },
+        {
+          "title": "Illustrations for The Days, by Taha Hussein",
+          "year": "",
+          "medium": "Book illustration",
+          "place": ""
+        },
+        {
+          "title": "Sinbad magazine",
+          "year": "from 1952",
+          "medium": "Illustration",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Medal of Science and Arts, first class, 1967",
+        "State Merit Award, Egypt, 1978",
+        "Mubarak Prize for the arts, 2000"
+      ],
+      "whereToSee": [],
+      "checkNote": "The dates of the film paintings are estimated from the film’s 1973 showing in Berlin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hussein_Bicar"
+      ],
+      "bornYear": 1913,
+      "diedYear": 2002,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2052,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "mahmoud-moussa",
+      "name": "Mahmoud Moussa",
+      "nameAr": "محمود موسى",
+      "alsoKnownAs": [
+        "Mahmoud Mousa"
+      ],
+      "role": "Sculptor",
+      "woman": false,
+      "born": "16 May 1913",
+      "bornPlace": "Alexandria",
+      "died": "25 January 2003",
+      "diedPlace": "",
+      "style": "Neo-pharaonic, direct carving",
+      "summary": "Self-made sculptor who carved peasants and animals straight into granite, basalt and marble.",
+      "summaryAr": "نحات عصامي نحت الفلاحين والحيوانات مباشرة في الجرانيت والبازلت والرخام.",
+      "life": "He began in his father’s trade, making plaster decoration, and took evening art classes. He also trained with Mahmoud Mokhtar. He never studied in Europe. He taught direct carving at the Faculty of Fine Arts in Alexandria from 1957.",
+      "art": "His forms are compact and quiet, like ancient Egyptian sculpture.",
+      "works": [
+        {
+          "title": "The Cat and the Snake",
+          "year": "1978",
+          "medium": "Black marble",
+          "place": ""
+        },
+        {
+          "title": "Dove",
+          "year": "1982",
+          "medium": "Grey stone",
+          "place": ""
+        },
+        {
+          "title": "Egyptian Woman",
+          "year": "1990",
+          "medium": "Marble",
+          "place": "Dalloul Art Foundation, Beirut"
+        },
+        {
+          "title": "Reliefs at Alexandria railway station",
+          "year": "1957",
+          "medium": "Relief",
+          "place": "Alexandria"
+        }
+      ],
+      "awards": [
+        "Second prize in sculpture, Alexandria Biennale, 1955",
+        "First prize, Egyptian section, Alexandria Biennale, 1963",
+        "First prize for sculpture, Alexandria Biennale, 1995"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Museum of Fine Arts, Alexandria",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://site.dafbeirut.org/en/mahmoud-moussa",
+        "https://www.fineart.gov.eg/Eng/CV/CV.asp?IDS=284",
+        "https://picassogalleryeg.com/?p=6180"
+      ],
+      "bornYear": 1913,
+      "diedYear": 2003,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2053,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "ramses-younan",
+      "name": "Ramses Younan",
+      "nameAr": "رمسيس يونان",
+      "alsoKnownAs": [
+        "Ramsès Younane"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "10 April 1913",
+      "bornPlace": "Minya",
+      "died": "24 December 1966",
+      "diedPlace": "Cairo",
+      "style": "Surrealism, abstract art",
+      "summary": "Painter and writer who helped to start Egypt’s Surrealist movement, the Art and Liberty group.",
+      "summaryAr": "رسام وكاتب شارك في تأسيس جماعة «الفن والحرية» رائدة السريالية في مصر.",
+      "life": "He studied at the School of Fine Arts in Cairo but left in 1933 to teach drawing. He published a book on modern painting in 1938 and edited a magazine from 1941 until the government closed it in 1944. He lived in Paris from 1947 to 1956 and worked for French radio.",
+      "art": "His early pictures are strange, dreamlike scenes. From 1960 he painted abstract works in thick earth colours.",
+      "works": [
+        {
+          "title": "Untitled",
+          "year": "1946",
+          "medium": "Painting",
+          "place": "Dalloul Art Foundation, Beirut"
+        },
+        {
+          "title": "Tajrid (Abstract)",
+          "year": "1961",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Untitled",
+          "year": "1965",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        }
+      ],
+      "awards": [
+        "Artist grant, Ministry of Culture, Egypt, 1960"
+      ],
+      "whereToSee": [
+        "Mathaf, Doha",
+        "Dalloul Art Foundation, Beirut"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/ramses-younan/",
+        "https://en.wikipedia.org/wiki/Ramses_Younan",
+        "https://dafbeirut.org/en/ramses-younan"
+      ],
+      "bornYear": 1913,
+      "diedYear": 1966,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2016,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "saad-el-khadem",
+      "name": "Saad El-Khadem",
+      "nameAr": "سعد الخادم",
+      "alsoKnownAs": [
+        "Saad al-Khadim"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "1913",
+      "bornPlace": "Cairo",
+      "died": "1987",
+      "diedPlace": "Cairo",
+      "style": "Folk art",
+      "summary": "Painter and researcher who collected and studied Egypt’s folk arts.",
+      "summaryAr": "رسام وباحث جمع الفنون الشعبية المصرية ودرسها.",
+      "life": "He was sent to England to study in 1936. He married the painter Effat Naghi in 1945. He wrote many studies of folk art, customs and beliefs, and he taught younger artists such as Mostafa El-Razzaz.",
+      "art": "He joined folk traditions with modern painting. The home he shared with Effat Naghi is now a museum.",
+      "works": [],
+      "awards": [],
+      "whereToSee": [
+        "Museum of Saad al-Khadem and Effat Naghi, Cairo (34 of his works)"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://picassogalleryeg.com/?p=8250",
+        "https://rawi-publishing.com/articles/museums-and-more?lang=en",
+        "https://en.wikipedia.org/wiki/Effat_Nagy"
+      ],
+      "bornYear": 1913,
+      "diedYear": 1987,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2037,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "khadiga-riad",
+      "name": "Khadiga Riad",
+      "nameAr": "خديجة رياض",
+      "alsoKnownAs": [
+        "Khadiga Riaz",
+        "Khadija Riyad"
+      ],
+      "role": "Painter",
+      "woman": true,
+      "born": "18 January 1914",
+      "bornPlace": "Cairo",
+      "died": "26 August 1981",
+      "diedPlace": "Helwan",
+      "style": "Abstract art",
+      "summary": "The first Egyptian woman to exhibit abstract paintings, and a granddaughter of the poet Ahmed Shawqi.",
+      "summaryAr": "أول مصرية تعرض لوحات تجريدية، وحفيدة الشاعر أحمد شوقي.",
+      "life": "She studied from 1950 to 1955 with the Armenian painter Ashot Zorian. In 1959 she took part in the exhibitions that made abstract art known in Egypt. She won a state prize in 1962.",
+      "art": "She mixed sand and other natural materials into her paint. She also made jewellery from ancient “mummy beads”.",
+      "works": [],
+      "awards": [
+        "State prize for painting, Egypt, 1962"
+      ],
+      "whereToSee": [
+        "Barjeel Art Foundation, Sharjah"
+      ],
+      "checkNote": "No confirmed list of single works was found.",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/khadiga-riaz/",
+        "https://en.wikipedia.org/wiki/Khadiga_Riad"
+      ],
+      "bornYear": 1914,
+      "diedYear": 1981,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2031,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "kamel-telmissany",
+      "name": "Kamel el-Telmissany",
+      "nameAr": "كامل التلمساني",
+      "alsoKnownAs": [
+        "Kamel Telmisany"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "15 May 1915",
+      "bornPlace": "Nawa, Qalyubia",
+      "died": "March 1972",
+      "diedPlace": "Beirut",
+      "style": "Surrealism, expressionism",
+      "summary": "Surrealist painter who left painting for the cinema and became a film director.",
+      "summaryAr": "رسام سريالي ترك الرسم واتجه إلى السينما وأصبح مخرجًا.",
+      "life": "He left veterinary studies for art. He was one of the founders of the Art and Liberty group, with Georges Henein, Ramses Younan and Fouad Kamel. He also taught the young Inji Efflatoun. He stopped painting in the 1940s and worked in film.",
+      "art": "His paintings are dark and full of feeling, about fear, poverty and freedom.",
+      "works": [],
+      "awards": [],
+      "whereToSee": [],
+      "checkNote": "Sources give 1 or 3 March 1972. No confirmed list of single works was found.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kamel_el-Telmissany",
+        "https://muse.jhu.edu/article/848116/summary",
+        "https://www.melusine-surrealisme.fr/surr-ts-pays/personnes/kamel-el-telmissany"
+      ],
+      "bornYear": 1915,
+      "diedYear": 1972,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2022,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "abdel-badie",
+      "name": "Abdel Badie Abdel Hay",
+      "nameAr": "عبد البديع عبد الحي",
+      "alsoKnownAs": [
+        "Abdel Badi Abdel Hay"
+      ],
+      "role": "Sculptor",
+      "woman": false,
+      "born": "1916",
+      "bornPlace": "Egypt",
+      "died": "5 July 2004",
+      "diedPlace": "",
+      "style": "Direct carving in hard stone",
+      "summary": "Sculptor who came to art without formal training and mastered the hardest Egyptian stones.",
+      "summaryAr": "نحات بدأ من دون دراسة أكاديمية وبرع في نحت أصلب الأحجار المصرية.",
+      "life": "He learned sculpture in free courses at an art school in Cairo. Egyptian writers called him the “sheikh of sculptors”.",
+      "art": "He carved granite and basalt, the stones of the ancient Egyptians.",
+      "works": [
+        {
+          "title": "Mubaghata (Surprise)",
+          "year": "1972",
+          "medium": "Basalt",
+          "place": "Private collection"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Barjeel Art Foundation, Sharjah"
+      ],
+      "checkNote": "Few reliable sources were found. Ask an Egyptian museum or his family before using this entry.",
+      "sources": [
+        "https://gate.ahram.org.eg/News/3464244.aspx",
+        "https://www.masterworks.com/academy/artists/abdel-badie-abdel-hay"
+      ],
+      "bornYear": 1916,
+      "diedYear": 2004,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2054,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "gamal-el-sagini",
+      "name": "Gamal El-Sagini",
+      "nameAr": "جمال السجيني",
+      "alsoKnownAs": [
+        "Gamal al-Seguini"
+      ],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "7 January 1917",
+      "bornPlace": "Cairo",
+      "died": "November 1977",
+      "diedPlace": "Barcelona",
+      "style": "Symbolism, public sculpture",
+      "summary": "Sculptor who showed Egypt as a strong woman. In 1969 he threw some of his own statues into the Nile in protest.",
+      "summaryAr": "نحات صوّر مصر امرأة قوية، وألقى بعض تماثيله في النيل عام 1969 احتجاجًا.",
+      "life": "He was born in Bab El Shaaria, Cairo, and gained his sculpture diploma in 1938. He studied in Paris, and then in Rome, where he finished in 1950. In 1947 he helped to found the Group of Modern Art. He protested in 1969 because he felt that the state did not support artists. He died in Spain during an exhibition of his work.",
+      "art": "He worked in bronze and beaten copper, and made medals and paintings. His statue of the poet Ahmed Shawqi stands in the Villa Borghese gardens in Rome.",
+      "works": [
+        {
+          "title": "The Will",
+          "year": "1954",
+          "medium": "Beaten copper",
+          "place": ""
+        },
+        {
+          "title": "Egypt, My Mother Land",
+          "year": "1957",
+          "medium": "Bronze",
+          "place": ""
+        },
+        {
+          "title": "The Nile",
+          "year": "1958",
+          "medium": "Bronze",
+          "place": ""
+        },
+        {
+          "title": "The Great Crossing of the Suez Canal",
+          "year": "1973",
+          "medium": "Bronze",
+          "place": ""
+        },
+        {
+          "title": "Egypt, the Future",
+          "year": "1975",
+          "medium": "Bronze",
+          "place": ""
+        },
+        {
+          "title": "Ahmed Shawqi",
+          "year": "",
+          "medium": "Statue",
+          "place": "Villa Borghese gardens, Rome"
+        }
+      ],
+      "awards": [
+        "Mokhtar Trophy for Sculpture, 1937",
+        "State award presented by President Nasser, 1962",
+        "Medal of Honour, Italy, 1963"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo"
+      ],
+      "checkNote": "The same page gives 17 and 19 November 1977 for his death. Wikipedia says that some facts there need sources.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gamal_El-Sagini",
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/hamed-owais/"
+      ],
+      "bornYear": 1917,
+      "diedYear": 1977,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2027,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "hamed-abdalla",
+      "name": "Hamed Abdalla",
+      "nameAr": "حامد عبد الله",
+      "alsoKnownAs": [
+        "Hamed Abdallah"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "10 August 1917",
+      "bornPlace": "Cairo",
+      "died": "31 December 1985",
+      "diedPlace": "Paris",
+      "style": "Arabic letters in painting",
+      "summary": "Self-taught painter from a farming family who turned Arabic words into human figures.",
+      "summaryAr": "رسام علّم نفسه، من أسرة فلاحين، حوّل الكلمات العربية إلى أشكال بشرية.",
+      "life": "He learned ironwork at the School of Applied Arts but was not accepted at the School of Fine Arts. He held his first solo show in Cairo in 1941. He married the painter Tahia Halim in 1945. He moved to Denmark in 1956 and to Paris in 1966.",
+      "art": "He first painted people in cafés. From 1958 he made “word-forms”, where a word such as “sleep” looks like a sleeping body.",
+      "works": [
+        {
+          "title": "Noum (Sleep)",
+          "year": "1961",
+          "medium": "Gouache on paper",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "United",
+          "year": "1958",
+          "medium": "Paper collage",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Harmony",
+          "year": "1969",
+          "medium": "Mixed media on board",
+          "place": "Mathaf, Doha"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Mathaf, Doha",
+        "Barjeel Art Foundation, Sharjah"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/hamed-abdalla/"
+      ],
+      "bornYear": 1917,
+      "diedYear": 1985,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2035,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "kamel-moustafa",
+      "name": "Kamel Moustafa",
+      "nameAr": "كامل مصطفى",
+      "alsoKnownAs": [
+        "Kamel Mostafa"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "1917",
+      "bornPlace": "Alexandria",
+      "died": "1982",
+      "diedPlace": "Alexandria",
+      "style": "Impressionism",
+      "summary": "Alexandria painter of weddings, markets, boats and folk dances.",
+      "summaryAr": "رسام سكندري صوّر الأفراح والأسواق والمراكب والرقص الشعبي.",
+      "life": "He learned first from Mahmoud Said in Alexandria. He studied in Cairo from 1936, graduated in 1941, and studied in Italy from 1946 to 1950.",
+      "art": "His soft, quick brushwork shows everyday life in the city and the countryside.",
+      "works": [
+        {
+          "title": "Cairo Street Scene",
+          "year": "early 1950s",
+          "medium": "Oil on board",
+          "place": "Private collection"
+        },
+        {
+          "title": "Palestinian Refugees",
+          "year": "1968",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "Portrait of Ahmed Osman",
+          "year": "1979",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Museum of Fine Arts, Alexandria"
+      ],
+      "checkNote": "Sources differ on where he studied: Cairo or Alexandria.",
+      "sources": [
+        "https://cleg.art/?p=72467",
+        "https://picassogalleryeg.com/?p=1005",
+        "https://www.artnet.com/artists/kamel-moustafa/"
+      ],
+      "bornYear": 1917,
+      "diedYear": 1982,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2032,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "fouad-kamel",
+      "name": "Fouad Kamel",
+      "nameAr": "فؤاد كامل",
+      "alsoKnownAs": [
+        "Fouad Kamil"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "28 April 1919",
+      "bornPlace": "Beni Suef",
+      "died": "25 June 1973",
+      "diedPlace": "Cairo",
+      "style": "Surrealism, abstract art",
+      "summary": "Rebel painter who went from Surrealism to wild abstract art and shared both with his students.",
+      "summaryAr": "رسام متمرد انتقل من السريالية إلى التجريد الجامح ونقلهما إلى تلاميذه.",
+      "life": "He signed the manifesto “Long Live Degenerate Art” in 1938 and helped to found the Art and Liberty group in 1939. He worked as an art teacher in schools. He organised two important abstract exhibitions in 1959 and represented Egypt in São Paulo in 1961 and Venice in 1964.",
+      "art": "In the 1940s he drew dreamlike figures. By 1959 his work was fully abstract, with free, fast paint.",
+      "works": [
+        {
+          "title": "Untitled",
+          "year": "1941",
+          "medium": "Mixed media on paper",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Composition no. 3",
+          "year": "1962",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Formation",
+          "year": "1969",
+          "medium": "Oil on wood",
+          "place": "Mathaf, Doha"
+        }
+      ],
+      "awards": [
+        "First prize for painting, Egyptian section, Alexandria Biennale, 1968"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/fouad-kamel/"
+      ],
+      "bornYear": 1919,
+      "diedYear": 1973,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2023,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "hamed-owais",
+      "name": "Hamed Owais",
+      "nameAr": "حامد عويس",
+      "alsoKnownAs": [
+        "Hamed Ewais",
+        "Hamed Oweis"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "8 March 1919",
+      "bornPlace": "Kafr Mansour, Beni Suef",
+      "died": "30 September 2011",
+      "diedPlace": "Cairo",
+      "style": "Social realism",
+      "summary": "He painted workers, fishermen and farmers as giants with strong hands.",
+      "summaryAr": "رسم العمال والصيادين والفلاحين كعمالقة ذوي أيدٍ قوية.",
+      "life": "He came from a farming family and first worked as a metalworker. He graduated from the School of Fine Arts in 1944 and helped to found the Group of Modern Art in 1947. He taught at the Alexandria faculty from 1958 and led it from 1977 to 1979. He also studied in Madrid from 1967 to 1969.",
+      "art": "His huge figures almost fill the canvas. He admired the Mexican mural painters Diego Rivera and David Alfaro Siqueiros, and Mahmoud Said.",
+      "works": [
+        {
+          "title": "The Barber",
+          "year": "1955",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Nasser and the Nationalisation of the Canal",
+          "year": "1957",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Love and Peace",
+          "year": "1960",
+          "medium": "Acrylic on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "The Protector of Life (Le gardien de la vie)",
+          "year": "1967–1968",
+          "medium": "Painting, 132 × 100 cm",
+          "place": "Barjeel Art Foundation, Sharjah"
+        }
+      ],
+      "awards": [
+        "National winner, Guggenheim International Award, 1956",
+        "State Merit Award, Egypt, 1982",
+        "State Merit Award in Fine Arts, 2000"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Museum of Fine Arts, Alexandria",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/hamed-owais/",
+        "https://dafbeirut.org/en/HAMED-OWAIS",
+        "https://artsandculture.google.com/asset/LAHAN4bN9ujkcA"
+      ],
+      "bornYear": 1919,
+      "diedYear": 2011,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2061,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "mounir-canaan",
+      "name": "Mounir Canaan",
+      "nameAr": "منير كنعان",
+      "alsoKnownAs": [
+        "Munir Canaan"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "1919",
+      "bornPlace": "",
+      "died": "1999",
+      "diedPlace": "",
+      "style": "Abstract art, collage",
+      "summary": "Self-taught pioneer of abstract art who made pictures from paper, wood and scrap.",
+      "summaryAr": "رائد عصامي للفن التجريدي صنع لوحاته من الورق والخشب والمخلفات.",
+      "life": "He worked as a press illustrator and art adviser. He changed to abstract art in the mid-1940s and made his first collage in 1953. He showed with Ramses Younan and Fouad Kamel in the group “Towards the Unknown”.",
+      "art": "His art was ahead of its time in Egypt. He moved from geometric painting to collage with rough, everyday materials.",
+      "works": [
+        {
+          "title": "No. 13 and an Arrow",
+          "year": "",
+          "medium": "Mixed media",
+          "place": ""
+        }
+      ],
+      "awards": [],
+      "whereToSee": [],
+      "checkNote": "Sources differ on the year of his first abstract work (1945 or 1946).",
+      "sources": [
+        "https://almasargallery.com/mounir-canaan/",
+        "https://hemag-eg.com/article/41",
+        "https://v1.sharjahart.org/sharjah-art-foundation/projects/mounir-canaan-various-works-19451992",
+        "https://www.metmuseum.org/en/essays/egyptian-modern-art"
+      ],
+      "bornYear": 1919,
+      "diedYear": 1999,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2049,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "tahia-halim",
+      "name": "Tahia Halim",
+      "nameAr": "تحية حليم",
+      "alsoKnownAs": [
+        "Tahia Mohamed Halim"
+      ],
+      "role": "Painter",
+      "woman": true,
+      "born": "9 September 1919",
+      "bornPlace": "Sudan",
+      "died": "24 May 2003",
+      "diedPlace": "Egypt",
+      "style": "Expressionism, Nubia",
+      "summary": "She painted Nubia, the Nile and its boats with rough, earthy colours.",
+      "summaryAr": "رسمت النوبة والنيل ومراكبه بألوان ترابية خشنة ودافئة.",
+      "life": "She was born in Sudan and grew up in the royal palace in Cairo. She studied with the painter Hamed Abdallah and married him in 1945. They studied together at the Académie Julian in Paris from 1949 to 1951, then taught in a studio in central Cairo.",
+      "art": "She is seen as a pioneer of expressive painting in Egypt in the 1960s.",
+      "works": [],
+      "awards": [
+        "Guggenheim International Competition, 1958",
+        "Gold medal in painting, Knowledge Day, Egypt, 1960",
+        "State Encouragement Prize, Egypt, 1969"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Barjeel Art Foundation, Sharjah"
+      ],
+      "checkNote": "No confirmed list of single works was found.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tahia_Halim"
+      ],
+      "bornYear": 1919,
+      "diedYear": 2003,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2053,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "zeinab-abdel-hamid",
+      "name": "Zeinab Abdel Hamid",
+      "nameAr": "زينب عبد الحميد",
+      "alsoKnownAs": [
+        "Zeinab Abd al-Hamid"
+      ],
+      "role": "Painter",
+      "woman": true,
+      "born": "27 January 1919",
+      "bornPlace": "Qalyubia",
+      "died": "9 November 2002",
+      "diedPlace": "Cairo",
+      "style": "Cityscapes",
+      "summary": "Painter of busy Cairo streets, full of colour and tiny details.",
+      "summaryAr": "رسامة شوارع القاهرة المزدحمة، المليئة بالألوان والتفاصيل الدقيقة.",
+      "life": "She graduated in 1945 and later studied at the San Fernando academy in Madrid. She joined the Group of Modern Art in 1947 and taught art education in Cairo from 1952. Her husband was the painter Ezzeldin Hamouda.",
+      "art": "She worked in watercolour and oil. In 1992 she was asked to make a large mural for the Al-Ahram building.",
+      "works": [
+        {
+          "title": "Mural for Al-Ahram",
+          "year": "1992",
+          "medium": "Mural",
+          "place": "Al-Ahram building, Cairo"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Al-Ahram building, Cairo"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zeinab_Abd_al-Hamid",
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/hamed-owais/"
+      ],
+      "bornYear": 1919,
+      "diedYear": 2002,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2052,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "hassan-heshmat",
+      "name": "Hassan Heshmat",
+      "nameAr": "حسن حشمت",
+      "alsoKnownAs": [],
+      "role": "Sculptor",
+      "woman": false,
+      "born": "20 January 1920",
+      "bornPlace": "Menoufia",
+      "died": "July 2006",
+      "diedPlace": "",
+      "style": "Ceramics, porcelain",
+      "summary": "The first Egyptian artist to make porcelain sculpture, so that ordinary homes could own art.",
+      "summaryAr": "أول فنان مصري يصنع منحوتات من البورسلين ليدخل الفن إلى البيوت العادية.",
+      "life": "He studied ceramics and graduated in 1938. He then studied porcelain design in Selb, Germany, until 1958. He gave his house and studio in Ain Shams to the Ministry of Culture as a museum.",
+      "art": "His subjects are mothers, families, farmers and the ordinary Egyptian.",
+      "works": [
+        {
+          "title": "Bride of the Red Sea",
+          "year": "",
+          "medium": "Sculpture, 8 m high",
+          "place": "Red Sea Governorate"
+        },
+        {
+          "title": "The Victory Leap",
+          "year": "",
+          "medium": "Sculpture",
+          "place": "6th of October Panorama, Cairo"
+        },
+        {
+          "title": "Motherhood",
+          "year": "",
+          "medium": "Sculpture",
+          "place": "Hassan Heshmat Museum, Cairo"
+        }
+      ],
+      "awards": [
+        "Silver and gold medals, International Ceramics Competition, Italy, 1964 and 1965",
+        "First prize, church memorial competition, Belgium, 1970",
+        "State Appreciation Award, Egypt"
+      ],
+      "whereToSee": [
+        "Hassan Heshmat Museum, Ain Shams, Cairo"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hassan_Heshmat"
+      ],
+      "bornYear": 1920,
+      "diedYear": 2006,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2056,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "hamed-nada",
+      "name": "Hamed Nada",
+      "nameAr": "حامد ندا",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": false,
+      "born": "19 November 1924",
+      "bornPlace": "Cairo",
+      "died": "27 May 1990",
+      "diedPlace": "Cairo",
+      "style": "Popular surrealism",
+      "summary": "He filled his paintings with cats, lamps, music and folk magic from old Cairo.",
+      "summaryAr": "ملأ لوحاته بالقطط والمصابيح والموسيقى والسحر الشعبي من القاهرة القديمة.",
+      "life": "He grew up in the old quarters near the Citadel. His teacher Hussein Youssef Amin encouraged free expression. He graduated from the School of Fine Arts in 1951, spent a year at the Luxor Atelier and studied mural painting in Madrid. He led the painting department in Cairo from 1977.",
+      "art": "His early pictures show poor homes and silent people. From the 1960s his figures float, dance and stretch in bright colours.",
+      "works": [
+        {
+          "title": "Lamp of Gloom",
+          "year": "1948",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "The Possessed",
+          "year": "1952",
+          "medium": "Oil on board",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Swimming",
+          "year": "1975",
+          "medium": "Oil on board",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Singing and Dancing",
+          "year": "1986",
+          "medium": "Oil on board",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "The Fortune Teller and the Cat",
+          "year": "1989",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Museum of Fine Arts, Alexandria",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/hamed-nada/",
+        "https://en.wikipedia.org/wiki/Hamed_Nada",
+        "https://www.barjeelartfoundation.org/artist/egypt/hamed-nada/"
+      ],
+      "bornYear": 1924,
+      "diedYear": 1990,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2040,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "inji-efflatoun",
+      "name": "Inji Efflatoun",
+      "nameAr": "إنجي أفلاطون",
+      "alsoKnownAs": [
+        "Inji Aflatoun"
+      ],
+      "role": "Painter",
+      "woman": true,
+      "born": "16 April 1924",
+      "bornPlace": "Cairo",
+      "died": "17 April 1989",
+      "diedPlace": "Cairo",
+      "style": "Surrealism, realism",
+      "summary": "Painter and fighter for women’s rights who kept painting during four years in prison.",
+      "summaryAr": "رسامة ومناضلة من أجل حقوق المرأة واصلت الرسم خلال أربع سنوات في السجن.",
+      "life": "Her art teacher was Kamel el-Telmissany, and at 18 she was the youngest artist in the 1942 show of the Art and Liberty group. She wrote books on women’s rights in 1948 and 1949. She was arrested for her politics in 1959 and freed in July 1963.",
+      "art": "In prison she painted the women around her, and later the trees and boats she could see outside. After her release, her pictures became lighter, with white spaces between quick marks of colour.",
+      "works": [
+        {
+          "title": "Girl and Monster",
+          "year": "1942",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "The Girl of Port Said",
+          "year": "1957",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Prison portraits and landscapes",
+          "year": "1959–1963",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "We Will Not Forget",
+          "year": "",
+          "medium": "Painting",
+          "place": "Given to Cairo University"
+        },
+        {
+          "title": "White Light series",
+          "year": "1970s",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "First prize, landscape competition, Ministry of Culture"
+      ],
+      "whereToSee": [
+        "Amir Taz Palace, Cairo",
+        "Mathaf, Doha",
+        "Barjeel Art Foundation, Sharjah"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inji_Aflatoun",
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/inji-efflatoun/",
+        "https://www.artforum.com/events/art-and-liberty-rupture-war-and-surrealism-in-egypt-1938-1948-226841/",
+        "https://artsandculture.google.com/asset/veduta-di-opere/dwFPVZCVDTwdWA"
+      ],
+      "bornYear": 1924,
+      "diedYear": 1989,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2039,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "abdel-hadi-el-gazzar",
+      "name": "Abdel Hadi El-Gazzar",
+      "nameAr": "عبد الهادي الجزار",
+      "alsoKnownAs": [
+        "Abdel Hadi Al Gazzar"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "14 March 1925",
+      "bornPlace": "Alexandria",
+      "died": "8 March 1966",
+      "diedPlace": "Cairo",
+      "style": "Popular surrealism",
+      "summary": "He painted the dreams, fears and folk beliefs of ordinary Egyptians, and died at only 40.",
+      "summaryAr": "رسم أحلام المصريين البسطاء ومخاوفهم ومعتقداتهم الشعبية، ورحل في الأربعين من عمره.",
+      "life": "He moved to Sayyida Zaynab in Cairo in 1940. He started medical studies but changed to art, and graduated in 1950. He belonged to the Contemporary Art Group and was once arrested because of the message of his work. He studied art restoration in Rome and taught in Cairo.",
+      "art": "His early work shows magic, amulets and poor people. In the 1960s he painted machines, space and the High Dam.",
+      "works": [
+        {
+          "title": "The World of Shells",
+          "year": "1948",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "The Green Fool",
+          "year": "1951",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "An Ear of Mud, an Ear of Paste",
+          "year": "1951",
+          "medium": "Oil on paper",
+          "place": "Metropolitan Museum of Art, New York"
+        },
+        {
+          "title": "The Charter",
+          "year": "1962",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "The High Dam",
+          "year": "1964",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Bronze medal, São Paulo Biennial, 1957",
+        "First prize for The Charter, 1962",
+        "State Incentive Award for The High Dam, 1964"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Metropolitan Museum of Art, New York"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abdel_Hadi_Al_Gazzar"
+      ],
+      "bornYear": 1925,
+      "diedYear": 1966,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2016,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "gazbia-sirry",
+      "name": "Gazbia Sirry",
+      "nameAr": "جاذبية سري",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": true,
+      "born": "11 October 1925",
+      "bornPlace": "Cairo",
+      "died": "10 November 2021",
+      "diedPlace": "Cairo",
+      "style": "From figures to abstract cities",
+      "summary": "One of Egypt’s most famous women painters, active for almost 70 years.",
+      "summaryAr": "من أشهر الرسامات المصريات، واستمرت في الإبداع قرابة سبعين عامًا.",
+      "life": "She gained her diploma in 1948 and studied in Paris, Rome and at the Slade School in London. She joined the Group of Modern Art and taught at Helwan University and the American University in Cairo. She held more than 50 solo shows.",
+      "art": "She began with strong women in thick outlines and bright colours. Later she painted deserts, pyramids and crowded, abstract cities.",
+      "works": [
+        {
+          "title": "Oum Ratiba",
+          "year": "1952",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "Oum Antar",
+          "year": "1953",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "Both Wives",
+          "year": "1953",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Rome Prize, 1952",
+        "Honorary prize, Venice Biennale, 1956",
+        "First prize for painting, Alexandria Biennale, 1963",
+        "State Merit Prize, Egypt, 2000"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "National Museum of Women in the Arts, Washington, D.C."
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gazbia_Sirry",
+        "https://post.moma.org/?p=4827"
+      ],
+      "bornYear": 1925,
+      "diedYear": 2021,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2071,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "menhat-helmy",
+      "name": "Menhat Helmy",
+      "nameAr": "منحة حلمي",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": true,
+      "born": "11 July 1925",
+      "bornPlace": "Helwan, Cairo",
+      "died": "10 May 2004",
+      "diedPlace": "",
+      "style": "Etching and printmaking",
+      "summary": "A pioneer of etching in Egypt who went from scenes of working people to pictures of space.",
+      "summaryAr": "رائدة فن الحفر في مصر، انتقلت من مشاهد العمال إلى صور الفضاء.",
+      "life": "She studied art teaching in Cairo and graduated in 1949, then studied at the Slade School in London from 1953 to 1955. She taught at Helwan University. She stopped making prints in the 1980s because the chemicals harmed her lungs.",
+      "art": "She engraved whole scenes of daily life on zinc plates. In the 1970s she made colourful abstract prints.",
+      "works": [
+        {
+          "title": "Procession to Work",
+          "year": "",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "Space Exploration",
+          "year": "",
+          "medium": "Painting",
+          "place": "Barjeel Art Foundation, Sharjah"
+        },
+        {
+          "title": "To the Point",
+          "year": "",
+          "medium": "Etching",
+          "place": "Cairo University"
+        }
+      ],
+      "awards": [
+        "Slade School Prize for Etching, 1955",
+        "Cairo Salon Prize, 1959 and 1960",
+        "Honorary prize, Ljubljana, 1961",
+        "National Merit Prize for Etching, Egypt, 1981"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Barjeel Art Foundation, Sharjah"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Menhat_Helmy"
+      ],
+      "bornYear": 1925,
+      "diedYear": 2004,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2054,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "salah-abdel-kerim",
+      "name": "Salah Abdel Kerim",
+      "nameAr": "صلاح عبد الكريم",
+      "alsoKnownAs": [
+        "Salah Abdel Karim"
+      ],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "5 November 1925",
+      "bornPlace": "Fayoum",
+      "died": "20 November 1988",
+      "diedPlace": "",
+      "style": "Scrap-metal sculpture",
+      "summary": "He turned nails, bolts and old machine parts into wild iron animals.",
+      "summaryAr": "حوّل المسامير وقطع الآلات القديمة إلى حيوانات حديدية مدهشة.",
+      "life": "Hussein Bicar taught him when he was 13. He graduated in 1947 and studied poster and stage design in Paris and Rome from 1952. He taught at the Faculty of Fine Arts in Cairo from 1958, and later became dean and vice president of Helwan University.",
+      "art": "He was the first Egyptian to become famous for sculpture in scrap iron. He also painted and made ceramics, mosaics, stage sets and Egypt’s pavilions at world fairs.",
+      "works": [
+        {
+          "title": "Fighting Cocks",
+          "year": "1960",
+          "medium": "Oil painting",
+          "place": ""
+        },
+        {
+          "title": "The Bull (Le taureau)",
+          "year": "1959",
+          "medium": "Sculpture",
+          "place": ""
+        },
+        {
+          "title": "The Fish (Le poisson)",
+          "year": "1959",
+          "medium": "Sculpture",
+          "place": ""
+        },
+        {
+          "title": "Cry of the Beast",
+          "year": "1961",
+          "medium": "Scrap metal",
+          "place": ""
+        },
+        {
+          "title": "Mosaic mural",
+          "year": "",
+          "medium": "Mosaic",
+          "place": "Maritime Station, Alexandria"
+        }
+      ],
+      "awards": [
+        "First prize for sculpture, Alexandria Biennale, 1959",
+        "Honourable mention, São Paulo Biennale, 1959 and 1963",
+        "Guggenheim national section award, 1960"
+      ],
+      "whereToSee": [],
+      "checkNote": "Cry of the Beast is dated 1961 by most sources; it won its prize in 1963.",
+      "sources": [
+        "https://www.safarkhan.com/artists/45-salah-abdel-kerim/biography/",
+        "https://dafbeirut.org/en/salah-abdel-kerim",
+        "https://hemag-eg.com/article/43"
+      ],
+      "bornYear": 1925,
+      "diedYear": 1988,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2038,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "samir-rafi",
+      "name": "Samir Rafi",
+      "nameAr": "سمير رافع",
+      "alsoKnownAs": [
+        "Samir Rafea"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "15 August 1926",
+      "bornPlace": "Cairo",
+      "died": "2004",
+      "diedPlace": "Paris",
+      "style": "Surrealism, symbolism",
+      "summary": "He painted mothers, wolves and fish in a private, dreamlike world.",
+      "summaryAr": "رسم الأمهات والذئاب والأسماك في عالم خاص يشبه الأحلام.",
+      "life": "He won a gold prize at the Cairo Salon in 1942, when he was still at school. He graduated in 1948 and went to Paris in 1954 to study art history. He worked in Algeria in the 1960s and returned to Paris in 1969.",
+      "art": "His pictures ask about birth, time and human life. The woman and the wolf return again and again.",
+      "works": [
+        {
+          "title": "Coquillage (Shell)",
+          "year": "1942",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "Pêcheur au poisson rouge (Fisherman with a Red Fish)",
+          "year": "1958",
+          "medium": "Oil and pencil on board",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Anatomie d’un escargot (Anatomy of a Snail)",
+          "year": "1959",
+          "medium": "Mixed media on board",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Maternité (Motherhood)",
+          "year": "1988",
+          "medium": "Oil on board",
+          "place": "Mathaf, Doha"
+        }
+      ],
+      "awards": [
+        "Gold prize, Cairo Salon, 1942"
+      ],
+      "whereToSee": [
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/samir-rafi/",
+        "https://www.wikipedia.org/wiki/Samir_Rafi"
+      ],
+      "bornYear": 1926,
+      "diedYear": 2004,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2054,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "hassan-soliman",
+      "name": "Hassan Soliman",
+      "nameAr": "حسن سليمان",
+      "alsoKnownAs": [
+        "Hassan Sulayman"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "September 1928",
+      "bornPlace": "Cairo",
+      "died": "18 August 2008",
+      "diedPlace": "Cairo",
+      "style": "Still life, light and shadow",
+      "summary": "Quiet painter of jugs, streets and light, and the writer of books that taught Egyptians how to read a picture.",
+      "summaryAr": "رسام هادئ للأواني والشوارع والضوء، وصاحب كتب علّمت المصريين كيف تُقرأ الصورة.",
+      "life": "He graduated from the School of Fine Arts in 1951 and lived for two years at the Luxor Atelier. He designed theatre sets and magazines, taught art and cinema students, and helped to start the magazine Galerie 68 in 1968.",
+      "art": "He used few colours, mostly greys, and soft light. Most of his subjects are simple objects, faces and Cairo streets.",
+      "works": [
+        {
+          "title": "Still Life",
+          "year": "1952",
+          "medium": "Oil on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Work in the Field",
+          "year": "1962",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "The Last Supper",
+          "year": "1967",
+          "medium": "Oil on panel",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Little Girl",
+          "year": "1993",
+          "medium": "Mixed media on paper",
+          "place": "Mathaf, Doha"
+        }
+      ],
+      "awards": [
+        "Prize in the state competition on rural life, 1961–1962"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "Sources give 14 or 17 September 1928 as his birthday.",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/hassan-soliman/",
+        "https://www.fineart.gov.eg/Eng/CV/CV.asp?IDS=162"
+      ],
+      "bornYear": 1928,
+      "diedYear": 2008,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2058,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "adam-henein",
+      "name": "Adam Henein",
+      "nameAr": "آدم حنين",
+      "alsoKnownAs": [],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "31 March 1929",
+      "bornPlace": "Cairo",
+      "died": "22 May 2020",
+      "diedPlace": "Cairo",
+      "style": "Modern forms, ancient stone",
+      "summary": "Sculptor of quiet birds and boats who helped to restore the Great Sphinx.",
+      "summaryAr": "نحات الطيور والمراكب الهادئة، وشارك في ترميم تمثال أبو الهول.",
+      "life": "A school visit to the Egyptian Museum when he was eight made him love sculpture. He graduated in 1953 and lived in Paris from 1971 for almost 25 years. He joined the restoration of the Great Sphinx in 1989. In 1996 he founded the International Sculpture Symposium in Aswan, where artists still carve local granite.",
+      "art": "He reduced people, birds and boats to simple, smooth shapes in bronze, granite and clay. He also painted on papyrus.",
+      "works": [
+        {
+          "title": "The Ship (Al Safina)",
+          "year": "2008–2010",
+          "medium": "Granite, bronze and gold leaf",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Birds",
+          "year": "1977",
+          "medium": "Paint on papyrus",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "The Train",
+          "year": "1985",
+          "medium": "Watercolour on papyrus",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Dynastic Bird",
+          "year": "by 1965",
+          "medium": "Granite",
+          "place": "Al-Ahram, Cairo"
+        }
+      ],
+      "awards": [
+        "Luxor Prize, 1954–1956",
+        "State Award for the Arts, Egypt, 1998",
+        "Mubarak Prize, 2004"
+      ],
+      "whereToSee": [
+        "Adam Henein Museum, Harraniya, Giza (opened 2014)",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/adam-henein/",
+        "https://en.wikipedia.org/wiki/Adam_Henein",
+        "https://www.theartnewspaper.com/news/adam-henein-obituary"
+      ],
+      "bornYear": 1929,
+      "diedYear": 2020,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2070,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "sobhy-guirguis",
+      "name": "Sobhy Guirguis",
+      "nameAr": "صبحي جرجس",
+      "alsoKnownAs": [
+        "Sobhi Girgis"
+      ],
+      "role": "Sculptor",
+      "woman": false,
+      "born": "20 December 1929",
+      "bornPlace": "Cairo",
+      "died": "21 January 2013",
+      "diedPlace": "Cairo",
+      "style": "Modern figures in metal",
+      "summary": "Sculptor of thin, lonely metal figures that are both funny and sad.",
+      "summaryAr": "نحات صنع من المعدن شخصيات نحيلة وحيدة تجمع بين المرح والحزن.",
+      "life": "He came from a family of musicians and studied music first. He finished his sculpture diploma in Cairo in 1958 and another in Florence in 1964. The Mahmoud Khalil Museum held a large show of his work in 2007.",
+      "art": "He made simple figures from bronze, brass and wire, with a childlike spirit.",
+      "works": [],
+      "awards": [],
+      "whereToSee": [],
+      "checkNote": "No confirmed list of single works was found.",
+      "sources": [
+        "https://arttalks.com/?p=324",
+        "https://www.fineart.gov.eg/Eng/CV/CV.asp?IDS=675",
+        "https://en.wataninet.com/?p=2309"
+      ],
+      "bornYear": 1929,
+      "diedYear": 2013,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2063,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "ahmed-morsi",
+      "name": "Ahmed Morsi",
+      "nameAr": "أحمد مرسي",
+      "alsoKnownAs": [
+        "Ahmed Morsy"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "30 March 1930",
+      "bornPlace": "Alexandria",
+      "died": "18 November 2026",
+      "diedPlace": "Cairo",
+      "style": "Surrealism, symbolism",
+      "summary": "Painter and poet whose dreamlike pictures of the sea, horses and birds remember Alexandria.",
+      "summaryAr": "رسام وشاعر تستعيد لوحاته الحالمة بحر الإسكندرية والخيول والطيور.",
+      "life": "He published his first poems at 19 and studied English literature in Alexandria. He taught in Baghdad, then moved to Cairo in 1957 and designed sets and costumes for the National Theatre. He helped to start the magazine Galerie 68 in 1968. He moved to New York in 1974.",
+      "art": "He painted, made prints and wrote about art. In 1995 he introduced “artist’s books” to Egypt.",
+      "works": [
+        {
+          "title": "Fishermen",
+          "year": "1956",
+          "medium": "Oil on wood",
+          "place": "Mathaf, Doha"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Mathaf, Doha"
+      ],
+      "checkNote": "He died only weeks ago. One newspaper says he died in New York; other sources say Cairo. Sources give 9 or 30 March 1930 as his birthday.",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/ahmed-morsi/",
+        "https://en.wikipedia.org/wiki/Ahmed_Morsi",
+        "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586331",
+        "https://usaartnews.com/news/ahmed-morsi-egyptian-american-painter-and-poet-dies-at-96/"
+      ],
+      "bornYear": 1930,
+      "diedYear": 2026,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2076,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "mariam-abdel-aleem",
+      "name": "Mariam Abdel-Aleem",
+      "nameAr": "مريم عبد العليم",
+      "alsoKnownAs": [
+        "Mariam A. Aleem"
+      ],
+      "role": "Painter",
+      "woman": true,
+      "born": "28 December 1930",
+      "bornPlace": "",
+      "died": "26 April 2010",
+      "diedPlace": "",
+      "style": "Printmaking",
+      "summary": "A leading printmaker who taught generations of students in Alexandria.",
+      "summaryAr": "من رائدات فن الحفر والطباعة، وعلّمت أجيالًا من الطلاب في الإسكندرية.",
+      "life": "She graduated in Cairo in 1954 and took a master’s degree in printing in California in 1957. She taught in Alexandria from 1958, led the printmaking department and became a full professor in 1975.",
+      "art": "She made prints and designs, and showed them in Venice in 1964 and in many other countries.",
+      "works": [],
+      "awards": [
+        "National Order for Art and Science, first degree, Egypt, 1974",
+        "First prize, Norwegian print biennial, 1984"
+      ],
+      "whereToSee": [
+        "Barjeel Art Foundation, Sharjah"
+      ],
+      "checkNote": "Her places of birth and death were not found. No confirmed list of single works was found.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mariam_A._Aleem"
+      ],
+      "bornYear": 1930,
+      "diedYear": 2010,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2060,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "omar-el-nagdi",
+      "name": "Omar El-Nagdi",
+      "nameAr": "عمر النجدي",
+      "alsoKnownAs": [
+        "Omar El Nagdy"
+      ],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "28 November 1931",
+      "bornPlace": "Cairo",
+      "died": "22 March 2019",
+      "diedPlace": "Cairo",
+      "style": "Arabic letters, folk life",
+      "summary": "Painter, sculptor and television presenter who made rhythm from repeated Arabic letters.",
+      "summaryAr": "رسام ونحات ومقدم برامج صنع إيقاعًا من تكرار الحروف العربية.",
+      "life": "He studied fine arts in Cairo and graduated in 1953, then studied ceramics, mosaic and printing in the Soviet Union, Italy and the Netherlands. He taught applied arts in Cairo and in Riyadh from 1982 to 1988. He made television programmes about art in the 1970s.",
+      "art": "He began with village life and old Cairo. In the 1960s Arabic letters became his main subject. He also worked in mosaic, ceramics, print and wood.",
+      "works": [
+        {
+          "title": "The Letter Heh",
+          "year": "1960",
+          "medium": "Oil and pencil on masonite",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Le Centaure",
+          "year": "1960",
+          "medium": "Wood",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Formation",
+          "year": "1965",
+          "medium": "Mixed media on wood",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Al-Kaaba",
+          "year": "1965",
+          "medium": "Acrylic on canvas",
+          "place": "Mathaf, Doha"
+        }
+      ],
+      "awards": [
+        "First prize for sculpture, Alexandria Biennale, 1965",
+        "State Merit Prize for the Arts, Egypt, 2008"
+      ],
+      "whereToSee": [
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/omar-el-nagdi/"
+      ],
+      "bornYear": 1931,
+      "diedYear": 2019,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2069,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "george-bahgoury",
+      "name": "George Bahgoury",
+      "nameAr": "جورج البهجوري",
+      "alsoKnownAs": [
+        "Georges Bahgory"
+      ],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "1932",
+      "bornPlace": "Bahgora, Upper Egypt",
+      "died": "",
+      "diedPlace": "",
+      "style": "Cubism, caricature",
+      "summary": "Cartoonist and painter, famous for his lively portraits of the singer Oum Kalthoum.",
+      "summaryAr": "رسام كاريكاتير ومصور اشتهر بلوحاته الحية لأم كلثوم.",
+      "life": "He drew political cartoons for Rose al-Youssef and Sabah al-Khair from 1953. He graduated from the Faculty of Fine Arts in 1955 and moved to Paris in the early 1970s. He opened a private museum in Cairo in 2019.",
+      "art": "His figures are broken into colourful cubist shapes. He also makes sculpture and has written illustrated books about his life.",
+      "works": [
+        {
+          "title": "A Face from Egypt",
+          "year": "1999 or earlier",
+          "medium": "Painting",
+          "place": ""
+        },
+        {
+          "title": "The Little Goalkeeper",
+          "year": "1987",
+          "medium": "Oil on canvas",
+          "place": "Dalloul Art Foundation, Beirut"
+        },
+        {
+          "title": "Oum Kalthoum and her orchestra",
+          "year": "shown 2013",
+          "medium": "Painting series",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Prize, Biennial of Caricature, Italy, 1978",
+        "Silver medal for A Face from Egypt, Paris, 1999",
+        "Grand Merit Award, Farouk Hosny Foundation, 2022"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://dafbeirut.org/en/george-bahgory",
+        "https://en.wikipedia.org/wiki/George_Bahgoury",
+        "https://faroukhosnyfoundation.org/grand-merit-award/george-bahgoury"
+      ],
+      "bornYear": 1932,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "helmy-el-touni",
+      "name": "Helmy El-Touni",
+      "nameAr": "حلمي التوني",
+      "alsoKnownAs": [
+        "Helmi El-Touni"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "30 April 1934",
+      "bornPlace": "Beni Suef",
+      "died": "7 September 2024",
+      "diedPlace": "Cairo",
+      "style": "Folk art, book design",
+      "summary": "He gave Arabic books, posters and children’s stories a joyful Egyptian look.",
+      "summaryAr": "منح الكتب العربية والملصقات وقصص الأطفال روحًا مصرية مرحة.",
+      "life": "He graduated in stage design from the Faculty of Fine Arts in Cairo in 1958 and worked as an illustrator at Dar El Hilal. He moved to Beirut in 1973 and later returned to Cairo.",
+      "art": "He designed famous book covers and wrote and drew children’s books. His oil paintings show women, birds, fish and flowers from folk art.",
+      "works": [
+        {
+          "title": "Book covers and children’s books",
+          "year": "",
+          "medium": "Illustration",
+          "place": ""
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://english.ahram.org.eg/News/531435.aspx",
+        "https://www.fineart.gov.eg/Eng/CV/CV.asp?IDS=272",
+        "https://egyptianstreets.com/?p=94635"
+      ],
+      "bornYear": 1934,
+      "diedYear": 2024,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2074,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "hussein-el-gebaly",
+      "name": "Hussein El Gebaly",
+      "nameAr": "حسين الجبالي",
+      "alsoKnownAs": [
+        "Hussein al-Jibali"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "18 May 1934",
+      "bornPlace": "Giza",
+      "died": "18 January 2014",
+      "diedPlace": "",
+      "style": "Graphic art",
+      "summary": "Printmaker who helped to make graphic art a major field in Egypt.",
+      "summaryAr": "فنان حفر ساهم في جعل فن الجرافيك مجالًا مهمًا في مصر.",
+      "life": "He gained his diploma in Cairo in 1958 and studied lithography in Urbino, Italy, in 1967. He led the graphic arts department in Cairo and was president of the artists’ union.",
+      "art": "He worked in lithography, woodcut and silk screen.",
+      "works": [],
+      "awards": [
+        "State Encouragement Prize, Egypt, 1979",
+        "Prize, Ljubljana Biennial, 1987",
+        "Cairo Triennial Prize, 1993"
+      ],
+      "whereToSee": [],
+      "checkNote": "No confirmed list of single works was found.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hussein_El_Gebaly"
+      ],
+      "bornYear": 1934,
+      "diedYear": 2014,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2064,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "farouk-hosny",
+      "name": "Farouk Hosny",
+      "nameAr": "فاروق حسني",
+      "alsoKnownAs": [
+        "Farouk Hosni"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "1938",
+      "bornPlace": "Alexandria",
+      "died": "",
+      "diedPlace": "",
+      "style": "Abstract art",
+      "summary": "Abstract painter who was also Egypt’s Minister of Culture from 1987 to 2011.",
+      "summaryAr": "رسام تجريدي شغل منصب وزير الثقافة في مصر من 1987 إلى 2011.",
+      "life": "He graduated from the Faculty of Fine Arts in Alexandria in 1964, ran the Anfoushi culture palace and later directed the Egyptian Academy in Rome. He started his own foundation for arts and culture in 2019.",
+      "art": "His paintings use bright colour fields and bold black strokes. The Metropolitan Museum of Art in New York showed his work with Adam Henein’s in 1999.",
+      "works": [],
+      "awards": [],
+      "whereToSee": [
+        "Farouk Hosny Foundation, Zamalek, Cairo"
+      ],
+      "checkNote": "No confirmed list of single works was found.",
+      "sources": [
+        "https://faroukhosnyfoundation.org/about/about-farouk-hosny/",
+        "https://en.wikipedia.org/wiki/Farouk_Hosny",
+        "https://www.metmuseum.org/met-publications/farouk-hosny-adam-henein-contemporary-egyptian-artists-and-heirs-to-an-ancient-tradition"
+      ],
+      "bornYear": 1938,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "mostafa-abdel-moity",
+      "name": "Mostafa Abdel Moity",
+      "nameAr": "مصطفى عبد المعطي",
+      "alsoKnownAs": [
+        "Mustafa Abdel-Moati"
+      ],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "1938",
+      "bornPlace": "Alexandria",
+      "died": "",
+      "diedPlace": "",
+      "style": "Abstract shapes and space",
+      "summary": "He paints bold shapes that look like planets, pyramids and spaceships.",
+      "summaryAr": "يرسم أشكالًا جريئة تشبه الكواكب والأهرامات وسفن الفضاء.",
+      "life": "He graduated in Alexandria in 1962 and formed the Experimental Group with Said El-Adawi and Mahmoud Abdallah. He also studied in Madrid. He helped to start the Cairo International Biennale in 1984 and led the Egyptian Academy in Rome from 1988.",
+      "art": "His paintings and sculptures use strong lines, flat colour and geometry.",
+      "works": [],
+      "awards": [
+        "Nile International Award for Arts, 2021"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Institut du Monde Arabe, Paris"
+      ],
+      "checkNote": "Sources differ on the date of his Spanish degree. No confirmed list of single works was found.",
+      "sources": [
+        "https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/abdel-moati-mustafa-1938",
+        "https://dubaicollection.ae/en/artist/mostafa-abdel-moity",
+        "https://english.ahram.org.eg/NewsContentP/50/414851/AlAhram-Weekly/Artist-Mustafa-AbdelMoaty,-winner-of-the--Nile-Int.aspx"
+      ],
+      "bornYear": 1938,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "said-el-adawi",
+      "name": "Said El-Adawi",
+      "nameAr": "سعيد العدوي",
+      "alsoKnownAs": [
+        "Saeed Al-Adawy"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "3 September 1938",
+      "bornPlace": "Alexandria",
+      "died": "13 October 1973",
+      "diedPlace": "",
+      "style": "Calligraphy, surreal figures",
+      "summary": "A brilliant draughtsman from Alexandria who died at 35 and left a small, powerful body of work.",
+      "summaryAr": "رسام موهوب من الإسكندرية رحل في الخامسة والثلاثين وترك أعمالًا قليلة وقوية.",
+      "life": "He joined the first class of the Faculty of Fine Arts in Alexandria in 1957 and graduated in 1962. He started the Experimental Group with Mostafa Abdel Moity and Mahmoud Abdallah. His only solo show was in February 1973.",
+      "art": "He mixed Arabic writing, crowds and strange creatures in fine black lines.",
+      "works": [
+        {
+          "title": "Untitled",
+          "year": "1972",
+          "medium": "Painting",
+          "place": "Private collection"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Institut du Monde Arabe, Paris"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://www.masterworks.com/academy/artists/said-el-adawi",
+        "https://almasargallery.com/said-el-adawi/",
+        "https://rawi-publishing.com/articles/dreamers-and-rebles-article"
+      ],
+      "bornYear": 1938,
+      "diedYear": 1973,
+      "copyrightEgypt": "expired",
+      "protectedUntil": 2023,
+      "pictures": "photo needed"
+    },
+    {
+      "id": "rabab-nemr",
+      "name": "Rabab Nemr",
+      "nameAr": "رباب نمر",
+      "alsoKnownAs": [
+        "Rebab Nemr",
+        "Rabab Nimer"
+      ],
+      "role": "Painter",
+      "woman": true,
+      "born": "31 March 1939",
+      "bornPlace": "Alexandria",
+      "died": "28 February 2025",
+      "diedPlace": "",
+      "style": "Ink drawing",
+      "summary": "She drew the fishermen of Alexandria with thousands of tiny ink lines.",
+      "summaryAr": "رسمت صيادي الإسكندرية بآلاف الخطوط الدقيقة من الحبر.",
+      "life": "She graduated in Alexandria in 1963 and finished her studies in Madrid in 1977. She managed the fine arts office in Alexandria.",
+      "art": "She worked with a fine pen, first only in black and white. In 2005 she began to add soft colour. Her people have big, quiet faces.",
+      "works": [
+        {
+          "title": "Drawings of fishermen",
+          "year": "",
+          "medium": "Ink on paper",
+          "place": ""
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Barjeel Art Foundation, Sharjah"
+      ],
+      "checkNote": "The date of her death comes from one source, the Egyptian Fine Arts Sector.",
+      "sources": [
+        "https://www.fineart.gov.eg/Eng/CV/print_my_cv.asp?IDS=191",
+        "https://www.dailynewsegypt.com/?p=107168",
+        "https://nationalgallery.org/artist/rabab-nimer/"
+      ],
+      "bornYear": 1939,
+      "diedYear": 2025,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2075,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "mostafa-el-razzaz",
+      "name": "Mostafa El-Razzaz",
+      "nameAr": "مصطفى الرزاز",
+      "alsoKnownAs": [
+        "Mustafa al-Razzaz"
+      ],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "12 March 1942",
+      "bornPlace": "Dakahlia",
+      "died": "",
+      "diedPlace": "",
+      "style": "Folk stories, horses",
+      "summary": "Painter, sculptor and teacher who brings folk heroes and horses to life.",
+      "summaryAr": "رسام ونحات ومعلم يعيد أبطال الحكايات الشعبية والخيول إلى الحياة.",
+      "life": "He graduated from the Institute of Art Education in 1965, where Saad El-Khadem was his teacher. He became a dean at Helwan University and was head of Egypt’s culture palaces from 1997 to 1999.",
+      "art": "The horse, the bird and the hero Antarah appear often in his paintings, prints and sculpture.",
+      "works": [
+        {
+          "title": "Antara and Day Dreaming",
+          "year": "",
+          "medium": "Exhibition of paintings",
+          "place": "Picasso Gallery, Cairo"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [],
+      "checkNote": "Sources give Dakahlia or Cairo as his birthplace.",
+      "sources": [
+        "https://www.fineart.gov.eg/Eng/CV/cv.asp?IDS=381",
+        "https://en.majalla.com/node/37461",
+        "https://nationalgallery.org/artist/moustafa-razzaz/",
+        "https://en.wataninet.com/?p=16728"
+      ],
+      "bornYear": 1942,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "ahmed-nawar",
+      "name": "Ahmed Nawar",
+      "nameAr": "أحمد نوار",
+      "alsoKnownAs": [
+        "Ahmad Nawar"
+      ],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "3 June 1945",
+      "bornPlace": "El-Shin, Gharbia",
+      "died": "",
+      "diedPlace": "",
+      "style": "Graphic art, war and peace",
+      "summary": "Artist and former soldier who turned pieces of bombs into sculpture and later built up Egypt’s museums.",
+      "summaryAr": "فنان وجندي سابق حوّل شظايا القنابل إلى منحوتات ثم ساهم في تطوير متاحف مصر.",
+      "life": "He graduated in 1967 and served on the Suez front in the War of Attrition. He studied in Madrid from 1971 to 1975. He founded the Faculty of Fine Arts in Minya in 1982 and led the museums sector from 1994 to 1999.",
+      "art": "He is known for exact prints and drawings where bodies, machines and plants join together.",
+      "works": [
+        {
+          "title": "Judgment Day",
+          "year": "1967",
+          "medium": "Panels",
+          "place": ""
+        },
+        {
+          "title": "Egypt. The Nile. The Life",
+          "year": "1992",
+          "medium": "Acrylic and mixed media on canvas",
+          "place": "Mathaf, Doha"
+        },
+        {
+          "title": "Tahadi 2 (Challenge)",
+          "year": "2010",
+          "medium": "Bronze",
+          "place": "Mathaf, Doha"
+        }
+      ],
+      "awards": [
+        "State Order of Arts and Science, first class, Egypt, 1979",
+        "State Merit Prize, Egypt, 2013"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/ahmed-nawar/",
+        "https://www.fineart.gov.eg/Eng/CV/CV.asp?IDS=580"
+      ],
+      "bornYear": 1945,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "anna-boghiguian",
+      "name": "Anna Boghiguian",
+      "nameAr": "آنا بوغيغيان",
+      "alsoKnownAs": [
+        "Anna Boghighuian"
+      ],
+      "role": "Painter and sculptor",
+      "woman": true,
+      "born": "1946",
+      "bornPlace": "Cairo",
+      "died": "",
+      "diedPlace": "",
+      "style": "Drawing, books, installation",
+      "summary": "Cairo artist who travels, draws and turns history into rooms full of paper figures.",
+      "summaryAr": "فنانة قاهرية تسافر وترسم وتحوّل التاريخ إلى قاعات مليئة بشخصيات من الورق.",
+      "life": "She comes from an Armenian family in Cairo. She studied political science at the American University in Cairo, then art and music in Montreal. She was part of the Armenian pavilion that won the Golden Lion in Venice in 2015.",
+      "art": "She writes and paints in notebooks and makes installations about trade, poets, salt and the sea.",
+      "works": [],
+      "awards": [
+        "Golden Lion for best national pavilion (Armenia), Venice Biennale, 2015",
+        "Wolfgang Hahn Prize, Cologne, 2024"
+      ],
+      "whereToSee": [],
+      "checkNote": "She is described as Egyptian-Canadian. No confirmed list of single works was found.",
+      "sources": [
+        "https://ocula.com/artists/anna-boghiguian/",
+        "https://www.tate.org.uk/whats-on/tate-st-ives/anna-boghiguian/anna-boghiguian",
+        "https://sharjahart.org/sharjah-art-foundation/people/boghiguian-anna1"
+      ],
+      "bornYear": 1946,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "evelyn-ashamallah",
+      "name": "Evelyn Ashamallah",
+      "nameAr": "إيفيلين عشم الله",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": true,
+      "born": "1948",
+      "bornPlace": "Desouk, Kafr El-Sheikh",
+      "died": "",
+      "diedPlace": "",
+      "style": "Folk fantasy",
+      "summary": "She paints a playful world of genies, animals and plants from childhood stories.",
+      "summaryAr": "ترسم عالمًا مرحًا من الجنيات والحيوانات والنباتات من حكايات الطفولة.",
+      "life": "She graduated in Alexandria in 1973 and wrote for the magazine Rose al-Yusuf. She directed the Mohamed Naghi Museum from 1993 to 1995 and the Museum of Modern Egyptian Art from 2000 to 2002.",
+      "art": "Her bright, surreal pictures are inspired by village tales, and by El-Gazzar and Hamed Nada.",
+      "works": [
+        {
+          "title": "Mother Genie",
+          "year": "1987",
+          "medium": "Wax on paper",
+          "place": ""
+        },
+        {
+          "title": "The King and the Servant",
+          "year": "1988",
+          "medium": "Acrylic on paper",
+          "place": ""
+        },
+        {
+          "title": "A Child Playing",
+          "year": "1998",
+          "medium": "Gouache on paper",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Faust International Prize, Germany, 1992"
+      ],
+      "whereToSee": [],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Evelyn_Ashamallah",
+        "https://post.moma.org/?p=14655"
+      ],
+      "bornYear": 1948,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "huda-lutfi",
+      "name": "Huda Lutfi",
+      "nameAr": "هدى لطفي",
+      "alsoKnownAs": [],
+      "role": "Painter and sculptor",
+      "woman": true,
+      "born": "1948",
+      "bornPlace": "Cairo",
+      "died": "",
+      "diedPlace": "",
+      "style": "Collage, found objects",
+      "summary": "Historian who became an artist and makes art from things she finds in Cairo.",
+      "summaryAr": "مؤرخة أصبحت فنانة وتصنع أعمالها من أشياء تجدها في القاهرة.",
+      "life": "She gained a PhD in Islamic culture and history from McGill University in 1983 and taught at the American University in Cairo until 2010. She taught herself art.",
+      "art": "She uses dolls, photographs, shoe moulds and old writing in collage, sculpture and video. Her work speaks about women, memory and the city.",
+      "works": [
+        {
+          "title": "Found in Cairo",
+          "year": "2003",
+          "medium": "Exhibition",
+          "place": "Townhouse Gallery, Cairo"
+        },
+        {
+          "title": "Healing Devices",
+          "year": "2021",
+          "medium": "Exhibition",
+          "place": "Dallas Museum of Art"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Huda_Lutfi"
+      ],
+      "bornYear": 1948,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "chant-avedissian",
+      "name": "Chant Avedissian",
+      "nameAr": "شانت أفيديسيان",
+      "alsoKnownAs": [
+        "Shant Avedisian"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "1951",
+      "bornPlace": "Cairo",
+      "died": "24 October 2018",
+      "diedPlace": "Cairo",
+      "style": "Stencils, popular icons",
+      "summary": "He made glittering stencil portraits of Oum Kalthoum and the stars of old Egypt.",
+      "summaryAr": "صنع بالاستنسل صورًا لامعة لأم كلثوم ونجوم مصر القديمة.",
+      "life": "He was born to an Armenian family and studied art in Montreal and Paris. He returned to Egypt in 1980 and worked with the architect Hassan Fathy, who taught him to love simple local materials.",
+      "art": "He printed on recycled cardboard with natural colours. His series Icons of the Nile joins film stars, singers, leaders and old patterns.",
+      "works": [
+        {
+          "title": "Icons of the Nile",
+          "year": "1991–2010",
+          "medium": "Mixed media on cardboard, 120 parts",
+          "place": ""
+        },
+        {
+          "title": "You Are Love",
+          "year": "2008",
+          "medium": "Stencil",
+          "place": "Barjeel Art Foundation, Sharjah"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Barjeel Art Foundation, Sharjah"
+      ],
+      "checkNote": "Sources give 2004 or 2010 as the end of the series Icons of the Nile.",
+      "sources": [
+        "https://www.artasiapacific.com/news/obituary-chant-avedissian-1951-2018",
+        "https://www.sabrinaamrani.com/the-gallery/artists/Chant-Avedissian",
+        "https://www.thenationalnews.com/arts-culture/art/2022/01/11/celebrating-chant-avedissian-the-artist-who-put-egypts-golden-age-in-the-spotlight"
+      ],
+      "bornYear": 1951,
+      "diedYear": 2018,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2068,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "adel-el-siwi",
+      "name": "Adel El-Siwi",
+      "nameAr": "عادل السيوي",
+      "alsoKnownAs": [
+        "Adel El Siwi"
+      ],
+      "role": "Painter",
+      "woman": false,
+      "born": "1952",
+      "bornPlace": "Beheira",
+      "died": "",
+      "diedPlace": "",
+      "style": "Large faces",
+      "summary": "A doctor who became a painter of tall, mysterious faces.",
+      "summaryAr": "طبيب أصبح رسامًا للوجوه الطويلة الغامضة.",
+      "life": "He studied medicine at Cairo University from 1970 to 1976 and also took art classes. He lived in Milan from 1980 for about ten years. He has translated books about art into Arabic, and he showed in Venice in 2009.",
+      "art": "He paints huge faces, film stars, singers and animals.",
+      "works": [
+        {
+          "title": "Untitled",
+          "year": "2009",
+          "medium": "Painting",
+          "place": "Contemporary Art Platform, Kuwait"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [
+        "Dalloul Art Foundation, Beirut"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://dafbeirut.org/en/adel-el-siwi",
+        "https://artsandculture.google.com/asset/AAFD59DdJrx7qA",
+        "https://www.masterworks.com/academy/artists/adel-el-siwi"
+      ],
+      "bornYear": 1952,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "mohamed-abla",
+      "name": "Mohamed Abla",
+      "nameAr": "محمد عبلة",
+      "alsoKnownAs": [],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "1953",
+      "bornPlace": "Belqas, near Mansoura",
+      "died": "",
+      "diedPlace": "",
+      "style": "Landscape, graphics",
+      "summary": "Painter who founded an art centre and the first caricature museum in the Middle East, in Fayoum.",
+      "summaryAr": "فنان أسس مركزًا للفنون وأول متحف للكاريكاتير في الشرق الأوسط في الفيوم.",
+      "life": "He graduated in Alexandria in 1977 and studied graphics and sculpture in Zürich, and graphics in Austria. He lost most of his work in a studio fire in 1998. He founded the Fayoum Art Center in 2007 and the caricature museum in 2009.",
+      "art": "He is known for abstract views of the Egyptian landscape. His sculpture Sisyphus stands in Walsrode, Germany.",
+      "works": [
+        {
+          "title": "Sisyphus",
+          "year": "",
+          "medium": "Sculpture",
+          "place": "Walsrode, Germany"
+        }
+      ],
+      "awards": [
+        "First prize, Kuwait Biennale, 1996",
+        "Grand Prix, Alexandria Biennale, 1997",
+        "Goethe Medal, 2022 (he returned it in 2024)"
+      ],
+      "whereToSee": [
+        "Fayoum Art Center and Caricature Museum, Tunis village, Fayoum"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mohamed_Abla",
+        "https://commons.wikimedia.org/wiki/File:Sisyphus,_Walsrode,_Mohamed_Abla.jpg"
+      ],
+      "bornYear": 1953,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "moataz-nasr",
+      "name": "Moataz Nasr",
+      "nameAr": "معتز نصر",
+      "alsoKnownAs": [
+        "Moataz Nasreldin"
+      ],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "August 1961",
+      "bornPlace": "Alexandria",
+      "died": "",
+      "diedPlace": "",
+      "style": "Installation, video",
+      "summary": "Self-taught artist who works in painting, ceramics and video, and runs an art centre in Old Cairo.",
+      "summaryAr": "فنان علّم نفسه بنفسه، يعمل بالرسم والخزف والفيديو ويدير مركزًا للفن في مصر القديمة.",
+      "life": "He studied economics, not art. He won his first prize in 1995 and became known abroad from 2001. In 2008 he founded Darb 1718, a non-profit art centre in Fustat. He represented Egypt at the Venice Biennale in 2017 with a video installation.",
+      "art": "His work often speaks about people, society and tradition.",
+      "works": [
+        {
+          "title": "El Shaab (The People)",
+          "year": "2012",
+          "medium": "Painted ceramics",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Grand Prize, Cairo Biennale, 2001",
+        "Biennale Prize, Dakar, 2002",
+        "Grand Prize, Sharjah Biennial, 2005"
+      ],
+      "whereToSee": [
+        "Darb 1718, Fustat, Cairo"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moataz_Nasr"
+      ],
+      "bornYear": 1961,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "susan-hefuna",
+      "name": "Susan Hefuna",
+      "nameAr": "سوزان حفونة",
+      "alsoKnownAs": [],
+      "role": "Painter and sculptor",
+      "woman": true,
+      "born": "1962",
+      "bornPlace": "Berlin",
+      "died": "",
+      "diedPlace": "",
+      "style": "Drawing, mashrabiya",
+      "summary": "German-Egyptian artist who turns the old wooden mashrabiya screen into drawings and sculpture.",
+      "summaryAr": "فنانة مصرية ألمانية تحوّل المشربية الخشبية القديمة إلى رسوم ومنحوتات.",
+      "life": "Her father is Egyptian and her mother German. She lived in Egypt as a child and later studied new media in Frankfurt. She showed about 300 drawings at the Venice Biennale in 2009.",
+      "art": "Her layered drawings look like city maps and window screens. She also works with photography and video.",
+      "works": [
+        {
+          "title": "Drawings on layered tracing paper",
+          "year": "2009",
+          "medium": "Ink and pencil",
+          "place": "Shown at the Venice Biennale"
+        }
+      ],
+      "awards": [
+        "International Award, Cairo Biennial, 1998",
+        "Contemporary Drawing Prize, Guerlain Foundation, Paris, 2013"
+      ],
+      "whereToSee": [],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Susan_Hefuna"
+      ],
+      "bornYear": 1962,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "ghada-amer",
+      "name": "Ghada Amer",
+      "nameAr": "غادة عامر",
+      "alsoKnownAs": [],
+      "role": "Painter and sculptor",
+      "woman": true,
+      "born": "22 May 1963",
+      "bornPlace": "Cairo",
+      "died": "",
+      "diedPlace": "",
+      "style": "Embroidery on canvas",
+      "summary": "She “paints” with needle and thread, and is one of the best-known Egyptian artists in the world.",
+      "summaryAr": "ترسم بالإبرة والخيط، وهي من أشهر الفنانين المصريين في العالم.",
+      "life": "She moved to France at the age of 11 and studied painting at Villa Arson in Nice. She has lived in New York since 1996 and often works with the artist Reza Farkhondeh.",
+      "art": "She sews on painted canvas and also makes sculpture, ceramics and gardens. Much of her work is about how women are seen. Some works show the body, so choose carefully for young visitors.",
+      "works": [
+        {
+          "title": "Cinq femmes au travail",
+          "year": "1991",
+          "medium": "Embroidery and gel on canvas",
+          "place": ""
+        },
+        {
+          "title": "Love Park",
+          "year": "1999",
+          "medium": "Outdoor work",
+          "place": "Santa Fe, New Mexico"
+        },
+        {
+          "title": "Encyclopedia of Pleasure",
+          "year": "2001",
+          "medium": "54 boxes with gold embroidery",
+          "place": ""
+        },
+        {
+          "title": "Women I Know, Part I",
+          "year": "2021",
+          "medium": "Ceramics and portraits",
+          "place": "Shown in Berlin"
+        }
+      ],
+      "awards": [
+        "UNESCO Prize, Venice Biennale, 1999"
+      ],
+      "whereToSee": [],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ghada_Amer"
+      ],
+      "bornYear": 1963,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "khaled-hafez",
+      "name": "Khaled Hafez",
+      "nameAr": "خالد حافظ",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": false,
+      "born": "1963",
+      "bornPlace": "Cairo",
+      "died": "",
+      "diedPlace": "",
+      "style": "Painting and video",
+      "summary": "He mixes ancient Egyptian gods with comic-book heroes and adverts.",
+      "summaryAr": "يمزج آلهة مصر القديمة بأبطال القصص المصورة والإعلانات.",
+      "life": "He studied medicine and took evening classes in fine arts in Cairo. He left medicine to become an artist and later took a master’s degree in new media. He showed at the Venice Biennale in 2015.",
+      "art": "In painting and video he asks what it means to be Egyptian today.",
+      "works": [
+        {
+          "title": "Berlin Angels",
+          "year": "2013",
+          "medium": "",
+          "place": ""
+        },
+        {
+          "title": "Moving Forward by the Day I",
+          "year": "2013",
+          "medium": "",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Francophonie Prize, Dakar Biennale, 2004",
+        "Fondation Blachère Video Prize, Bamako, 2011"
+      ],
+      "whereToSee": [
+        "Barjeel Art Foundation, Sharjah",
+        "British Museum, London",
+        "Dalloul Art Foundation, Beirut"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://dafbeirut.org/en/khaled-hafez",
+        "https://noyesmuseum.org/khaled-hafez",
+        "https://africabokutalent.org/directory/talent/khaled-hafez"
+      ],
+      "bornYear": 1963,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "armen-agop",
+      "name": "Armen Agop",
+      "nameAr": "أرمن أجوب",
+      "alsoKnownAs": [
+        "Armen Guerboyan"
+      ],
+      "role": "Sculptor",
+      "woman": false,
+      "born": "1969",
+      "bornPlace": "Cairo",
+      "died": "",
+      "diedPlace": "",
+      "style": "Black granite, simple forms",
+      "summary": "He carves smooth black granite shapes that balance on one tiny point.",
+      "summaryAr": "ينحت أشكالًا ملساء من الجرانيت الأسود تتوازن على نقطة صغيرة واحدة.",
+      "life": "He comes from an Armenian family in Cairo and began art lessons at 13. He studied and taught sculpture at Helwan University. He won the Prix de Rome in 2000 and lives in Pietrasanta, Italy.",
+      "art": "Some of his heavy sculptures move gently when people touch them. He also paints with tiny dots of colour.",
+      "works": [
+        {
+          "title": "Touch series",
+          "year": "",
+          "medium": "Granite",
+          "place": ""
+        },
+        {
+          "title": "Sufic series",
+          "year": "",
+          "medium": "Sculpture",
+          "place": ""
+        },
+        {
+          "title": "Mantra series",
+          "year": "",
+          "medium": "Painting",
+          "place": ""
+        }
+      ],
+      "awards": [
+        "Sculpture prize, Autumn Salon, Egypt, 1998",
+        "Prix de Rome, Egypt, 2000",
+        "Premio Sulmona, Italy, 2013"
+      ],
+      "whereToSee": [
+        "Museum of Modern Egyptian Art, Cairo",
+        "Mathaf, Doha",
+        "Barjeel Art Foundation, Sharjah",
+        "Aswan Open Air Museum"
+      ],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Armen_Agop"
+      ],
+      "bornYear": 1969,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "wael-shawky",
+      "name": "Wael Shawky",
+      "nameAr": "وائل شوقي",
+      "alsoKnownAs": [],
+      "role": "Painter and sculptor",
+      "woman": false,
+      "born": "1971",
+      "bornPlace": "Alexandria",
+      "died": "",
+      "diedPlace": "",
+      "style": "Film, puppets, installation",
+      "summary": "He retells history through films with puppets and music, and represented Egypt at the 2024 Venice Biennale.",
+      "summaryAr": "يعيد رواية التاريخ بأفلام من الدمى والموسيقى، ومثّل مصر في بينالي البندقية 2024.",
+      "life": "He spent part of his childhood in Mecca and studied in Alexandria and at the University of Pennsylvania. He founded MASS Alexandria, a free-form studio school for young artists, in 2010. In November 2024 he was named the first artistic director of the Fire Station in Doha.",
+      "art": "His best-known work, Cabaret Crusades, tells the story of the Crusades from Arab sources, using marionettes that speak classical Arabic.",
+      "works": [
+        {
+          "title": "Cabaret Crusades",
+          "year": "2010–2015",
+          "medium": "Three films with marionettes",
+          "place": ""
+        },
+        {
+          "title": "Al Araba Al Madfuna",
+          "year": "from 2012",
+          "medium": "Films",
+          "place": ""
+        },
+        {
+          "title": "Drama 1882",
+          "year": "2024",
+          "medium": "Film",
+          "place": "Egyptian Pavilion, Venice Biennale 2024"
+        }
+      ],
+      "awards": [
+        "Grand Prize, Alexandria Biennale, 2009",
+        "Abraaj Capital Art Prize, 2012",
+        "Mario Merz Prize, 2015"
+      ],
+      "whereToSee": [],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wael_Shawky"
+      ],
+      "bornYear": 1971,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "amal-kenawy",
+      "name": "Amal Kenawy",
+      "nameAr": "آمال قناوي",
+      "alsoKnownAs": [
+        "Amal Qenawy"
+      ],
+      "role": "Painter and sculptor",
+      "woman": true,
+      "born": "2 November 1974",
+      "bornPlace": "Cairo",
+      "died": "19 August 2012",
+      "diedPlace": "Cairo",
+      "style": "Performance, video",
+      "summary": "Brave artist of dreams, video and street performance who died at only 37.",
+      "summaryAr": "فنانة جريئة قدمت الأحلام والفيديو وعروض الشارع، ورحلت في السابعة والثلاثين.",
+      "life": "She studied film and then sculpture in Cairo, and made her first works with her brother, Abdel Ghany. She won a UNESCO prize at the Cairo Biennale in 1998. Her street performance Silence of the Lambs caused a strong debate in Cairo in 2009.",
+      "art": "She used wax, sewing, drawing, animation and her own body to speak about fear, power and freedom.",
+      "works": [
+        {
+          "title": "The Room",
+          "year": "2002",
+          "medium": "Performance and video",
+          "place": ""
+        },
+        {
+          "title": "You Will Be Killed",
+          "year": "2006",
+          "medium": "Animation and paintings",
+          "place": ""
+        },
+        {
+          "title": "Silence of the Lambs",
+          "year": "2009",
+          "medium": "Street performance",
+          "place": "Cairo"
+        }
+      ],
+      "awards": [
+        "UNESCO Grand Prize, Cairo Biennale, 1998",
+        "State National Prize, Egypt, 2004",
+        "Sharjah Biennial Prize, 2007",
+        "Grand Prize, Cairo Biennale, 2010"
+      ],
+      "whereToSee": [
+        "Sharjah Art Foundation",
+        "Museum of Modern Egyptian Art, Cairo",
+        "Mathaf, Doha"
+      ],
+      "checkNote": "Sources give 2002, 2003 or 2004 for The Room.",
+      "sources": [
+        "https://mathaf.org.qa/en/encyclopedia/artists-biographies/amal-kenawy/",
+        "https://www.jadaliyya.com/Details/27003/Amal-Kenawy-1974-2012",
+        "https://www.huffpost.com/entry/amal-kenawy-death_b_1856591"
+      ],
+      "bornYear": 1974,
+      "diedYear": 2012,
+      "copyrightEgypt": "protected",
+      "protectedUntil": 2062,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "alaa-awad",
+      "name": "Alaa Awad",
+      "nameAr": "علاء عوض",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": false,
+      "born": "1981",
+      "bornPlace": "Egypt",
+      "died": "",
+      "diedPlace": "",
+      "style": "Murals, neo-pharaonic",
+      "summary": "He painted ancient Egyptian figures on the walls of Mohamed Mahmoud Street in Cairo during the revolution.",
+      "summaryAr": "رسم شخصيات مصرية قديمة على جدران شارع محمد محمود في القاهرة خلال الثورة.",
+      "life": "He graduated from the Faculty of Fine Arts in Luxor in 2004 and later gained a master’s degree and a PhD. He teaches mural painting in Luxor.",
+      "art": "He uses brush and acrylic, not spray paint. Many scenes come from the temples of Luxor, such as the Ramesseum.",
+      "works": [
+        {
+          "title": "Murals of Mohamed Mahmoud Street",
+          "year": "2011–2013",
+          "medium": "Acrylic on wall",
+          "place": "Cairo"
+        },
+        {
+          "title": "Victory",
+          "year": "2017",
+          "medium": "Mosaic, about 6 × 4.8 m",
+          "place": "South Valley University, Qena"
+        }
+      ],
+      "awards": [],
+      "whereToSee": [],
+      "checkNote": "",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alaa_Awad"
+      ],
+      "bornYear": 1981,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    },
+    {
+      "id": "aya-tarek",
+      "name": "Aya Tarek",
+      "nameAr": "آية طارق",
+      "alsoKnownAs": [],
+      "role": "Painter",
+      "woman": true,
+      "born": "14 November 1989",
+      "bornPlace": "Alexandria",
+      "died": "",
+      "diedPlace": "",
+      "style": "Street art",
+      "summary": "Street artist who started painting the walls of Alexandria at 18.",
+      "summaryAr": "فنانة شارع بدأت الرسم على جدران الإسكندرية في الثامنة عشرة.",
+      "life": "She studied oil painting at Alexandria University but found the classes too strict. She began street art in 2008 and set up a group in her grandfather’s old studio. She also appeared in the film Microphone, about young artists in Alexandria.",
+      "art": "She works with murals, graffiti and painting.",
+      "works": [
+        {
+          "title": "Early murals in Alexandria",
+          "year": "from 2008",
+          "medium": "Street art",
+          "place": "Alexandria"
+        }
+      ],
+      "awards": [
+        "UNESCO-Sharjah Prize for Arab Culture, 2024"
+      ],
+      "whereToSee": [],
+      "checkNote": "The same page gives 1989 and 1990 as her birth year.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aya_Tarek"
+      ],
+      "bornYear": 1989,
+      "diedYear": null,
+      "copyrightEgypt": "protected",
+      "protectedUntil": null,
+      "pictures": "permission needed"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+STAFF ACCESS (edit this line before sending): manager = PUT_YOUR_GOOGLE_EMAIL_HERE; gate and desk staff = PUT_TEAMMATE_EMAILS_HERE
+
+Build a full-stack web app (not an Android app) called "Museum e-ticket demo". It is a working prototype for a university project about an art museum. Visitors book a timed entry on their own phone, and staff on other devices see the result at once.
+
+I attached files from an earlier version that works in one browser only:
+- reference-prototype.html: the tested behaviour and look. Follow it, but split it into separate pages and use a real shared database.
+- translations.json: all visitor text in English and Arabic. Use it exactly. If you need more visitor text, list it for my approval.
+- sample-data.json: invented orders, with the results they must produce.
+- ticket-art.svg: the picture on the ticket.
+- screen-1, screen-2 and screen-3: what the earlier version looks like.
+If a file is missing or you cannot read it, tell me before you build. This prompt wins if a file disagrees with it.
+
+FIRST, before writing code, reply with a short plan: pages, data collections, server routes, and anything in this prompt that you cannot do in this environment. Then build it.
+
+TECHNOLOGY
+- React and TypeScript for the pages, Node.js for the server, Cloud Firestore for shared data, Firebase Authentication (Sign in with Google) for staff.
+- Do not use the Gemini API or any other AI model inside the app. It is not needed.
+- Every rule below must run on the server. The browser never decides prices, free places, payment results or ticket status.
+- The browser must not write to Firestore directly. Set the Firestore security rules to refuse all direct reads and writes from the browser, and use the server routes. If the server cannot reach Firestore safely in this environment, stop and explain the choices. Never solve a problem by opening the security rules.
+- Do not store data in local files or only in server memory, because it is lost when the app restarts.
+
+PAGES
+1. "/" Booking page for visitors. No sign-in. Designed for a phone.
+2. "/ticket/{secretToken}" One ticket. The token is long and random (at least 128 bits), and is not the ticket code.
+3. "/gate" Ticket check for staff.
+4. "/desk" Cash sales at the door for staff.
+5. "/results" Live figures for the manager.
+6. "/demo" For the classroom: the booking form, the seven automatic steps and the gate side by side on one wide screen. Manager only.
+Staff pages need Google sign-in. The server checks the email against the staff list on every request. Other people see "You do not have access".
+
+BUSINESS RULES
+- Time zone: Africa/Cairo for every date and time. "Today" is always the date in Cairo.
+- Visitors can book today, tomorrow or the day after.
+- Entry times: 10:00, 11:00, 12:00, 13:00, 14:00, 15:00. The limit is 60 visitors for each entry time.
+- Prices: adult EGP 20, student EGP 10. Label them as sample prices.
+- One booking has 1 to 6 visitors. Each visitor has a ticket type and an age group: under 30, 30 to 59, 60 or over, prefer not to say.
+- The visitor gives an email address and must tick the consent box. Do not ask for a name, phone number or birth date.
+- Free places = 60 - places sold - places on hold that have not expired.
+
+BOOKING, IN THIS ORDER (show these seven steps on /demo)
+1. Check free places.
+2. Hold the places for 10 minutes. Checking and holding must be one Firestore transaction, so two people cannot take the last place.
+3. Ask for payment (see PAYMENT).
+4. Create the ticket: one booking has one code for the whole group.
+5. Show the ticket page. Do not send any email in this version. Say on screen: "In real use, the ticket is also sent by email."
+6. Record the sale: channel (online or door), date, entry time, visitors with type and age group, total, time of sale.
+7. Update free places and results.
+If payment is refused or the hold expires: release the places, create no ticket and record no sale. If a payment is approved after the hold expired, check the places again before creating a ticket.
+If the same payment is confirmed twice, create only one ticket.
+
+PAYMENT (test only)
+- Put payment behind one server module with two functions, createPayment and confirmPayment, so a real provider can replace it later.
+- For now use a simulated provider: a separate page that says "TEST PAYMENT, no money is taken", with the total and two buttons, "Approve" and "Refuse".
+- Never show fields for a card number, expiry date or security code anywhere.
+
+TICKET CODE
+- Six characters from ABCDEFGHJKLMNPQRSTUVWXYZ23456789 (32 characters; no I, O, 0 or 1).
+- The first five are random, made with a secure random function. The sixth is a check character: add up (position of each character in the list, counting from 0) x (2 for the first character, 3 for the second, and so on up to 6), divide by 32, and use the remainder as the position of the check character. Example: ASLAWS is valid.
+- The QR code holds only this code. The ticket page also shows the code in large letters, date, entry time, number of visitors, total and ticket-art.svg.
+
+GATE
+- Staff type the code, or scan it with the camera if this environment allows camera access. Typing must always work. Ignore spaces and capital or small letters.
+- The answer fills the screen with a colour, an icon and words:
+  Valid (green): "Let in {n} visitors", with the entry time. The server marks the ticket as used in a transaction.
+  Already used (red): show the time of the first scan.
+  Wrong day (red): show the correct date.
+  Not valid (red): say if the code was typed wrongly (check character) or does not exist.
+- If the entry time is a different hour today, still let the visitor in, and show the booked time clearly.
+
+TICKET DESK
+- Choose ticket type, age group and one of today's entry times, then "Record cash sale".
+- The same limit of 60 applies. The visitor enters at once, so save the ticket as used.
+
+RESULTS
+- Tickets sold online, as % of all tickets. Target 40%.
+- Visitors under 30, as % of visitors whose age group is known. Target 30%.
+- Tickets with an age group, as % of all tickets. Target 90%.
+- Tickets sold, ticket income, and estimated card fees: 2.75% of the order plus EGP 3 for each online order. Label the fees as an estimate.
+- Free places for each entry time today, and the last ten sales without email addresses.
+- A bar for each percentage with a clear line at the target. Always show the words "Sample data".
+- Buttons: "Load sample day" and "Start empty". Both ask for confirmation, then replace all demo data. After "Load sample day", the figures must match expectedResults in sample-data.json. Turn dayOffset into real dates, counting from today in Cairo.
+
+PRIVACY
+- Keep email addresses in a separate collection from sales, with a delete-after date 30 days after the visit. Only the server can read it. Never show emails on staff pages, in results or in logs.
+- Show this on the booking page: "Demo for a university project. Please use an invented email address."
+
+LANGUAGE AND DESIGN
+- Visitor pages: English and Arabic with a switch. Arabic pages read from right to left, but codes, times, dates and email stay left to right. Staff pages are in English.
+- Main colour teal #0d6b76, accent #e8604a, white background, font Alexandria. Buttons at least 44 pixels high. Text at least 16 pixels, and small notes at least 14.
+- Works at 360 pixels wide without sideways scrolling. Works with a keyboard and a screen reader. Never use colour alone to give a result.
+- The museum has no real name. Call it "Art Museum" and "متحف الفنون". Do not copy the name, logo or pictures of a real museum.
+
+SAVING FREE DATABASE QUOTA
+- Free Firestore use has a daily limit. Keep a small summary for each entry time and one for the results, and update them in the same transaction as the sale. Do not read every order on every page load.
+- Refresh staff pages after each action and every 15 seconds while the page is visible, not more often.
+
+WHEN YOU FINISH
+1. Add automatic tests for the server rules: last places, refused payment, expired hold, double confirmation, ticket used twice, wrong day, wrong check character, and staff access.
+2. Run them and show me the real results. Do not say that something works if you did not test it.
+3. List everything that is simulated, unfinished or different from this prompt.

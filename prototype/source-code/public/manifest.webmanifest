@@ -1,0 +1,10 @@
+{
+  "name": "Art Museum",
+  "short_name": "Art Museum",
+  "description": "Book, tour, play and share. A university demo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#084650",
+  "theme_color": "#0d6b76",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

@@ -1,0 +1,40 @@
+Send these one at a time, in this order. Test the app after each one.
+Prompts 5 and 6 are optional.
+
+
+=== PROMPT 2: CHECK THE WORK ===
+Compare the app with my first prompt, section by section. Make a table with three columns: requirement, status (done, partly done, missing), and how you checked it. Then fix everything that is partly done or missing. Do not add new features.
+
+
+=== PROMPT 3: TEST TWO PEOPLE AT THE SAME TIME ===
+Start with empty data. Sell 58 places for today's 11:00 entry on the server. Then send two bookings for 2 visitors each at the same moment. Exactly one must succeed, and the total must be 60. Repeat this 10 times and show me the count of successful bookings each time. If it ever goes above 60, fix the transaction and run it again. Load the sample day when you finish.
+
+
+=== PROMPT 4: SECURITY CHECK ===
+Check the app as a security reviewer, then fix what you find:
+1. Can a visitor open or call any staff page or staff route without being on the staff list?
+2. Can the browser read or write Firestore directly?
+3. Can someone change the price, the total or the number of visitors by editing a request?
+4. Can someone guess the address of another person's ticket?
+5. Do emails, secrets or staff addresses appear in the browser code, logs, error messages or results?
+6. Is there a limit on repeated bookings and repeated gate checks from the same device?
+Show me the final Firestore security rules in full, and explain each rule in one simple sentence.
+
+
+=== PROMPT 5 (OPTIONAL): PAYMOB TEST PAYMENTS ===
+Before you send this: open a Paymob Egypt account and get the TEST keys. Put them only in the Secrets panel in AI Studio, never in the chat.
+
+Add Paymob as a second payment provider, in test mode only. Read the current official documentation at developers.paymob.com first, and tell me which page you used.
+- Create the payment on the server with the Intention API, then send the visitor to Paymob's own Unified Checkout page. Card details must never touch our app.
+- Read these secrets on the server: PAYMOB_SECRET_KEY, PAYMOB_PUBLIC_KEY, PAYMOB_HMAC_SECRET, PAYMOB_INTEGRATION_ID.
+- Create the ticket only after our server receives Paymob's callback and its HMAC signature is correct. Also check the amount, the currency and the booking number. Do not trust the page that the visitor returns to.
+- If the keys are missing, keep the simulated payment. Refuse to start if a live key is found.
+- Test: approved, refused, wrong signature, wrong amount, and the same callback twice.
+
+
+=== PROMPT 6 (OPTIONAL): ARABIC FOR STAFF ===
+Add an English and Arabic switch to the gate, desk and results pages. Show me all new Arabic text in a table first, and wait for my approval before you add it.
+
+
+=== IF SOMETHING BREAKS ===
+This does not work: [say what you did, what you expected and what happened]. Find the cause first and explain it in two sentences. Then make the smallest change that fixes it. Do not rebuild other parts. Run the tests again and show the results.

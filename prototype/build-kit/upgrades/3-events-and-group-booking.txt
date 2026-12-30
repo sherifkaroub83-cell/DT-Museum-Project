@@ -1,0 +1,130 @@
+Add evening events and an easy way to visit with friends. In our small survey, opening hours and having no one to go with were the most common barriers.
+
+RULES FOR EVERY CHANGE
+- Keep everything that works now. All existing tests must still pass. "Load sample day" must still give 262 tickets, 32% online, 22% under 30, 91% with an age group and EGP 4,390 ticket income.
+- All rules, prices, limits and answers stay on the server. The browser must not read or write Firestore directly, and the Firestore rules must stay closed. If you get PERMISSION_DENIED, stop and tell me.
+- Do not use the Gemini API or any other AI model inside the app. Do not turn on billing. Do not publish.
+- Visitor pages work in English and Arabic (right to left), at 360 pixels wide, with a keyboard and with a screen reader. Use the same colours, font and button sizes as now. Turn off movement for people who ask for reduced motion.
+- Collect no new personal data. Count actions as totals only, never by person.
+- Use the content at the end of this message exactly. It is invented sample content. If you need more visitor text, show it to me in both languages for approval.
+- Keep the free daily database limit in mind. Read fixed content once and keep it in memory. Do not read it again on every page.
+- "Start empty" and "Load sample day" must also reset the data of this upgrade.
+
+PART 1: EVENTS
+1. A page "/events" with the three events below, and one page for each event. Show the next event on the home page. Add "Events" to the phone bar.
+2. An event uses the same booking, holding, payment, ticket and gate steps as a normal visit. It has its own number of places and its own prices. Events can be booked until they start.
+3. dayOffset 0 is today in Cairo time. Work out the real dates when "Load sample day" or "Start empty" is pressed. If all events are over, tell the manager to load the sample day again.
+4. The gate shows the event name and time. Event visitors count in the normal results (tickets, online share, age groups and income). Right after "Load sample day" there are no event bookings, so the expected figures do not change.
+5. Add a separate list to Results: each event with places sold, places left and income.
+
+PART 2: GO WITH FRIENDS
+1. After booking, show "Invite friends" on the ticket page. The visitor picks one of the ready group names below. No typing, so there is nothing to moderate.
+2. This creates a link /join/{token}. The token is long and random. The page shows the group name, the date and time, free places left, and how many people have booked, such as "3 people are coming".
+3. Each friend books and pays for their own ticket for the same time. The link does not hold places. Say this clearly: "Places are not reserved. Book soon."
+4. Never show names, emails, ticket codes or age groups on the group page.
+5. One group can have up to 10 people. The link stops when the visit starts.
+6. Results: number of groups, and number of tickets booked through group links.
+
+EXTRA TEXT (English | Arabic)
+- Events | الفعاليات
+- Invite friends | ادعُ أصدقاءك
+- Choose a group name | اختر اسم المجموعة
+- people are coming | أشخاص قادمون
+- Places are not reserved. Book soon. | الأماكن غير محجوزة. احجز قريبًا.
+- Join and book | انضم واحجز
+- This group is full. | هذه المجموعة مكتملة.
+- This invitation has ended. | انتهت هذه الدعوة.
+
+WHEN YOU FINISH
+1. Add automatic tests for: event limits separate from normal entry times, event prices worked out on the server, a full event, the 11th person in a group, an ended invitation, an invented token, and no personal data on the group page
+2. Run all tests, old and new, and show me the real results. Do not say something works if you did not test it.
+3. List anything unfinished or different from this message.
+
+
+===== CONTENT: events =====
+[
+ {
+  "id": "music-night",
+  "dayOffset": 0,
+  "time": "18:00",
+  "places": 40,
+  "priceAdultEgp": 60,
+  "priceStudentEgp": 40,
+  "title": {
+   "en": "Music and Art Night",
+   "ar": "ليلة الموسيقى والفن"
+  },
+  "text": {
+   "en": "Live oud music in the \"Together\" gallery. Sit, listen and talk.",
+   "ar": "عزف حي على العود في قاعة \"معًا\". اجلس واستمع وتحدث."
+  }
+ },
+ {
+  "id": "sketch-evening",
+  "dayOffset": 3,
+  "time": "18:00",
+  "places": 25,
+  "priceAdultEgp": 60,
+  "priceStudentEgp": 40,
+  "title": {
+   "en": "Sketch with Friends",
+   "ar": "ارسم مع أصدقائك"
+  },
+  "text": {
+   "en": "Bring a friend and draw your favourite artwork. No experience needed.",
+   "ar": "أحضر صديقًا وارسم عملك الفني المفضل. لا تحتاج إلى خبرة."
+  }
+ },
+ {
+  "id": "late-hunt",
+  "dayOffset": 7,
+  "time": "19:00",
+  "places": 40,
+  "priceAdultEgp": 40,
+  "priceStudentEgp": 30,
+  "title": {
+   "en": "Late Art Hunt",
+   "ar": "رحلة البحث الليلية"
+  },
+  "text": {
+   "en": "Play the art hunt in teams after dark.",
+   "ar": "العب رحلة البحث عن الفن في فرق بعد الغروب."
+  }
+ }
+]
+
+===== CONTENT: group names =====
+[
+ {
+  "en": "Blue Boat",
+  "ar": "المركب الأزرق"
+ },
+ {
+  "en": "Red Kite",
+  "ar": "الطائرة الحمراء"
+ },
+ {
+  "en": "Seven Palms",
+  "ar": "النخلات السبع"
+ },
+ {
+  "en": "Open Door",
+  "ar": "الباب المفتوح"
+ },
+ {
+  "en": "Mint Tea",
+  "ar": "شاي بالنعناع"
+ },
+ {
+  "en": "Night Fish",
+  "ar": "سمك الليل"
+ },
+ {
+  "en": "City Birds",
+  "ar": "طيور المدينة"
+ },
+ {
+  "en": "Gold Sun",
+  "ar": "الشمس الذهبية"
+ }
+]

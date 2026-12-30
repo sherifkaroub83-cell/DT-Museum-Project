@@ -1,0 +1,140 @@
+Add short stories instead of a long written blog. Young people in our small survey preferred short video, audio and games to text.
+
+RULES FOR EVERY CHANGE
+- Keep everything that works now. All existing tests must still pass. "Load sample day" must still give 262 tickets, 32% online, 22% under 30, 91% with an age group and EGP 4,390 ticket income.
+- All rules, prices, limits and answers stay on the server. The browser must not read or write Firestore directly, and the Firestore rules must stay closed. If you get PERMISSION_DENIED, stop and tell me.
+- Do not use the Gemini API or any other AI model inside the app. Do not turn on billing. Do not publish.
+- Visitor pages work in English and Arabic (right to left), at 360 pixels wide, with a keyboard and with a screen reader. Use the same colours, font and button sizes as now. Turn off movement for people who ask for reduced motion.
+- Collect no new personal data. Count actions as totals only, never by person.
+- Use the content at the end of this message exactly. It is invented sample content. If you need more visitor text, show it to me in both languages for approval.
+- Keep the free daily database limit in mind. Read fixed content once and keep it in memory. Do not read it again on every page.
+- "Start empty" and "Load sample day" must also reset the data of this upgrade.
+
+PART 1: MUSEUM STORIES
+1. Show round story pictures at the top of the home page. Pressing one opens it on the full screen, one card at a time, like stories on social media.
+2. Move forward and back by pressing, swiping or using the arrow keys. Do not move to the next card by itself. Escape closes the story.
+3. The last card has "Share", a link to the artwork and "Book a visit".
+4. Each card can have an optional short video link for later. It never plays sound by itself.
+5. Manager page "/stories-admin": write a story in English and Arabic, choose an artwork, preview it, publish it or hide it. A story cannot be published if one language is missing.
+
+PART 2: VISITOR POSTS
+1. Only someone with a ticket that was already used at the gate can post. They start from their ticket page. Limit: two posts for each ticket.
+2. A post has an artwork, one feeling from a fixed list (happy, calm, curious, surprised, moved) and an optional text of up to 120 characters. No photo, no name and no links.
+3. Before sending, show: "Do not write names or personal details. The museum reads every post first."
+4. A post is never public at once. It waits in a list for the manager, who can approve or reject it. Delete rejected posts immediately.
+5. Approved posts appear on the artwork page, with a "Report" button. Two reports hide the post until the manager checks it.
+6. Never connect a public post to a ticket code, an email or an age group.
+7. Treat all visitor text as plain text, never as code.
+8. No open comments, no private messages, no likes and no follower numbers.
+
+Results: stories opened and finished, bookings that started from a story, posts waiting, and posts approved.
+
+EXTRA TEXT (English | Arabic)
+- Stories | قصص
+- How did it make you feel? | كيف كان شعورك؟
+- Happy | سعيد
+- Calm | هادئ
+- Curious | فضولي
+- Surprised | متفاجئ
+- Moved | متأثر
+- Do not write names or personal details. The museum reads every post first. | لا تكتب أسماء أو بيانات شخصية. يراجع المتحف كل مشاركة أولًا.
+- Thank you. Your post is waiting for review. | شكرًا لك. مشاركتك في انتظار المراجعة.
+- Report | إبلاغ
+
+WHEN YOU FINISH
+1. Add automatic tests for: posting without a used ticket, a third post from one ticket, links and code inside a post, a waiting post that must stay hidden, two reports, a story with one language missing, and no ticket data in public posts
+2. Run all tests, old and new, and show me the real results. Do not say something works if you did not test it.
+3. List anything unfinished or different from this message.
+
+
+===== CONTENT: four stories =====
+[
+ {
+  "id": "one-minute",
+  "artwork": "city-3",
+  "title": {
+   "en": "A bad traffic day",
+   "ar": "يوم زحام سيئ"
+  },
+  "cards": [
+   {
+    "en": "You know this feeling.",
+    "ar": "أنت تعرف هذا الشعور."
+   },
+   {
+    "en": "Now look at the sky, not the cars.",
+    "ar": "انظر الآن إلى السماء لا إلى السيارات."
+   },
+   {
+    "en": "What did you miss on your way home today?",
+    "ar": "ما الذي فاتك في طريق عودتك اليوم؟"
+   }
+  ]
+ },
+ {
+  "id": "spot",
+  "artwork": "river-3",
+  "title": {
+   "en": "Can you see all the fish?",
+   "ar": "هل ترى كل الأسماك؟"
+  },
+  "cards": [
+   {
+    "en": "Most people see the bright ones first.",
+    "ar": "يرى معظم الناس الأسماك الفاتحة أولًا."
+   },
+   {
+    "en": "Two are hiding in the colour of the water.",
+    "ar": "اثنتان تختبئان في لون الماء."
+   },
+   {
+    "en": "Come and find them in the gallery.",
+    "ar": "تعال وابحث عنهما في القاعة."
+   }
+  ]
+ },
+ {
+  "id": "playlist",
+  "artwork": "sound-1",
+  "title": {
+   "en": "Give this picture a song",
+   "ar": "اختر أغنية لهذه اللوحة"
+  },
+  "cards": [
+   {
+    "en": "No sound. Only an oud and two waves.",
+    "ar": "لا صوت. فقط عود وموجتان."
+   },
+   {
+    "en": "Slow or fast? Happy or sad?",
+    "ar": "بطيئة أم سريعة؟ سعيدة أم حزينة؟"
+   },
+   {
+    "en": "Bring your song to Music and Art Night.",
+    "ar": "أحضر أغنيتك إلى ليلة الموسيقى والفن."
+   }
+  ]
+ },
+ {
+  "id": "door",
+  "artwork": "city-2",
+  "title": {
+   "en": "Would you go in?",
+   "ar": "هل ستدخل؟"
+  },
+  "cards": [
+   {
+    "en": "Four doors are closed.",
+    "ar": "أربعة أبواب مغلقة."
+   },
+   {
+    "en": "One is open, and the light is on.",
+    "ar": "واحد مفتوح والنور مضاء."
+   },
+   {
+    "en": "Ask the friend next to you. Do you agree?",
+    "ar": "اسأل الصديق الذي بجانبك. هل تتفقان؟"
+   }
+  ]
+ }
+]

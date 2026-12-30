@@ -1,0 +1,18 @@
+The platform now has a home page, booking, events, groups, a game, a virtual tour, a shop and stories. If I skipped one of these, leave it out of your checks. Do not add features. Check everything as three people, one after the other, and then fix what you find.
+
+1. AS A YOUNG VISITOR ON A PHONE
+   Do this whole journey in English, then in Arabic: open a story, start the tour, book a visit, invite a friend, play the hunt, order a souvenir, enter at the gate, collect the order, send a post. Write down each place where the next step is unclear, slow or broken.
+2. AS A MUSEUM EMPLOYEE
+   Check tickets, sell at the desk, hand over an order, approve a post, change stock, print the hunt codes. Every action must be possible in three presses or fewer after signing in.
+3. AS A SECURITY AND PRIVACY REVIEWER
+   - Try to open every staff page and staff route without signing in, and with a Google account that is not on the list.
+   - Try to change a price, a total, stock, a game answer and a ticket status from the browser.
+   - Search all public pages and answers from the server for emails, codes, tokens and hunt answers.
+   - Confirm that the Firestore rules still refuse all direct browser access. Show me the full rules.
+   - Confirm that old emails, unfinished games and rejected posts are deleted.
+
+THEN
+4. Count the database reads and writes for one full visitor journey. Work out how many journeys fit into the free limit of 50,000 reads and 20,000 writes a day.
+5. Check every page at 360, 768 and 1280 pixels, with the keyboard only, and with large text.
+6. Put the results page in this order: bookings and young visitors first, then what led to bookings (stories, tour, artworks, groups), then events, game and shop. Label everything "Sample data".
+7. Run all tests again. Show me one table: feature, status, what you tested, and what is simulated.

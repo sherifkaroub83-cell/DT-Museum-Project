@@ -1,0 +1,233 @@
+Your plan is good. Here are my answers, five corrections and the missing files as text.
+
+ANSWERS
+1. Firebase: Choice A. Use my own Firebase project. Project ID: PUT_YOUR_PROJECT_ID_HERE
+   It is new and empty, and has no billing account. Create the Firestore database in it. Do not create a Starter Tier project, and do not turn on billing.
+   Give me the exact preview service account email, so I can grant it the Cloud Datastore User role. Wait until I say this is done before you test the database.
+   Turn on Google sign-in, or tell me the exact steps if I must do it myself.
+2. Manager email: your.name@example.com
+   Gate and desk staff: none for now. The manager can also use the gate and desk pages. Keep the staff list in one server setting, so I can add people later. Do not put the list in browser code.
+3. Camera: your plan is fine. Typing the code must always work.
+
+CORRECTIONS TO THE PLAN
+1. Before payment is approved, never send the ticket code or the secret token to the browser. Create both only when payment is approved, not when the hold is made.
+2. The holdId in /pay/:holdId must also be long and random (at least 128 bits).
+3. The plan does not say where the email is kept during the hold. Keep it only in visitorEmails, and delete it if payment is refused or the hold expires.
+4. Free Firestore has no automatic deletion by date. Delete emails that are past deleteAfter on the server each time the manager opens the results page.
+5. "Load sample day" and "Start empty" must also clear holds and visitorEmails. Write in groups that stay inside Firestore's limits.
+
+Before I publish, tell me which service account the published app would use, and if publishing needs billing. Do not publish it yourself.
+
+Now build the app, and add and run the tests from my first prompt. The files follow.
+
+
+===== FILE: translations.json (use exactly) =====
+{
+  "en": {
+    "age30to59": "30 to 59",
+    "age60plus": "60 or over",
+    "museumName": "Art Museum",
+    "switchLanguage": "العربية",
+    "date": "Date",
+    "entryTime": "Entry time",
+    "placesLeft": "left",
+    "full": "Full",
+    "visitorsAndAgeGroup": "Visitors and age group",
+    "addVisitor": "Add a visitor",
+    "adultWithPrice": "Adult, EGP 20",
+    "studentWithPrice": "Student, EGP 10",
+    "ageUnder30": "Under 30",
+    "agePreferNotToSay": "Prefer not to say",
+    "emailForTicket": "Email for the ticket",
+    "consent": "I agree that the museum uses my email and age group for this booking.",
+    "total": "Total",
+    "currency": "EGP",
+    "payTest": "Continue to test payment",
+    "pleaseWait": "Please wait…",
+    "errorEmail": "Enter a valid email address.",
+    "errorConsent": "Please tick the box to continue.",
+    "errorNotEnoughPlaces": "Not enough places at this time. Please choose another time.",
+    "errorPaymentRefused": "The payment was refused. No ticket was issued. Please try again.",
+    "yourTicket": "Your ticket",
+    "numberOfVisitors": "Visitors",
+    "bookAnotherVisit": "Book another visit",
+    "showCodeAtGate": "Show this code at the gate.",
+    "removeVisitor": "Remove visitor",
+    "ticketType": "Ticket type",
+    "ageGroup": "Age group",
+    "demoNotice": "Demo for a university project. Please use an invented email address.",
+    "emailLater": "In real use, the ticket is also sent by email.",
+    "testPaymentTitle": "TEST PAYMENT, no money is taken",
+    "approvePayment": "Approve",
+    "refusePayment": "Refuse",
+    "holdExpired": "The 10 minutes have passed and the places were released. Please book again.",
+    "saveTicket": "Save this page or take a picture of the code."
+  },
+  "ar": {
+    "age30to59": "من 30 إلى 59",
+    "age60plus": "60 أو أكثر",
+    "museumName": "متحف الفنون",
+    "switchLanguage": "English",
+    "date": "التاريخ",
+    "entryTime": "وقت الدخول",
+    "placesLeft": "متاح",
+    "full": "مكتمل",
+    "visitorsAndAgeGroup": "الزوار والفئة العمرية",
+    "addVisitor": "إضافة زائر",
+    "adultWithPrice": "بالغ، 20 جنيهًا",
+    "studentWithPrice": "طالب، 10 جنيهات",
+    "ageUnder30": "أقل من 30",
+    "agePreferNotToSay": "أفضّل عدم الإجابة",
+    "emailForTicket": "البريد الإلكتروني لاستلام التذكرة",
+    "consent": "أوافق على أن يستخدم المتحف بريدي الإلكتروني وفئتي العمرية لهذا الحجز.",
+    "total": "الإجمالي",
+    "currency": "جنيه",
+    "payTest": "المتابعة إلى الدفع التجريبي",
+    "pleaseWait": "يرجى الانتظار…",
+    "errorEmail": "أدخل بريدًا إلكترونيًا صحيحًا.",
+    "errorConsent": "يرجى الموافقة للمتابعة.",
+    "errorNotEnoughPlaces": "لا توجد أماكن كافية في هذا الوقت. اختر وقتًا آخر.",
+    "errorPaymentRefused": "رُفض الدفع ولم تصدر تذكرة. حاول مرة أخرى.",
+    "yourTicket": "تذكرتك",
+    "numberOfVisitors": "عدد الزوار",
+    "bookAnotherVisit": "حجز زيارة أخرى",
+    "showCodeAtGate": "أظهر هذا الرمز عند البوابة.",
+    "removeVisitor": "حذف الزائر",
+    "ticketType": "نوع التذكرة",
+    "ageGroup": "الفئة العمرية",
+    "demoNotice": "نموذج تجريبي لمشروع جامعي. يرجى استخدام بريد إلكتروني وهمي.",
+    "emailLater": "في الاستخدام الفعلي، تُرسل التذكرة أيضًا بالبريد الإلكتروني.",
+    "testPaymentTitle": "دفع تجريبي، لن يُخصم أي مبلغ",
+    "approvePayment": "قبول",
+    "refusePayment": "رفض",
+    "holdExpired": "انتهت الدقائق العشر وأُلغي حجز الأماكن. يرجى الحجز مرة أخرى.",
+    "saveTicket": "احفظ هذه الصفحة أو التقط صورة للرمز."
+  }
+}
+
+
+===== FILE: ticket-art.svg =====
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" role="img" aria-label="Abstract painting of a sail on the river" xmlns:c2pa="http://c2pa.org/manifest"><path fill="#0d6b76" d="M0 0h320v120H0z"/><circle cx="238" cy="42" r="26" fill="#f4c9bb"/><path d="M0 78q80-16 160 0t160 0v42H0z" fill="#3aa3a3"/><path d="M0 96q80-14 160 0t160 0v24H0z" fill="#084650"/><path d="M118 80 150 14q18 34 14 66z" fill="#fff"/><path d="M112 80 146 24l-2 56z" fill="#e8604a"/><path d="M100 82h76l-12 12h-54z" fill="#10282c"/><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozMGViY2NiMi0zZDgwLTQwZjMtYWUzZS1hZWUxNWExNTg4OTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJ/zaTsniz0vc5co5zuBoOUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiMjFiYWI2YS1iMWZhLTQzODktYmY5Yy1lODU5ZDMxNDZhM2JscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNodNBvVf6W5IlsvmAjjiZYUwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggQnW4umoedbBvdSd3llOsL2Yko+UPJTkxBF86oekcSnGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBleRwhGqKyfH3cYgVSUdesAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIF0yHtOV1+gAmIxepYfjI1tfGaVjg/adMIXmg/cera3fZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQIcZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjMwZWJjY2IyLTNkODAtNDBmMy1hZTNlLWFlZTE1YTE1ODg5NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFmOGVlOTViLTU4MGUtNDFjOC04YTMyLWNiOWRkNmRjNWNlNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBCdbi6ah51sG91J3eWU6wvZiSj5Q8lOTEEXzqh6RxKcaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgguBsqw65MY8mFGsoSPHD5/Dj6U8t21NnaUI3LtgiGGIeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggsZQ8IquitS3Qs8OcoxBMOg/HB36UUiZOcpI6MNjCnVx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLprmZRUWiZCT2mxJA9MKG781BEF1Fr1uarH2s/3I9Nvm7rIiCK5BA011RJZzD8u11NVetxHyySztM9HJCO8A0I=</c2pa:manifest></metadata></svg>
+
+
+===== FILE: sample-data.csv (replaces sample-data.json) =====
+Invented data. dayOffset 0 is today in Cairo, 1 is tomorrow, 2 is the day after. In "visitors", a | separates people, and each person is type:ageGroup. An empty usedAt means the ticket is not used yet.
+Expected results after "Load sample day":
+{"orders": 108, "tickets": 262, "onlinePercent": 32, "under30PercentWhereKnown": 22, "ageRecordedPercent": 91, "incomeEgp": 4390, "estimatedFeesEgp": 174, "todayPlacesLeft": {"10:00": 29, "11:00": 16, "12:00": 22, "13:00": 31, "14:00": 0, "15:00": 38}}
+
+code,channel,dayOffset,time,visitors,totalEgp,usedAt
+ASLAWS,door,0,10:00,adult:30to59|adult:under30|adult:under30,60,10:08
+ZHDC7H,door,0,10:00,student:60plus,10,10:07
+6N36BU,online,0,10:00,adult:under30|adult:30to59|student:60plus,50,10:07
+KQK3TD,door,0,10:00,student:under30|adult:60plus|adult:30to59|adult:30to59,70,10:07
+9K5MS6,door,0,10:00,adult:30to59|student:30to59|adult:30to59,50,10:06
+PAPXZB,online,0,10:00,adult:60plus,20,10:02
+R8X4J8,door,0,10:00,adult:30to59|adult:notSaid,40,10:02
+ZDVFNE,door,0,10:00,adult:30to59|student:30to59|student:30to59|student:30to59,50,10:04
+DDDY4F,door,0,10:00,student:under30|adult:30to59|adult:30to59|student:60plus,60,10:04
+WVRZSS,door,0,10:00,adult:30to59|adult:30to59|adult:under30|student:under30,70,10:01
+6EP4HE,door,0,10:00,student:30to59|adult:60plus,30,10:02
+TSS2J4,online,0,11:00,adult:30to59|student:30to59|adult:60plus,50,
+W5PCHB,door,0,11:00,student:30to59|adult:30to59,30,
+QGVKV3,door,0,11:00,adult:30to59|adult:under30|student:60plus|adult:notSaid,70,
+STY8SB,door,0,11:00,adult:under30|student:30to59,30,
+7ENKGH,online,0,11:00,adult:30to59|student:30to59|adult:notSaid,50,
+J94GMX,online,0,11:00,student:under30,10,
+ASPMA5,door,0,11:00,student:30to59|adult:30to59|student:30to59|adult:30to59,60,
+49VJW7,online,0,11:00,adult:30to59,20,
+3FP7D2,door,0,11:00,adult:30to59|adult:60plus|adult:60plus,60,
+HV9SVF,door,0,11:00,adult:60plus|adult:under30,40,
+3KH2MD,online,0,11:00,adult:notSaid|adult:notSaid|adult:under30,60,
+FLZPLB,online,0,11:00,adult:notSaid|adult:60plus,40,
+VU7Y8U,door,0,11:00,adult:30to59|student:30to59|student:notSaid|student:30to59,50,
+MAYTMF,door,0,11:00,adult:60plus|adult:under30|student:30to59|student:60plus,60,
+3SZH3Z,door,0,11:00,adult:notSaid|student:30to59|adult:30to59,50,
+ZSJZH5,door,0,11:00,student:60plus|adult:under30|student:30to59,40,
+HJEED6,door,0,12:00,adult:30to59|adult:30to59|adult:30to59|student:60plus,70,
+Z825MT,online,0,12:00,adult:30to59|student:30to59|adult:notSaid,50,
+NEQYV6,door,0,12:00,adult:under30,20,
+S8TU8N,door,0,12:00,adult:30to59|student:30to59|student:60plus,40,
+M6FYGS,door,0,12:00,student:under30|adult:30to59|student:under30|adult:30to59,60,
+KYFSM4,door,0,12:00,student:30to59|adult:30to59|student:under30,40,
+U2357F,online,0,12:00,student:under30,10,
+HVLAVB,online,0,12:00,adult:30to59|adult:under30,40,
+XT3TCC,door,0,12:00,student:60plus|adult:60plus,30,
+89PD58,door,0,12:00,adult:under30|adult:30to59|student:30to59,50,
+DRCTDC,door,0,12:00,adult:30to59|adult:30to59,40,
+WH4ENB,online,0,12:00,student:30to59|adult:60plus,30,
+XY566N,door,0,12:00,student:30to59|adult:30to59|adult:notSaid,50,
+3EMZX5,online,0,12:00,student:under30|student:under30,20,
+DNYFQR,door,0,12:00,adult:30to59|adult:30to59|student:notSaid,50,
+J2YK8T,door,0,13:00,student:60plus,10,
+FD5EMX,door,0,13:00,adult:60plus|adult:30to59|adult:60plus|student:30to59,70,
+FH3FPL,door,0,13:00,adult:under30|adult:under30|adult:60plus|adult:under30,80,
+7F2A7Z,online,0,13:00,adult:30to59,20,
+YYXL7C,online,0,13:00,adult:30to59|adult:under30|adult:30to59,60,
+39ESAR,door,0,13:00,adult:30to59|adult:under30,40,
+HHM3BU,door,0,13:00,adult:under30,20,
+A5RGGR,door,0,13:00,adult:60plus,20,
+UVAXXE,door,0,13:00,adult:30to59,20,
+AW4CJ8,door,0,13:00,adult:under30|student:notSaid|adult:30to59|adult:30to59,70,
+36RTWR,door,0,13:00,adult:notSaid|adult:30to59,40,
+3NN37T,online,0,13:00,student:30to59|student:30to59,20,
+T5RXA2,door,0,13:00,adult:30to59|student:60plus,30,
+MWJEFE,door,0,13:00,adult:60plus,20,
+MLSLQ4,online,0,14:00,student:30to59,10,
+JFVV9E,door,0,14:00,adult:30to59|student:under30|student:60plus|adult:30to59,60,
+PXQ8HT,door,0,14:00,adult:30to59|adult:30to59|student:under30|adult:30to59,70,
+MKCCBK,door,0,14:00,adult:under30|adult:60plus|adult:30to59,60,
+NTXZ4Q,door,0,14:00,adult:30to59|adult:30to59,40,
+74VH53,door,0,14:00,adult:notSaid|student:30to59|adult:30to59|adult:30to59,70,
+NP6F38,door,0,14:00,adult:30to59|adult:30to59|adult:under30|student:30to59,70,
+CXBFR4,door,0,14:00,student:30to59|adult:30to59|adult:under30|student:30to59,60,
+PV6XP4,door,0,14:00,adult:under30|student:notSaid|adult:notSaid,50,
+7ZCCFR,door,0,14:00,student:60plus|adult:under30|adult:30to59|student:60plus,60,
+P5A4EF,door,0,14:00,student:30to59|student:30to59|adult:60plus|adult:under30,60,
+G6FW3Q,door,0,14:00,adult:under30,20,
+7EBEGC,door,0,14:00,student:30to59|student:30to59|student:30to59|adult:notSaid,50,
+85SJJF,online,0,14:00,student:under30|adult:30to59,30,
+VHNETF,door,0,14:00,adult:60plus|adult:30to59,40,
+UQFBCV,door,0,14:00,adult:30to59|adult:30to59|adult:30to59|student:notSaid,70,
+N8FYFU,door,0,14:00,adult:30to59|adult:60plus,40,
+TTHWRR,door,0,14:00,student:30to59|adult:30to59,30,
+4FKJFP,door,0,14:00,adult:30to59|adult:30to59|adult:30to59,60,
+4AZL6L,door,0,14:00,student:30to59|student:30to59,20,
+GMZTPN,online,0,14:00,adult:30to59,20,
+NB89SQ,door,0,15:00,adult:30to59|adult:30to59,40,
+QQF2N4,online,0,15:00,adult:30to59|adult:30to59,40,
+S2BK6B,door,0,15:00,adult:under30|student:30to59|student:30to59|adult:under30,60,
+H9H6VF,online,0,15:00,student:30to59,10,
+WGK4F8,online,0,15:00,student:under30,10,
+QSF9QR,online,0,15:00,adult:notSaid|student:60plus|adult:30to59|adult:30to59,70,
+WT6WFP,door,0,15:00,adult:60plus|adult:30to59|adult:60plus,60,
+B7BM5Y,door,0,15:00,student:under30|adult:60plus|adult:30to59,50,
+DRXXKG,door,0,15:00,adult:60plus|adult:30to59,40,
+3ZRZD2,online,1,10:00,student:60plus|adult:notSaid|adult:under30,50,
+N56VG6,online,1,11:00,adult:30to59|student:30to59,30,
+PQRUX2,online,1,11:00,student:30to59,10,
+TV7NJ5,online,1,11:00,adult:under30,20,
+QWXYWU,online,1,11:00,adult:under30|adult:30to59,40,
+6AN44G,online,1,12:00,student:30to59|adult:notSaid,30,
+Q5CDQ2,online,1,12:00,adult:30to59|adult:under30,40,
+F8XVB7,online,1,13:00,student:under30|adult:60plus,30,
+9FWMSW,online,1,14:00,adult:30to59|adult:under30|adult:30to59,60,
+JA8UXA,online,1,14:00,adult:30to59,20,
+RK7YLZ,online,1,14:00,student:30to59,10,
+9BEF5N,online,1,15:00,adult:30to59|student:notSaid,30,
+N9FNBM,online,2,10:00,adult:60plus|adult:30to59,40,
+3EJTAV,online,2,11:00,adult:under30|adult:30to59|adult:under30|adult:30to59,80,
+L3EB66,online,2,11:00,adult:30to59,20,
+LWSVTX,online,2,12:00,adult:30to59|adult:30to59,40,
+QKVYP9,online,2,12:00,student:30to59,10,
+D3CZYS,online,2,13:00,adult:notSaid,20,
+H9WPL2,online,2,14:00,adult:30to59,20,
+DZF7TY,online,2,14:00,adult:30to59,20,
+WBKA9K,online,2,14:00,adult:60plus|student:30to59,30,
+V8KZUD,online,2,15:00,adult:notSaid,20,
+
+
+===== LOOK (replaces reference-prototype.html and the pictures) =====
+- Booking page: a teal header with the museum name and the language button. Below it: three date buttons, then six time buttons in two rows of three, each with its free places. Then one row for each visitor (ticket type, age group, remove button), "Add a visitor", email, consent box, total and one wide teal button. The chosen date and time are solid teal. A full time is grey and cannot be pressed.
+- Ticket: a white card with the picture on top, then "Your ticket", the QR code, the code in large bold letters, date and time, number of visitors and total.
+- /demo: three columns. Left: the visitor's phone. Middle: seven numbered steps joined by a vertical line. Each circle turns teal with a tick when done, or red with a cross if it fails, and shows a short result such as "16 places free at 11:00, 2 needed." Right: the gate, the desk and the results as tabs.
+- Results: each percentage is a large number with a teal bar on a pale track and a red line at the target.

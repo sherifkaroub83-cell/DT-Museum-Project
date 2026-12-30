@@ -1,0 +1,374 @@
+{
+  "entities": {
+    "SlotSummary": {
+      "title": "SlotSummary",
+      "description": "Compact per-slot availability summary (capacity 60, sold count, and active unexpired holds).",
+      "type": "object",
+      "properties": {
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "time": { "type": "string", "enum": ["10:00", "11:00", "12:00", "13:00", "14:00", "15:00"] },
+        "capacity": { "type": "integer" },
+        "soldCount": { "type": "integer" },
+        "activeHolds": { "type": "object" },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["date", "time", "capacity", "soldCount", "activeHolds", "updatedAt"]
+    },
+    "Hold": {
+      "title": "Hold",
+      "description": "Temporary 10-minute booking hold created before test payment is resolved.",
+      "type": "object",
+      "properties": {
+        "holdId": { "type": "string", "minLength": 32, "maxLength": 64 },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "time": { "type": "string", "enum": ["10:00", "11:00", "12:00", "13:00", "14:00", "15:00"] },
+        "visitors": { "type": "array" },
+        "visitorCount": { "type": "integer" },
+        "totalEgp": { "type": "integer" },
+        "status": { "type": "string", "enum": ["active", "confirmed", "refused", "expired"] },
+        "expiresAtMs": { "type": "integer" },
+        "createdAtMs": { "type": "integer" },
+        "confirmedTicketCode": { "type": "string", "maxLength": 6 },
+        "confirmedSecretToken": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["holdId", "date", "time", "visitors", "visitorCount", "totalEgp", "status", "expiresAtMs", "createdAtMs"]
+    },
+    "Ticket": {
+      "title": "Ticket",
+      "description": "Issued museum e-ticket keyed by its 6-character check-digit code.",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string", "minLength": 6, "maxLength": 6 },
+        "secretToken": { "type": "string", "minLength": 32, "maxLength": 64 },
+        "channel": { "type": "string", "enum": ["online", "door"] },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "time": { "type": "string", "enum": ["10:00", "11:00", "12:00", "13:00", "14:00", "15:00"] },
+        "visitors": { "type": "array" },
+        "visitorCount": { "type": "integer" },
+        "totalEgp": { "type": "integer" },
+        "status": { "type": "string", "enum": ["valid", "used"] },
+        "usedAt": { "type": "string", "maxLength": 40 },
+        "createdAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["code", "secretToken", "channel", "date", "time", "visitors", "visitorCount", "totalEgp", "status", "createdAt"]
+    },
+    "Sale": {
+      "title": "Sale",
+      "description": "Recorded museum ticket sale containing no visitor email addresses.",
+      "type": "object",
+      "properties": {
+        "saleId": { "type": "string", "maxLength": 64 },
+        "ticketCode": { "type": "string", "minLength": 6, "maxLength": 6 },
+        "channel": { "type": "string", "enum": ["online", "door"] },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "time": { "type": "string", "enum": ["10:00", "11:00", "12:00", "13:00", "14:00", "15:00"] },
+        "visitors": { "type": "array" },
+        "visitorCount": { "type": "integer" },
+        "totalEgp": { "type": "integer" },
+        "createdAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["saleId", "ticketCode", "channel", "date", "time", "visitors", "visitorCount", "totalEgp", "createdAt"]
+    },
+    "VisitorEmail": {
+      "title": "VisitorEmail",
+      "description": "Isolated server-only visitor email collection with retention expiry 30 days after visit date.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "format": "email", "maxLength": 254 },
+        "holdId": { "type": "string", "maxLength": 64 },
+        "saleId": { "type": "string", "maxLength": 64 },
+        "visitDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "deleteAfter": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "createdAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["email", "visitDate", "deleteAfter", "createdAt"]
+    },
+    "ResultsSummary": {
+      "title": "ResultsSummary",
+      "description": "Single aggregated KPI summary document updated transactionally on each sale to save Firestore quota.",
+      "type": "object",
+      "properties": {
+        "ordersCount": { "type": "integer" },
+        "onlineOrdersCount": { "type": "integer" },
+        "totalTickets": { "type": "integer" },
+        "onlineTickets": { "type": "integer" },
+        "under30Count": { "type": "integer" },
+        "knownAgeCount": { "type": "integer" },
+        "incomeEgp": { "type": "integer" },
+        "onlineIncomeEgp": { "type": "integer" },
+        "recentSales": { "type": "array" },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["ordersCount", "onlineOrdersCount", "totalTickets", "onlineTickets", "under30Count", "knownAgeCount", "incomeEgp", "onlineIncomeEgp", "recentSales", "updatedAt"]
+    },
+    "InterestSummary": {
+      "title": "InterestSummary",
+      "description": "Totals-only aggregate artwork interest counters (views, shares, artwork-initiated bookings). No personal data.",
+      "type": "object",
+      "properties": {
+        "artworkViews": { "type": "integer" },
+        "artworkShares": { "type": "integer" },
+        "artworkBookings": { "type": "integer" },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["artworkViews", "artworkShares", "artworkBookings", "updatedAt"]
+    },
+    "EventSummary": {
+      "title": "EventSummary",
+      "description": "Separate evening event capacity, real Cairo date, sold count, income, and active holds.",
+      "type": "object",
+      "properties": {
+        "eventId": { "type": "string", "enum": ["music-night", "sketch-evening", "late-hunt"] },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "time": { "type": "string", "enum": ["18:00", "19:00"] },
+        "capacity": { "type": "integer" },
+        "soldCount": { "type": "integer" },
+        "incomeEgp": { "type": "integer" },
+        "activeHolds": { "type": "object" },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["eventId", "date", "time", "capacity", "soldCount", "incomeEgp", "activeHolds", "updatedAt"]
+    },
+    "GroupInvite": {
+      "title": "GroupInvite",
+      "description": "Go-with-friends shareable group link keyed by a 192-bit random token. Stores no personal data.",
+      "type": "object",
+      "properties": {
+        "token": { "type": "string", "minLength": 32, "maxLength": 64 },
+        "nameId": { "type": "string", "maxLength": 32 },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "time": { "type": "string", "maxLength": 5 },
+        "eventId": { "type": "string", "maxLength": 32 },
+        "peopleCount": { "type": "integer" },
+        "createdAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["token", "nameId", "date", "time", "peopleCount", "createdAt"]
+    },
+    "GroupsSummary": {
+      "title": "GroupsSummary",
+      "description": "Totals-only aggregate counters for group invitations created and tickets booked through group links.",
+      "type": "object",
+      "properties": {
+        "groupsCount": { "type": "integer" },
+        "groupTicketsBooked": { "type": "integer" },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["groupsCount", "groupTicketsBooked", "updatedAt"]
+    },
+    "HuntConfig": {
+      "title": "HuntConfig",
+      "description": "Server-only Art Hunt configuration: classroom demoMode toggle (off by default), random wall codes per artwork, and round-robin starting stop index.",
+      "type": "object",
+      "properties": {
+        "demoMode": { "type": "boolean" },
+        "wallCodes": { "type": "object" },
+        "nextStartIndex": { "type": "integer" },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["demoMode", "wallCodes", "nextStartIndex", "updatedAt"]
+    },
+    "HuntGame": {
+      "title": "HuntGame",
+      "description": "Art Hunt team session keyed by a 192-bit random token. Stores no personal data; unfinished games expire after 24 hours.",
+      "type": "object",
+      "properties": {
+        "token": { "type": "string", "minLength": 32, "maxLength": 64 },
+        "teamNameId": { "type": "string", "maxLength": 32 },
+        "playersCount": { "type": "integer" },
+        "stopOrder": { "type": "array" },
+        "currentStepIdx": { "type": "integer" },
+        "phase": { "type": "string", "enum": ["find", "question", "fact", "finished"] },
+        "attemptsOnCurrent": { "type": "integer" },
+        "score": { "type": "integer" },
+        "isDemo": { "type": "boolean" },
+        "finished": { "type": "boolean" },
+        "createdAt": { "type": "string", "maxLength": 40 },
+        "unfinishedDeleteAfter": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["token", "teamNameId", "playersCount", "stopOrder", "currentStepIdx", "phase", "attemptsOnCurrent", "score", "isDemo", "finished", "createdAt"]
+    },
+    "HuntSummary": {
+      "title": "HuntSummary",
+      "description": "Totals-only aggregate Art Hunt metrics (non-demo games started, finished, and unfinished stop drop-off counts).",
+      "type": "object",
+      "properties": {
+        "gamesStarted": { "type": "integer" },
+        "gamesFinished": { "type": "integer" },
+        "activeAtStop": { "type": "object" },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["gamesStarted", "gamesFinished", "activeAtStop", "updatedAt"]
+    },
+    "TourSummary": {
+      "title": "TourSummary",
+      "description": "Totals-only aggregate Virtual Tour metrics (tours started, finished, tour bookings, and per-room artwork vote counts). No personal data.",
+      "type": "object",
+      "properties": {
+        "toursStarted": { "type": "integer" },
+        "toursFinished": { "type": "integer" },
+        "tourBookings": { "type": "integer" },
+        "roomVotes": { "type": "object" },
+        "resetVersion": { "type": "string", "maxLength": 64 },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["toursStarted", "toursFinished", "tourBookings", "roomVotes", "resetVersion", "updatedAt"]
+    },
+    "ShopInventory": {
+      "title": "ShopInventory",
+      "description": "Single transactional document holding per-item stock, visibility, active 10-minute stock holds, and separate shop revenue/order totals.",
+      "type": "object",
+      "properties": {
+        "items": { "type": "object" },
+        "ordersCount": { "type": "integer" },
+        "incomeEgp": { "type": "integer" },
+        "notCollectedCount": { "type": "integer" },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["items", "ordersCount", "incomeEgp", "notCollectedCount", "updatedAt"]
+    },
+    "ShopHold": {
+      "title": "ShopHold",
+      "description": "Temporary 10-minute souvenir shop stock hold created before test payment is resolved.",
+      "type": "object",
+      "properties": {
+        "holdId": { "type": "string", "minLength": 32, "maxLength": 64 },
+        "collectionDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "items": { "type": "array" },
+        "itemCount": { "type": "integer" },
+        "totalEgp": { "type": "integer" },
+        "status": { "type": "string", "enum": ["active", "confirmed", "refused", "expired"] },
+        "expiresAtMs": { "type": "integer" },
+        "createdAtMs": { "type": "integer" },
+        "confirmedOrderCode": { "type": "string", "maxLength": 8 },
+        "confirmedSecretToken": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["holdId", "collectionDate", "items", "itemCount", "totalEgp", "status", "expiresAtMs", "createdAtMs"]
+    },
+    "ShopOrder": {
+      "title": "ShopOrder",
+      "description": "Confirmed click-and-collect souvenir shop order keyed by S-XXXXXX check-digit code without visitor email PII.",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string", "minLength": 8, "maxLength": 8 },
+        "secretToken": { "type": "string", "minLength": 32, "maxLength": 64 },
+        "collectionDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "maxLength": 10 },
+        "items": { "type": "array" },
+        "itemCount": { "type": "integer" },
+        "totalEgp": { "type": "integer" },
+        "status": { "type": "string", "enum": ["ready", "handed_over"] },
+        "handedOverAt": { "type": "string", "maxLength": 40 },
+        "createdAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["code", "secretToken", "collectionDate", "items", "itemCount", "totalEgp", "status", "createdAt"]
+    },
+    "StoriesState": {
+      "title": "StoriesState",
+      "description": "Single document storing museum stories (default + manager-edited) and aggregate stories/posts counters to minimize Firestore reads.",
+      "type": "object",
+      "properties": {
+        "stories": { "type": "array" },
+        "storiesOpened": { "type": "integer" },
+        "storiesFinished": { "type": "integer" },
+        "storyBookings": { "type": "integer" },
+        "postsWaiting": { "type": "integer" },
+        "postsApproved": { "type": "integer" },
+        "resetVersion": { "type": "string", "maxLength": 64 },
+        "updatedAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["stories", "storiesOpened", "storiesFinished", "storyBookings", "postsWaiting", "postsApproved", "resetVersion", "updatedAt"]
+    },
+    "VisitorPost": {
+      "title": "VisitorPost",
+      "description": "Moderated anonymous visitor reaction linked only to an artwork. Never stores ticket code, secret token, email, or age group.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64 },
+        "artworkId": { "type": "string", "maxLength": 32 },
+        "feeling": { "type": "string", "enum": ["happy", "calm", "curious", "surprised", "moved"] },
+        "text": { "type": "string", "maxLength": 120 },
+        "status": { "type": "string", "enum": ["waiting", "approved", "hidden_reported"] },
+        "reportCount": { "type": "integer" },
+        "createdAt": { "type": "string", "maxLength": 40 }
+      },
+      "required": ["id", "artworkId", "feeling", "text", "status", "reportCount", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/slotSummaries/{slotId}": {
+      "schema": { "$ref": "#/entities/SlotSummary" },
+      "description": "Per-date and per-hour slot capacity and hold summaries."
+    },
+    "/holds/{holdId}": {
+      "schema": { "$ref": "#/entities/Hold" },
+      "description": "Active and resolved 10-minute booking holds keyed by 128-bit+ random holdId."
+    },
+    "/tickets/{ticketCode}": {
+      "schema": { "$ref": "#/entities/Ticket" },
+      "description": "Issued e-tickets keyed by 6-character code."
+    },
+    "/sales/{saleId}": {
+      "schema": { "$ref": "#/entities/Sale" },
+      "description": "Completed online and door sales without email PII."
+    },
+    "/visitorEmails/{docId}": {
+      "schema": { "$ref": "#/entities/VisitorEmail" },
+      "description": "Isolated server-only email records deleted on refusal/expiry or 30 days after visit."
+    },
+    "/resultsSummary/current": {
+      "schema": { "$ref": "#/entities/ResultsSummary" },
+      "description": "Single aggregated dashboard KPI summary and last 10 sales without emails."
+    },
+    "/interestSummary/current": {
+      "schema": { "$ref": "#/entities/InterestSummary" },
+      "description": "Single aggregated totals-only artwork interest counter document."
+    },
+    "/eventSummaries/{eventId}": {
+      "schema": { "$ref": "#/entities/EventSummary" },
+      "description": "Per-event real Cairo date, separate capacity, sold count, income, and active holds."
+    },
+    "/groups/{token}": {
+      "schema": { "$ref": "#/entities/GroupInvite" },
+      "description": "Shareable group invitation documents keyed by random token without any personal data."
+    },
+    "/groupsSummary/current": {
+      "schema": { "$ref": "#/entities/GroupsSummary" },
+      "description": "Single aggregated totals-only group invitation metrics document."
+    },
+    "/huntConfig/current": {
+      "schema": { "$ref": "#/entities/HuntConfig" },
+      "description": "Server-only Art Hunt wall codes, demoMode flag (default false), and starting stop rotation."
+    },
+    "/huntGames/{token}": {
+      "schema": { "$ref": "#/entities/HuntGame" },
+      "description": "Resumable Art Hunt team sessions keyed by random token. Unfinished games deleted after 24h."
+    },
+    "/huntSummary/current": {
+      "schema": { "$ref": "#/entities/HuntSummary" },
+      "description": "Single aggregated totals-only Art Hunt metrics excluding demo mode games."
+    },
+    "/tourSummary/current": {
+      "schema": { "$ref": "#/entities/TourSummary" },
+      "description": "Single aggregated totals-only Virtual Tour metrics and per-room poll totals."
+    },
+    "/shopInventory/current": {
+      "schema": { "$ref": "#/entities/ShopInventory" },
+      "description": "Single transactional souvenir shop stock, active holds, and separate shop income/order summary."
+    },
+    "/shopHolds/{holdId}": {
+      "schema": { "$ref": "#/entities/ShopHold" },
+      "description": "Active and resolved 10-minute shop stock holds keyed by 192-bit random holdId."
+    },
+    "/shopOrders/{orderCode}": {
+      "schema": { "$ref": "#/entities/ShopOrder" },
+      "description": "Confirmed shop orders keyed by S-XXXXXX check-digit code without visitor emails."
+    },
+    "/storiesState/current": {
+      "schema": { "$ref": "#/entities/StoriesState" },
+      "description": "Single document holding published/draft museum stories and aggregate story/post metrics."
+    },
+    "/visitorPosts/{postId}": {
+      "schema": { "$ref": "#/entities/VisitorPost" },
+      "description": "Moderated anonymous visitor posts (no ticket code, email, or age group stored)."
+    }
+  }
+}

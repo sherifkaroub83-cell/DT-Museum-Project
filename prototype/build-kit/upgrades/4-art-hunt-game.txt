@@ -1,0 +1,304 @@
+Add a game that people play inside the museum, with their friends, while they look at the real artworks.
+
+RULES FOR EVERY CHANGE
+- Keep everything that works now. All existing tests must still pass. "Load sample day" must still give 262 tickets, 32% online, 22% under 30, 91% with an age group and EGP 4,390 ticket income.
+- All rules, prices, limits and answers stay on the server. The browser must not read or write Firestore directly, and the Firestore rules must stay closed. If you get PERMISSION_DENIED, stop and tell me.
+- Do not use the Gemini API or any other AI model inside the app. Do not turn on billing. Do not publish.
+- Visitor pages work in English and Arabic (right to left), at 360 pixels wide, with a keyboard and with a screen reader. Use the same colours, font and button sizes as now. Turn off movement for people who ask for reduced motion.
+- Collect no new personal data. Count actions as totals only, never by person.
+- Use the content at the end of this message exactly. It is invented sample content. If you need more visitor text, show it to me in both languages for approval.
+- Keep the free daily database limit in mind. Read fixed content once and keep it in memory. Do not read it again on every page.
+- "Start empty" and "Load sample day" must also reset the data of this upgrade.
+
+HOW THE GAME WORKS
+1. Page "/play". No account and no name. One phone for each team. Choose 1 to 4 players and a ready team name from the list at the end of this message. If the app already has this list for group invitations, use the same one.
+2. There are six stops. For each stop: read the clue, find the artwork, scan the code beside it, answer one question, then read one short fact.
+3. A wrong answer shows the hint and gives a second try. After a second wrong answer, show the right answer kindly and move on. Nobody is stopped from finishing.
+4. No timer, no ranking and no running. Show at the start: "Walk, do not run. Please do not touch the art."
+5. Start each team at a different stop, so that groups do not crowd around one artwork. Always finish all six.
+6. At the end: a badge with the team name and score, "Share", and a free phone wallpaper of any artwork (made in the browser as a PNG picture, 1080 x 1920). The badge has no money value.
+
+CODES
+1. The server creates one random wall code for each of the six artworks. A page for the manager, "/print-codes", shows them ready to print on A4, two on each page, with the artwork title and a QR picture.
+2. A player can scan with the camera or type the code. Typing must always work.
+3. A code for the wrong artwork says: "Good eye, but this is another artwork. Read the clue again."
+4. For the classroom only, the manager can switch on "Demo mode". Then a button "I found it (demo)" replaces scanning. Demo mode is off by default, and the server controls it.
+
+SAFETY AND FAIR PLAY
+1. The browser must never receive correctIndex, the wall codes or later clues before they are needed. The server checks every answer.
+2. Save the game under a random token, so the team can close the phone and continue. Delete unfinished games after 24 hours, the next time the manager opens Results.
+3. Results: games started, games finished, percent finished, and the stop where most teams stop playing. Do not count demo mode games.
+
+Put "Play" on the home page, in the phone bar and on the ticket page.
+
+EXTRA TEXT (English | Arabic)
+- Art hunt | رحلة البحث عن الفن
+- Play | العب
+- How many players? | كم عدد اللاعبين؟
+- Start | ابدأ
+- Walk, do not run. Please do not touch the art. | امشِ ولا تركض. يرجى عدم لمس الأعمال الفنية.
+- Scan the code or type it | امسح الرمز أو اكتبه
+- Good eye, but this is another artwork. Read the clue again. | نظرة جيدة، لكن هذا عمل آخر. اقرأ اللغز مرة أخرى.
+- Hint | تلميح
+- Try once more | حاول مرة أخرى
+- Correct! | إجابة صحيحة!
+- The answer is | الإجابة هي
+- Next clue | اللغز التالي
+- You finished the hunt! | أكملتم الرحلة!
+- Get your wallpaper | احصل على خلفية هاتفك
+
+WHEN YOU FINISH
+1. Add automatic tests for: right and wrong answers, a wrong wall code, answers never sent to the browser early, continuing after closing the page, six different starting points, demo mode off by default, and a team finishing in Arabic
+2. Run all tests, old and new, and show me the real results. Do not say something works if you did not test it.
+3. List anything unfinished or different from this message.
+
+
+===== CONTENT: six stops =====
+[
+ {
+  "stop": 1,
+  "artwork": "river-1",
+  "clue": {
+   "en": "Find the picture where nobody is in a hurry, although the wind is good.",
+   "ar": "ابحث عن اللوحة التي لا يستعجل فيها أحد رغم أن الريح مناسبة."
+  },
+  "question": {
+   "en": "What colour is the sail on the biggest boat, next to the white one?",
+   "ar": "ما لون شراع أكبر مركب، بجانب الشراع الأبيض؟"
+  },
+  "options": [
+   {
+    "en": "Orange",
+    "ar": "برتقالي"
+   },
+   {
+    "en": "Yellow",
+    "ar": "أصفر"
+   },
+   {
+    "en": "Teal",
+    "ar": "أزرق مخضر"
+   }
+  ],
+  "correctIndex": 1,
+  "hint": {
+   "en": "The biggest boat is in the middle.",
+   "ar": "أكبر مركب يقع في الوسط."
+  },
+  "fact": {
+   "en": "The boat on the right is drawn smaller, so it feels further away.",
+   "ar": "المركب على اليمين مرسوم أصغر، فيبدو أبعد."
+  }
+ },
+ {
+  "stop": 2,
+  "artwork": "river-3",
+  "clue": {
+   "en": "Look for one small light in a dark blue world.",
+   "ar": "ابحث عن ضوء صغير في عالم أزرق داكن."
+  },
+  "question": {
+   "en": "How many fish are under the boat?",
+   "ar": "كم سمكة تحت المركب؟"
+  },
+  "options": [
+   {
+    "en": "Three",
+    "ar": "ثلاث"
+   },
+   {
+    "en": "Four",
+    "ar": "أربع"
+   },
+   {
+    "en": "Five",
+    "ar": "خمس"
+   }
+  ],
+  "correctIndex": 2,
+  "hint": {
+   "en": "Some have almost the same colour as the water.",
+   "ar": "بعضها قريب من لون الماء."
+  },
+  "fact": {
+   "en": "The teal fish are harder to see because their colour is close to the water.",
+   "ar": "يصعب رؤية الأسماك الخضراء المزرقة لأن لونها قريب من لون الماء."
+  }
+ },
+ {
+  "stop": 3,
+  "artwork": "city-1",
+  "clue": {
+   "en": "Go up! Find the view that only birds see every day.",
+   "ar": "اصعد! ابحث عن المنظر الذي تراه الطيور وحدها كل يوم."
+  },
+  "question": {
+   "en": "What colour is the pointed tower?",
+   "ar": "ما لون البرج المدبب؟"
+  },
+  "options": [
+   {
+    "en": "White",
+    "ar": "أبيض"
+   },
+   {
+    "en": "Pink",
+    "ar": "وردي"
+   },
+   {
+    "en": "Teal",
+    "ar": "أزرق مخضر"
+   }
+  ],
+  "correctIndex": 0,
+  "hint": {
+   "en": "It stands on the yellow building.",
+   "ar": "يقف فوق المبنى الأصفر."
+  },
+  "fact": {
+   "en": "The tower is the only pointed shape among square buildings, so your eye finds it quickly.",
+   "ar": "البرج هو الشكل المدبب الوحيد بين مبانٍ مربعة، لذلك تلاحظه العين سريعًا."
+  }
+ },
+ {
+  "stop": 4,
+  "artwork": "city-2",
+  "clue": {
+   "en": "Five neighbours. One of them forgot something.",
+   "ar": "خمسة جيران، أحدهم نسي شيئًا."
+  },
+  "question": {
+   "en": "Count from the left. Which door is open?",
+   "ar": "ابدأ العد من اليسار. أي باب مفتوح؟"
+  },
+  "options": [
+   {
+    "en": "The second",
+    "ar": "الثاني"
+   },
+   {
+    "en": "The third",
+    "ar": "الثالث"
+   },
+   {
+    "en": "The fourth",
+    "ar": "الرابع"
+   }
+  ],
+  "correctIndex": 2,
+  "hint": {
+   "en": "Look for warm yellow light.",
+   "ar": "ابحث عن الضوء الأصفر الدافئ."
+  },
+  "fact": {
+   "en": "Four doors repeat, and one breaks the pattern. Artists often use this to guide your eye.",
+   "ar": "أربعة أبواب تتكرر وواحد يكسر النمط. كثيرًا ما يستخدم الفنانون ذلك لتوجيه نظرك."
+  }
+ },
+ {
+  "stop": 5,
+  "artwork": "sound-2",
+  "clue": {
+   "en": "Something hot is ready, but the guests are missing.",
+   "ar": "شيء ساخن جاهز، لكن الضيوف غائبون."
+  },
+  "question": {
+   "en": "Which glass has mint in it?",
+   "ar": "أي كوب فيه نعناع؟"
+  },
+  "options": [
+   {
+    "en": "The left one",
+    "ar": "الأيسر"
+   },
+   {
+    "en": "The middle one",
+    "ar": "الأوسط"
+   },
+   {
+    "en": "The right one",
+    "ar": "الأيمن"
+   }
+  ],
+  "correctIndex": 1,
+  "hint": {
+   "en": "Look for something green.",
+   "ar": "ابحث عن شيء أخضر."
+  },
+  "fact": {
+   "en": "The mint is the only green in the picture. One small colour can become the main character.",
+   "ar": "النعناع هو اللون الأخضر الوحيد في اللوحة. لون صغير قد يصبح البطل."
+  }
+ },
+ {
+  "stop": 6,
+  "artwork": "sound-3",
+  "clue": {
+   "en": "Find the friends who are looking up, not at their phones.",
+   "ar": "ابحث عن الأصدقاء الذين ينظرون إلى السماء لا إلى هواتفهم."
+  },
+  "question": {
+   "en": "Which kite has the longest tail?",
+   "ar": "أي طائرة لها أطول ذيل؟"
+  },
+  "options": [
+   {
+    "en": "The orange one",
+    "ar": "البرتقالية"
+   },
+   {
+    "en": "The yellow one",
+    "ar": "الصفراء"
+   },
+   {
+    "en": "The dark red one",
+    "ar": "الحمراء الداكنة"
+   }
+  ],
+  "correctIndex": 1,
+  "hint": {
+   "en": "It flies highest.",
+   "ar": "إنها الأعلى في السماء."
+  },
+  "fact": {
+   "en": "The long tail leads your eye from the sky down to the three friends.",
+   "ar": "الذيل الطويل يقود عينك من السماء إلى الأصدقاء الثلاثة."
+  }
+ }
+]
+
+===== CONTENT: team names =====
+[
+ {
+  "en": "Blue Boat",
+  "ar": "المركب الأزرق"
+ },
+ {
+  "en": "Red Kite",
+  "ar": "الطائرة الحمراء"
+ },
+ {
+  "en": "Seven Palms",
+  "ar": "النخلات السبع"
+ },
+ {
+  "en": "Open Door",
+  "ar": "الباب المفتوح"
+ },
+ {
+  "en": "Mint Tea",
+  "ar": "شاي بالنعناع"
+ },
+ {
+  "en": "Night Fish",
+  "ar": "سمك الليل"
+ },
+ {
+  "en": "City Birds",
+  "ar": "طيور المدينة"
+ },
+ {
+  "en": "Gold Sun",
+  "ar": "الشمس الذهبية"
+ }
+]

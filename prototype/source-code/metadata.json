@@ -1,0 +1,6 @@
+{
+  "name": "Museum e-ticket demo",
+  "description": "Bilingual timed-entry museum e-ticket prototype with visitor mobile booking, staff gate scanning, door cash desk, live manager results, and classroom demo view.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
